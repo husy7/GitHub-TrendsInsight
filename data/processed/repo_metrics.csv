@@ -13,8 +13,7 @@ D4Vinci/Scrapling,2026-11-05,,,-3.0,1.0
 D4Vinci/Scrapling,2026-11-06,,,9.0,1.0
 DeanChensj/jiangshan-map,2026-11-17,,,,1.0
 DeanChensj/jiangshan-map,2026-11-19,,,-9.0,1.0
-Donchitos/Claude-Code-Game-Studios,2026-11-01,,,,1.0
-Donchitos/Claude-Code-Game-Studios,2026-11-02,,,-5.0,1.0
+Donchitos/Claude-Code-Game-Studios,2026-11-02,,,,1.0
 Donchitos/Claude-Code-Game-Studios,2026-11-03,,,3.0,1.0
 Donchitos/Claude-Code-Game-Studios,2026-11-04,,,-8.0,1.0
 FareedKhan-dev/kimi-k3-in-c,2026-11-05,,,,1.0
@@ -37,7 +36,7 @@ HKUDS/CLI-Anything,2026-11-27,829.7142857142857,304.3,0.0,1.0
 HKUDS/CLI-Anything,2026-11-28,795.1428571428571,,0.0,1.0
 HKUDS/CLI-Anything,2026-11-29,781.4285714285714,,0.0,1.0
 HKUDS/CLI-Anything,2026-11-30,772.8571428571429,,0.0,1.0
-HKUDS/DeepTutor,2026-11-01,,,,1.0
+HKUDS/CLI-Anything,2026-12-01,730.7142857142857,,0.0,1.0
 JiaFeiMiao-K-Cat/DiscImageStudio,2026-11-05,,,,1.0
 JiaFeiMiao-K-Cat/DiscImageStudio,2026-11-06,,,-3.0,1.0
 JuliusBrussee/caveman,2026-11-15,,249.06666666666666,,1.0
@@ -52,12 +51,9 @@ NVIDIA/SkillEvaluator,2026-11-19,,,5.0,1.0
 NVIDIA/auto-ontology,2026-11-05,,,,1.0
 NVIDIA/auto-ontology,2026-11-06,,,0.0,1.0
 NVIDIA/auto-ontology,2026-11-07,,,-1.0,1.0
-Orkas-AI/Orkas,2026-11-01,,,,1.0
 QwenLM/qwen-code,2026-11-13,,,,1.0
 QwenLM/qwen-code,2026-11-15,,,0.0,1.0
-Renhuai123/ziwei-doushu,2026-11-01,,,,1.0
-Renhuai123/ziwei-doushu,2026-11-02,810.0,,-6.0,1.0
-THU-MAIC/OpenMAIC,2026-11-01,,83.33333333333333,,1.0
+Renhuai123/ziwei-doushu,2026-11-02,810.0,,,1.0
 Tencent/LoopForge,2026-11-15,,,,1.0
 Tencent/LoopForge,2026-11-16,,,6.0,1.0
 Tencent/LoopForge,2026-11-18,,,3.0,1.0
@@ -75,6 +71,7 @@ Tracer-Cloud/opensre,2026-11-27,382.85714285714283,,0.0,1.0
 Tracer-Cloud/opensre,2026-11-28,355.42857142857144,,0.0,1.0
 Tracer-Cloud/opensre,2026-11-29,342.85714285714283,,0.0,1.0
 Tracer-Cloud/opensre,2026-11-30,325.0,,0.0,1.0
+Tracer-Cloud/opensre,2026-12-01,321.7142857142857,,0.0,1.0
 Usagi-org/ai-goofish-monitor,2026-11-04,,,,1.0
 Usagi-org/ai-goofish-monitor,2026-11-06,,,5.0,1.0
 XiaoYouChR/Ghost-Downloader-3,2026-11-20,,,,1.0
@@ -88,6 +85,7 @@ XiaoYouChR/Ghost-Downloader-3,2026-11-27,909.2857142857143,,0.0,1.0
 XiaoYouChR/Ghost-Downloader-3,2026-11-28,877.2857142857143,,0.0,1.0
 XiaoYouChR/Ghost-Downloader-3,2026-11-29,865.2857142857143,,0.0,1.0
 XiaoYouChR/Ghost-Downloader-3,2026-11-30,834.0,,0.0,1.0
+XiaoYouChR/Ghost-Downloader-3,2026-12-01,813.2857142857143,,0.0,1.0
 ZhuLinsen/daily_stock_analysis,2026-11-10,,,,1.0
 ZhuLinsen/daily_stock_analysis,2026-11-12,,,7.0,1.0
 ZhuLinsen/daily_stock_analysis,2026-11-14,539.7142857142857,,-2.0,1.0
@@ -128,7 +126,6 @@ backnotprop/plannotator,2026-11-17,332.14285714285717,94.93333333333334,2.0,1.0
 backnotprop/plannotator,2026-11-18,418.0,115.83333333333333,-9.0,1.0
 beenuar/AiSOC,2026-11-02,,,,1.0
 block/buzz,2026-11-14,,,,1.0
-bregman-arie/devops-exercises,2026-11-01,,,,1.0
 cathrynlavery/diagram-design,2026-11-20,,325.1333333333333,,1.0
 cathrynlavery/diagram-design,2026-11-21,,,0.0,1.0
 cathrynlavery/diagram-design,2026-11-22,,,0.0,1.0
@@ -140,6 +137,7 @@ cathrynlavery/diagram-design,2026-11-27,753.2857142857143,,0.0,1.0
 cathrynlavery/diagram-design,2026-11-28,735.1428571428571,,0.0,1.0
 cathrynlavery/diagram-design,2026-11-29,736.5714285714286,,0.0,1.0
 cathrynlavery/diagram-design,2026-11-30,747.8571428571429,,0.0,1.0
+cathrynlavery/diagram-design,2026-12-01,799.5714285714286,,0.0,1.0
 cjpais/Handy,2026-11-02,,,,1.0
 cloudflare/security-audit-skill,2026-11-07,1437.7142857142858,1266.8,,1.0
 cloudflare/security-audit-skill,2026-11-08,1495.2857142857142,1319.0333333333333,15.0,1.0
@@ -156,6 +154,7 @@ cursor/plugins,2026-11-27,317.57142857142856,182.9,0.0,1.0
 cursor/plugins,2026-11-28,306.42857142857144,185.23333333333332,0.0,1.0
 cursor/plugins,2026-11-29,293.85714285714283,187.33333333333334,0.0,1.0
 cursor/plugins,2026-11-30,270.85714285714283,190.56666666666666,0.0,1.0
+cursor/plugins,2026-12-01,259.57142857142856,195.8,0.0,1.0
 dream-num/univer,2026-11-15,,,,1.0
 dream-num/univer,2026-11-16,,,6.0,1.0
 dream-num/univer,2026-11-17,,,-2.0,1.0
@@ -176,6 +175,7 @@ elementalsouls/Claude-BugHunter,2026-11-27,1734.4285714285713,621.2333333333333,
 elementalsouls/Claude-BugHunter,2026-11-28,1677.2857142857142,674.8666666666667,0.0,1.0
 elementalsouls/Claude-BugHunter,2026-11-29,1599.7142857142858,722.0666666666667,0.0,1.0
 elementalsouls/Claude-BugHunter,2026-11-30,1525.7142857142858,762.7666666666667,0.0,1.0
+elementalsouls/Claude-BugHunter,2026-12-01,1534.5714285714287,808.0666666666667,0.0,1.0
 etcd-io/etcd,2026-11-07,,,,1.0
 firecrawl/firecrawl,2026-11-20,,,,1.0
 firecrawl/firecrawl,2026-11-21,,,0.0,1.0
@@ -188,6 +188,7 @@ firecrawl/firecrawl,2026-11-27,949.8571428571429,,0.0,1.0
 firecrawl/firecrawl,2026-11-28,905.5714285714286,,0.0,1.0
 firecrawl/firecrawl,2026-11-29,868.0,,0.0,1.0
 firecrawl/firecrawl,2026-11-30,848.8571428571429,,0.0,1.0
+firecrawl/firecrawl,2026-12-01,848.7142857142857,,0.0,1.0
 floci-io/floci,2026-11-04,,,,1.0
 floci-io/floci,2026-11-05,,,4.0,1.0
 floci-io/floci,2026-11-06,,,-10.0,1.0
@@ -218,6 +219,7 @@ google-labs-code/stitch-skills,2026-11-27,374.14285714285717,153.63333333333333,
 google-labs-code/stitch-skills,2026-11-28,373.7142857142857,163.73333333333332,0.0,1.0
 google-labs-code/stitch-skills,2026-11-29,369.57142857142856,173.66666666666666,0.0,1.0
 google-labs-code/stitch-skills,2026-11-30,341.0,184.3,0.0,1.0
+google-labs-code/stitch-skills,2026-12-01,365.0,201.43333333333334,0.0,1.0
 google-research/paper-orchestra,2026-11-17,,,,1.0
 google-research/paper-orchestra,2026-11-18,,,-3.0,1.0
 google-research/paper-orchestra,2026-11-19,,,7.0,1.0
@@ -242,20 +244,19 @@ jingyaogong/minimind,2026-11-27,672.0,,0.0,1.0
 jingyaogong/minimind,2026-11-28,644.5714285714286,,0.0,1.0
 jingyaogong/minimind,2026-11-29,626.4285714285714,,0.0,1.0
 jingyaogong/minimind,2026-11-30,606.5714285714286,,0.0,1.0
+jingyaogong/minimind,2026-12-01,618.0,,0.0,1.0
 jquery/jquery,2026-11-19,,,,1.0
 kajisho5/ffmpeg-skill,2026-11-17,,,,1.0
 karpathy/nanochat,2026-11-03,,,,1.0
 kornia/kornia,2026-11-02,,,,1.0
 kornia/kornia,2026-11-03,,,0.0,1.0
-lightpanda-io/browser,2026-11-01,,,,1.0
-lightpanda-io/browser,2026-11-02,,,7.0,1.0
+lightpanda-io/browser,2026-11-02,,,,1.0
 louislam/uptime-kuma,2026-11-14,,,,1.0
 louislam/uptime-kuma,2026-11-15,,,-4.0,1.0
 lz4/lz4,2026-11-06,,,,1.0
 lz4/lz4,2026-11-07,,,-4.0,1.0
 martin-olivier/airgorah,2026-11-15,,,,1.0
-mattpocock/skills,2026-11-01,,1151.1666666666667,,1.0
-mattpocock/skills,2026-11-03,,1168.2666666666667,-9.0,1.0
+mattpocock/skills,2026-11-03,,1168.2666666666667,,1.0
 mattpocock/skills,2026-11-04,,,6.0,1.0
 mattpocock/skills,2026-11-05,,,2.0,1.0
 mattpocock/skills,2026-11-06,,1243.5666666666666,1.0,1.0
@@ -275,8 +276,7 @@ meta/astryx,2026-11-12,,,0.0,1.0
 meta/astryx,2026-11-13,,,-9.0,1.0
 microsoft/VibeVoice,2026-11-06,,,,1.0
 microsoft/vscode,2026-11-07,,,,1.0
-milind-soni/OpenMausBot,2026-11-01,,,,1.0
-milind-soni/OpenMausBot,2026-11-02,,,1.0,1.0
+milind-soni/OpenMausBot,2026-11-02,,,,1.0
 milind-soni/OpenMausBot,2026-11-08,1011.0,,-4.0,1.0
 milind-soni/OpenMausBot,2026-11-09,1088.7142857142858,,6.0,1.0
 milind-soni/OpenMausBot,2026-11-10,1189.2857142857142,,-8.0,1.0
@@ -291,6 +291,7 @@ mjmirza/app-store-compliance,2026-11-27,723.7142857142857,,0.0,1.0
 mjmirza/app-store-compliance,2026-11-28,739.2857142857143,,0.0,1.0
 mjmirza/app-store-compliance,2026-11-29,749.5714285714286,,0.0,1.0
 mjmirza/app-store-compliance,2026-11-30,728.4285714285714,,0.0,1.0
+mjmirza/app-store-compliance,2026-12-01,679.7142857142857,,0.0,1.0
 mpv-player/mpv,2026-11-07,,,,1.0
 mvanhorn/last30days-skill,2026-11-17,,,,1.0
 mvanhorn/last30days-skill,2026-11-18,,,7.0,1.0
@@ -306,6 +307,7 @@ mvanhorn/last30days-skill,2026-11-27,727.1428571428571,,0.0,1.0
 mvanhorn/last30days-skill,2026-11-28,724.5714285714286,,0.0,1.0
 mvanhorn/last30days-skill,2026-11-29,720.4285714285714,,0.0,1.0
 mvanhorn/last30days-skill,2026-11-30,699.7142857142857,,0.0,1.0
+mvanhorn/last30days-skill,2026-12-01,698.1428571428571,,0.0,1.0
 n8n-io/n8n,2026-11-19,,,,1.0
 nginx/nginx,2026-11-20,,,,1.0
 nginx/nginx,2026-11-21,,,0.0,1.0
@@ -318,12 +320,12 @@ nginx/nginx,2026-11-27,165.0,,0.0,1.0
 nginx/nginx,2026-11-28,154.0,,0.0,1.0
 nginx/nginx,2026-11-29,144.85714285714286,,0.0,1.0
 nginx/nginx,2026-11-30,141.28571428571428,,0.0,1.0
+nginx/nginx,2026-12-01,142.71428571428572,,0.0,1.0
 nodejs/node,2026-11-13,,,,1.0
 nushell/nushell,2026-11-07,,,,1.0
 nvm-sh/nvm,2026-11-13,,,,1.0
 nvm-sh/nvm,2026-11-19,,,-3.0,1.0
-obra/superpowers,2026-11-01,805.1428571428571,537.6666666666666,,1.0
-obra/superpowers,2026-11-18,,,-1.0,1.0
+obra/superpowers,2026-11-18,,,,1.0
 obra/superpowers,2026-11-19,,,-5.0,1.0
 obra/superpowers,2026-11-20,,,12.0,1.0
 obra/superpowers,2026-11-21,,,0.0,1.0
@@ -336,6 +338,7 @@ obra/superpowers,2026-11-27,782.0,704.9,0.0,1.0
 obra/superpowers,2026-11-28,792.7142857142857,696.8666666666667,0.0,1.0
 obra/superpowers,2026-11-29,776.7142857142857,683.6666666666666,0.0,1.0
 obra/superpowers,2026-11-30,822.1428571428571,688.0,0.0,1.0
+obra/superpowers,2026-12-01,855.7142857142857,708.9333333333333,0.0,1.0
 openai/codex-security,2026-11-12,,,,1.0
 openai/codex-security,2026-11-13,,,7.0,1.0
 openai/codex-security,2026-11-14,,,-1.0,1.0
@@ -352,13 +355,12 @@ openvinotoolkit/openvino,2026-11-27,177.14285714285714,,0.0,1.0
 openvinotoolkit/openvino,2026-11-28,163.71428571428572,,0.0,1.0
 openvinotoolkit/openvino,2026-11-29,155.14285714285714,,0.0,1.0
 openvinotoolkit/openvino,2026-11-30,150.71428571428572,,0.0,1.0
+openvinotoolkit/openvino,2026-12-01,151.14285714285714,,0.0,1.0
 p-e-w/heretic,2026-11-03,,,,1.0
 p-e-w/heretic,2026-11-04,,,9.0,1.0
 paperclipai/paperclip,2026-11-03,406.2857142857143,458.7,,1.0
 patchy631/ai-engineering-hub,2026-11-02,,,,1.0
-pbakaus/impeccable,2026-11-01,1718.7142857142858,849.3,,1.0
-pingdotgg/t3code,2026-11-01,531.1428571428571,332.43333333333334,,1.0
-pingdotgg/t3code,2026-11-02,989.4285714285714,420.96666666666664,0.0,1.0
+pingdotgg/t3code,2026-11-02,989.4285714285714,420.96666666666664,,1.0
 pingdotgg/t3code,2026-11-03,1395.7142857142858,524.3666666666667,-3.0,1.0
 pookjw/HermesEnabler,2026-11-13,,,,1.0
 prometheus/prometheus,2026-11-07,,,,1.0
@@ -390,8 +392,7 @@ sveltejs/svelte,2026-11-19,,,2.0,1.0
 symfony/symfony,2026-11-07,,,,1.0
 tailscale/tailcat,2026-11-14,,,,1.0
 tailwindlabs/tailwindcss,2026-11-08,,,,1.0
-thedotmack/claude-mem,2026-11-01,653.5714285714286,423.5,,1.0
-thedotmack/claude-mem,2026-11-02,836.0,467.03333333333336,0.0,1.0
+thedotmack/claude-mem,2026-11-02,836.0,467.03333333333336,,1.0
 thedotmack/claude-mem,2026-11-03,1036.4285714285713,522.7,-1.0,1.0
 thedotmack/claude-mem,2026-11-04,1142.142857142857,558.0,1.0,1.0
 thedotmack/claude-mem,2026-11-05,1260.2857142857142,575.4,-4.0,1.0
@@ -406,6 +407,7 @@ toeverything/AFFiNE,2026-11-27,540.7142857142857,,0.0,1.0
 toeverything/AFFiNE,2026-11-28,521.5714285714286,,0.0,1.0
 toeverything/AFFiNE,2026-11-29,514.2857142857143,,0.0,1.0
 toeverything/AFFiNE,2026-11-30,503.85714285714283,,0.0,1.0
+toeverything/AFFiNE,2026-12-01,504.2857142857143,,0.0,1.0
 togg53192-cmd/jailbreaks,2026-11-02,,,,1.0
 tokio-rs/topcoat,2026-11-11,,,,1.0
 tradermonty/claude-trading-skills,2026-11-14,,,,1.0
@@ -422,7 +424,6 @@ vercel-labs/agent-desktop,2026-11-03,,,,1.0
 vercel-labs/agent-desktop,2026-11-04,,,-1.0,1.0
 vercel-labs/agent-desktop,2026-11-05,,,-4.0,1.0
 vercel-labs/agent-desktop,2026-11-06,,,0.0,1.0
-vorssaint/vorssaint-utils,2026-11-01,,,,1.0
 we-promise/sure,2026-11-11,,,,1.0
 we-promise/sure,2026-11-12,,,-1.0,1.0
 we-promise/sure,2026-11-13,,,2.0,1.0
@@ -441,3 +442,4 @@ zhouxiaoka/autoclip,2026-11-27,806.2857142857143,,0.0,1.0
 zhouxiaoka/autoclip,2026-11-28,768.4285714285714,,0.0,1.0
 zhouxiaoka/autoclip,2026-11-29,756.2857142857143,,0.0,1.0
 zhouxiaoka/autoclip,2026-11-30,737.7142857142857,,0.0,1.0
+zhouxiaoka/autoclip,2026-12-01,729.2857142857143,,0.0,1.0
