@@ -1,5 +1,4 @@
 repo_full_name,snapshot_date,rank_momentum
-AgriciDaniel/claude-seo,2026-11-03,-1
 AgriciDaniel/claude-seo,2026-11-04,-2
 AgriciDaniel/claude-seo,2026-11-05,-7
 ChromeDevTools/chrome-devtools-mcp,2026-11-19,2
@@ -15,6 +14,7 @@ ChromeDevTools/chrome-devtools-mcp,2026-11-28,0
 ChromeDevTools/chrome-devtools-mcp,2026-11-29,0
 ChromeDevTools/chrome-devtools-mcp,2026-11-30,0
 ChromeDevTools/chrome-devtools-mcp,2026-12-01,0
+ChromeDevTools/chrome-devtools-mcp,2026-12-02,0
 D4Vinci/Scrapling,2026-11-08,7
 D4Vinci/Scrapling,2026-11-09,-1
 D4Vinci/Scrapling,2026-11-10,0
@@ -40,18 +40,16 @@ GoogleChrome/modern-web-guidance-src,2026-11-28,0
 GoogleChrome/modern-web-guidance-src,2026-11-29,0
 GoogleChrome/modern-web-guidance-src,2026-11-30,0
 GoogleChrome/modern-web-guidance-src,2026-12-01,0
+GoogleChrome/modern-web-guidance-src,2026-12-02,0
 HKUDS/DeepTutor,2026-11-07,-5
-JetBrains/thinkrail,2026-11-03,0
 JetBrains/thinkrail,2026-11-04,0
 JetBrains/thinkrail,2026-11-05,-2
-Leonxlnx/taste-skill,2026-11-03,0
 Leonxlnx/taste-skill,2026-11-06,-3
 NVIDIA/auto-ontology,2026-11-10,0
 NVIDIA/auto-ontology,2026-11-11,0
 NVIDIA/auto-ontology,2026-11-12,0
 NVIDIA/auto-ontology,2026-11-13,-3
 NVIDIA/auto-ontology,2026-11-14,-3
-Nutlope/hallmark,2026-11-03,0
 Nutlope/hallmark,2026-11-04,0
 Nutlope/hallmark,2026-11-05,-1
 Nutlope/hallmark,2026-11-06,0
@@ -60,7 +58,6 @@ Nutlope/hallmark,2026-11-08,-2
 Nutlope/hallmark,2026-11-09,-1
 Nutlope/hallmark,2026-11-10,-5
 Renhuai123/ziwei-doushu,2026-11-09,-5
-TauricResearch/TradingAgents,2026-11-03,-2
 TauricResearch/TradingAgents,2026-11-04,-1
 The-PR-Agent/pr-agent,2026-11-07,2
 The-PR-Agent/pr-agent,2026-11-08,-2
@@ -76,7 +73,6 @@ addyosmani/agent-skills,2026-11-15,0
 addyosmani/agent-skills,2026-11-16,-1
 addyosmani/agent-skills,2026-11-17,-1
 addyosmani/agent-skills,2026-11-18,-2
-affaan-m/ECC,2026-11-03,-1
 affaan-m/ECC,2026-11-04,-1
 ag-ui-protocol/ag-ui,2026-11-20,4
 ag-ui-protocol/ag-ui,2026-11-21,0
@@ -90,6 +86,7 @@ ag-ui-protocol/ag-ui,2026-11-28,0
 ag-ui-protocol/ag-ui,2026-11-29,0
 ag-ui-protocol/ag-ui,2026-11-30,0
 ag-ui-protocol/ag-ui,2026-12-01,0
+ag-ui-protocol/ag-ui,2026-12-02,0
 alibaba/open-code-review,2026-11-18,3
 alibaba/open-code-review,2026-11-19,3
 alibaba/open-code-review,2026-11-20,1
@@ -104,8 +101,8 @@ alibaba/open-code-review,2026-11-28,0
 alibaba/open-code-review,2026-11-29,0
 alibaba/open-code-review,2026-11-30,0
 alibaba/open-code-review,2026-12-01,0
+alibaba/open-code-review,2026-12-02,0
 anthropics/claude-quickstarts,2026-11-15,2
-anthropics/skills,2026-11-03,2
 anthropics/skills,2026-11-04,3
 anthropics/skills,2026-11-05,2
 anthropics/skills,2026-11-06,2
@@ -138,9 +135,9 @@ backnotprop/plannotator,2026-11-28,0
 backnotprop/plannotator,2026-11-29,0
 backnotprop/plannotator,2026-11-30,0
 backnotprop/plannotator,2026-12-01,0
+backnotprop/plannotator,2026-12-02,0
 calesthio/OpenMontage,2026-11-06,2
 calesthio/OpenMontage,2026-11-07,-1
-cloudflare/security-audit-skill,2026-11-03,-3
 cloudflare/security-audit-skill,2026-11-04,-4
 cloudflare/security-audit-skill,2026-11-10,0
 cloudflare/security-audit-skill,2026-11-11,3
@@ -159,7 +156,7 @@ dream-num/univer,2026-11-28,0
 dream-num/univer,2026-11-29,0
 dream-num/univer,2026-11-30,0
 dream-num/univer,2026-12-01,0
-ghostty-org/ghostty,2026-11-03,2
+dream-num/univer,2026-12-02,0
 ghostty-org/ghostty,2026-11-04,3
 ghostty-org/ghostty,2026-11-05,1
 ghostty-org/ghostty,2026-11-06,-4
@@ -182,6 +179,7 @@ google-labs-code/stitch-skills,2026-11-28,0
 google-labs-code/stitch-skills,2026-11-29,0
 google-labs-code/stitch-skills,2026-11-30,0
 google-labs-code/stitch-skills,2026-12-01,0
+google-labs-code/stitch-skills,2026-12-02,0
 google/elephant-goldfish-model,2026-11-15,0
 google/elephant-goldfish-model,2026-11-16,-4
 google/elephant-goldfish-model,2026-11-17,0
@@ -191,7 +189,6 @@ hyprwm/Hyprland,2026-11-06,2
 hyprwm/Hyprland,2026-11-07,-1
 hyprwm/Hyprland,2026-11-08,-2
 hyprwm/Hyprland,2026-11-09,-3
-jakubkrehel/skills,2026-11-03,1
 jakubkrehel/skills,2026-11-04,0
 jakubkrehel/skills,2026-11-05,1
 jakubkrehel/skills,2026-11-06,-3
@@ -209,6 +206,7 @@ kajisho5/ffmpeg-skill,2026-11-28,0
 kajisho5/ffmpeg-skill,2026-11-29,0
 kajisho5/ffmpeg-skill,2026-11-30,0
 kajisho5/ffmpeg-skill,2026-12-01,0
+kajisho5/ffmpeg-skill,2026-12-02,0
 mattpocock/skills,2026-11-09,0
 mattpocock/skills,2026-11-10,-2
 mattpocock/skills,2026-11-11,6
@@ -238,6 +236,7 @@ meta/astryx,2026-11-28,0
 meta/astryx,2026-11-29,0
 meta/astryx,2026-11-30,0
 meta/astryx,2026-12-01,0
+meta/astryx,2026-12-02,0
 milind-soni/OpenMausBot,2026-11-07,0
 milind-soni/OpenMausBot,2026-11-08,-1
 milind-soni/OpenMausBot,2026-11-09,2
@@ -248,7 +247,6 @@ milind-soni/OpenMausBot,2026-11-13,2
 milind-soni/OpenMausBot,2026-11-14,-1
 milind-soni/OpenMausBot,2026-11-15,-3
 milind-soni/OpenMausBot,2026-11-16,-2
-multica-ai/andrej-karpathy-skills,2026-11-03,-1
 multica-ai/andrej-karpathy-skills,2026-11-04,0
 multica-ai/andrej-karpathy-skills,2026-11-05,-1
 multica-ai/andrej-karpathy-skills,2026-11-06,-2
@@ -265,12 +263,13 @@ mvanhorn/last30days-skill,2026-11-28,0
 mvanhorn/last30days-skill,2026-11-29,0
 mvanhorn/last30days-skill,2026-11-30,0
 mvanhorn/last30days-skill,2026-12-01,0
+mvanhorn/last30days-skill,2026-12-02,0
 n8n-io/nod,2026-11-27,0
 n8n-io/nod,2026-11-28,0
 n8n-io/nod,2026-11-29,0
 n8n-io/nod,2026-11-30,0
 n8n-io/nod,2026-12-01,0
-obra/superpowers,2026-11-03,1
+n8n-io/nod,2026-12-02,0
 obra/superpowers,2026-11-04,1
 obra/superpowers,2026-11-05,-1
 obra/superpowers,2026-11-06,-3
@@ -280,15 +279,14 @@ obsidianmd/obsidian-skills,2026-11-28,0
 obsidianmd/obsidian-skills,2026-11-29,0
 obsidianmd/obsidian-skills,2026-11-30,0
 obsidianmd/obsidian-skills,2026-12-01,0
+obsidianmd/obsidian-skills,2026-12-02,0
 openai/codex-security,2026-11-18,0
 openai/codex-security,2026-11-19,-1
-pbakaus/impeccable,2026-11-03,-1
 pbakaus/impeccable,2026-11-04,-2
 pbakaus/impeccable,2026-11-05,1
 pbakaus/impeccable,2026-11-06,-5
 pbakaus/impeccable,2026-11-07,1
 pbakaus/impeccable,2026-11-08,-9
-pingdotgg/t3code,2026-11-03,2
 pingdotgg/t3code,2026-11-04,3
 pingdotgg/t3code,2026-11-05,0
 pingdotgg/t3code,2026-11-06,0
@@ -308,11 +306,11 @@ pookjw/HermesEnabler,2026-11-28,0
 pookjw/HermesEnabler,2026-11-29,0
 pookjw/HermesEnabler,2026-11-30,0
 pookjw/HermesEnabler,2026-12-01,0
+pookjw/HermesEnabler,2026-12-02,0
 sherlock-project/sherlock,2026-11-15,-1
 sherlock-project/sherlock,2026-11-16,-1
 sherlock-project/sherlock,2026-11-17,-5
 shiyu-coder/Kronos,2026-11-08,0
-thedotmack/claude-mem,2026-11-03,2
 thedotmack/claude-mem,2026-11-04,0
 thedotmack/claude-mem,2026-11-05,1
 thedotmack/claude-mem,2026-11-06,0
@@ -334,6 +332,7 @@ tradermonty/claude-trading-skills,2026-11-28,0
 tradermonty/claude-trading-skills,2026-11-29,0
 tradermonty/claude-trading-skills,2026-11-30,0
 tradermonty/claude-trading-skills,2026-12-01,0
+tradermonty/claude-trading-skills,2026-12-02,0
 vercel-labs/agent-browser,2026-11-09,0
 vercel-labs/agent-browser,2026-11-10,3
 vercel-labs/agent-browser,2026-11-11,2
@@ -364,5 +363,6 @@ we-promise/sure,2026-11-28,0
 we-promise/sure,2026-11-29,0
 we-promise/sure,2026-11-30,0
 we-promise/sure,2026-12-01,0
+we-promise/sure,2026-12-02,0
 zed-industries/zed,2026-11-13,1
 zed-industries/zed,2026-11-14,-4
