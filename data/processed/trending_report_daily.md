@@ -1,180 +1,123 @@
-# GitHub Trending 洞察报告 · 2026-12-04
+# GitHub Trending 洞察报告 · 2026-12-05
 
-- 生成时间 (UTC): `2026-12-04T01:22:18Z`
+- 生成时间 (UTC): `2026-12-05T08:15:27Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-04` · 仓库数: 16
+- snapshot_date: `2026-12-05` · 仓库数: 11
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 16 |
-| 榜单 Star 合计 | 1,130,383 |
-| 本周期新增 Star | +9,603 |
-| 覆盖语言数 | 6 |
-| 有 7 天速度的仓库数 | 16 |
+| 趋势仓库数 | 11 |
+| 榜单 Star 合计 | 740,246 |
+| 本周期新增 Star | +2,211 |
+| 覆盖语言数 | 5 |
+| 有 7 天速度的仓库数 | 2 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | python | 34,485 | +1,422 | 1,332.7 | 962.9 | +0 |
-| 2 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | typescript | 216,272 | +966 | 723.3 | — | +0 |
-| 3 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | python | 24,282 | +833 | 686.6 | — | +0 |
-| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | python | 80,237 | +689 | 660.4 | — | +0 |
-| 5 | [obra/superpowers](https://github.com/obra/superpowers) | shell | 332,274 | +904 | 639.4 | 675.6 | +0 |
-| 6 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | html | 78,593 | +759 | 636.9 | — | +0 |
-| 7 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | python | 21,588 | +694 | 616.4 | — | +0 |
-| 8 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | python | 70,559 | +585 | 563.6 | — | +0 |
-| 9 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | shell | 10,971 | +402 | 535.0 | — | +0 |
-| 10 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | python | 75,298 | +513 | 479.4 | — | +0 |
+| 1 | [cursor/plugins](https://github.com/cursor/plugins) | typescript | 21,741 | +279 | 238.1 | — | -4 |
+| 2 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | typescript | 60,718 | +158 | 151.4 | — | +3 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +0 | 排名不变 |
-| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | +0 | 排名不变 |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +0 | 排名不变 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | +0 | 排名不变 |
-| [cursor/plugins](https://github.com/cursor/plugins) | +0 | 排名不变 |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +0 | 排名不变 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | +0 | 排名不变 |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +0 | 排名不变 |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | +0 | 排名不变 |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | +0 | 排名不变 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +0 | 排名不变 |
-| [nginx/nginx](https://github.com/nginx/nginx) | +0 | 排名不变 |
-| [obra/superpowers](https://github.com/obra/superpowers) | +0 | 排名不变 |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | +0 | 排名不变 |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | +0 | 排名不变 |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +0 | 排名不变 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | +11 | 排名上升 |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +3 | 排名上升 |
+| [cursor/plugins](https://github.com/cursor/plugins) | -4 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 7 | 43.8% |
-| typescript | 4 | 25.0% |
-| shell | 2 | 12.5% |
-| c | 1 | 6.2% |
-| c++ | 1 | 6.2% |
-| html | 1 | 6.2% |
+| typescript | 5 | 45.5% |
+| python | 2 | 18.2% |
+| c++ | 1 | 9.1% |
+| kotlin | 1 | 9.1% |
+| shell | 1 | 9.1% |
 
 ## 5. 仓库明细
 
-### 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+### 1. [mattpocock/skills](https://github.com/mattpocock/skills)
 
-- 描述: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-- 指标: stars 34,485 · forks 3,373 · open_issues 15 · language python
-- 本周期新增 (daily): +1,422 Star
-- topics: `ai-security`, `anthropic`, `application-security`, `bug-bounty`, `bugbounty`, `bugcrowd`, `claude`, `claude-code`, `claude-skills`, `ethical-hacking`, `hackerone`, `offensive-security`, `pentesting`, `red-team`, `security-tools`, `web-security`
-
-### 2. [obra/superpowers](https://github.com/obra/superpowers)
-
-- 描述: An agentic skills framework & software development methodology that works.
-- 指标: stars 332,274 · forks 29,729 · open_issues 389 · language shell
-- 本周期新增 (daily): +904 Star
-- topics: `ai`, `brainstorming`, `coding`, `obra`, `sdlc`, `skills`, `subagent-driven-development`, `superpowers`
-
-### 3. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-
-- 描述: "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
-- 指标: stars 70,559 · forks 6,615 · open_issues 385 · language python
-- 本周期新增 (daily): +585 Star
+- 描述: Skills for Real Engineers. Straight from my .agents directory.
+- 指标: stars 339,844 · forks 28,768 · open_issues 247 · language shell
+- 本周期新增 (daily): +694 Star
 - topics: —
 
-### 4. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+### 2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
-- 描述: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- 指标: stars 75,298 · forks 9,974 · open_issues 75 · language python
-- 本周期新增 (daily): +513 Star
-- topics: `artificial-intelligence`, `large-language-model`
+- 描述: Bitcoin Core integration/staging tree
+- 指标: stars 91,128 · forks 39,568 · open_issues 882 · language c++
+- 本周期新增 (daily): +49 Star
+- topics: `bitcoin`, `c-plus-plus`, `cryptocurrency`, `cryptography`, `p2p`
 
-### 5. [cursor/plugins](https://github.com/cursor/plugins)
+### 3. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+- 描述: The Open Standard for Generative UI
+- 指标: stars 17,499 · forks 1,233 · open_issues 227 · language typescript
+- 本周期新增 (daily): +231 Star
+- topics: `ag-ui`, `agent`, `agents`, `ai`, `generative-ui`, `javascript`, `langchain`, `llm`, `mastra`, `react`
+
+### 4. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
+- 描述: —
+- 指标: stars 20,558 · forks 2,991 · open_issues 461 · language python
+- 本周期新增 (daily): +297 Star
+- topics: —
+
+### 5. [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)
+
+- 描述: 🎓 Um caminho para a educação autodidata em Ciência da Computação!
+- 指标: stars 21,363 · forks 1,767 · open_issues 10 · language —
+- 本周期新增 (daily): +59 Star
+- topics: `awesome-list`, `brasil`, `ciencia-da-computacao`, `computer-science`, `curriculo`, `cursos`, `hacktoberfest`
+
+### 6. [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)
+
+- 描述: A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
+- 指标: stars 3,206 · forks 398 · open_issues 5 · language kotlin
+- 本周期新增 (daily): +135 Star
+- topics: `android`, `containerization`, `docker`, `droidspaces`, `kernelsu`, `lxc`, `namespaces`, `rooting`
+
+### 7. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+- 描述: Autonomous Hacking Agent for Red Team
+- 指标: stars 7,343 · forks 1,484 · open_issues 14 · language python
+- 本周期新增 (daily): +28 Star
+- topics: `agent`, `ai`, `ai-penetration-testing`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
+
+### 8. [Infisical/infisical](https://github.com/Infisical/infisical)
+
+- 描述: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+- 指标: stars 31,517 · forks 2,616 · open_issues 890 · language typescript
+- 本周期新增 (daily): +66 Star
+- topics: `acme`, `agents`, `ai-agents`, `certificate-management`, `devsecops`, `environment-variables`, `kubernetes`, `open-source`, `pam`, `pki`, `postgres`, `private-ca`, `privileged-access-management`, `secret-management`, `secret-manager`, `secrets`, `secrets-management`, `security`, `security-tools`, `vault`
+
+### 9. [cursor/plugins](https://github.com/cursor/plugins)
 
 - 描述: Cursor plugin specification and official plugins
-- 指标: stars 21,380 · forks 2,532 · open_issues 747 · language typescript
-- 本周期新增 (daily): +290 Star
+- 指标: stars 21,741 · forks 2,668 · open_issues 754 · language typescript
+- 本周期新增 (daily): +279 Star
 - topics: —
 
-### 6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### 10. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-- 描述: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- 指标: stars 216,272 · forks 11,538 · open_issues 879 · language typescript
-- 本周期新增 (daily): +966 Star
-- topics: `ai`, `ai-agents`, `ai-crawler`, `ai-scraping`, `ai-search`, `crawler`, `data-extraction`, `html-to-markdown`, `llm`, `markdown`, `scraper`, `scraping`, `web-crawler`, `web-data`, `web-data-extraction`, `web-scraper`, `web-scraping`, `web-search`, `webscraping`
+- 描述: Chrome DevTools for coding agents
+- 指标: stars 60,718 · forks 4,947 · open_issues 77 · language typescript
+- 本周期新增 (daily): +158 Star
+- topics: `browser`, `chrome`, `chrome-devtools`, `debugging`, `devtools`, `mcp`, `mcp-server`, `puppeteer`
 
-### 7. [nginx/nginx](https://github.com/nginx/nginx)
+### 11. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
-- 描述: The official NGINX Open Source repository.
-- 指标: stars 34,358 · forks 8,695 · open_issues 516 · language c
-- 本周期新增 (daily): +119 Star
-- topics: `content-cache`, `http`, `http2`, `http3`, `https`, `load-balancer`, `mail-proxy-server`, `nginx`, `quic`, `reverse-proxy`, `security`, `tcp-proxy-server`, `tls`, `udp-proxy-server`, `web-server`
-
-### 8. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
-
-- 描述: OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-- 指标: stars 13,748 · forks 4,051 · open_issues 1,302 · language c++
-- 本周期新增 (daily): +126 Star
-- topics: `ai`, `computer-vision`, `deep-learning`, `deploy-ai`, `diffusion-models`, `generative-ai`, `good-first-issue`, `inference`, `llm-inference`, `natural-language-processing`, `nlp`, `openvino`, `optimize-ai`, `performance-boost`, `recommendation-system`, `speech-recognition`, `stable-diffusion`, `transformers`, `yolo`
-
-### 9. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-
-- 描述: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-- 指标: stars 78,593 · forks 5,464 · open_issues 39 · language html
-- 本周期新增 (daily): +759 Star
-- topics: `agent-skills`, `claude-code`, `codex`, `data-visualization`, `diagrams`, `drawio`, `mermaid`, `svg`
-
-### 10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-- 描述: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- 指标: stars 80,237 · forks 7,392 · open_issues 38 · language python
-- 本周期新增 (daily): +689 Star
-- topics: `agent-skills`, `artificial-intelligence`, `automation`, `bot`, `command-line`, `data-science`, `dsh`, `dsh-plugin`, `golang`, `instagram`, `llms`, `nlp`, `osint`, `polymarket`, `python3`, `reddit`, `terminal`, `tiktok`, `twitter`, `youtube`
-
-### 11. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-
-- 描述: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-- 指标: stars 16,142 · forks 1,846 · open_issues 21 · language typescript
-- 本周期新增 (daily): +490 Star
-- topics: —
-
-### 12. [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
-
-- 描述: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
-- 指标: stars 10,971 · forks 890 · open_issues 28 · language shell
-- 本周期新增 (daily): +402 Star
-- topics: `accessibility`, `ai-agents`, `android`, `app-review-guidelines`, `app-store`, `app-store-connect`, `app-store-rejection`, `app-store-review`, `claude-code`, `coppa`, `data-safety`, `eu-ai-act`, `gdpr`, `google-play`, `google-play-policy`, `ios`, `mobile-compliance`, `play-console`, `pre-submission-checklist`, `privacy-manifest`
-
-### 13. [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
-
-- 描述: The open-source agent for CI/CD reliability.
-- 指标: stars 18,035 · forks 2,423 · open_issues 38 · language python
-- 本周期新增 (daily): +365 Star
-- topics: `alerting`, `ci-cd`, `cli`, `datadog`, `devops`, `gitlab-ci`, `grafana`, `incident-management`, `llm`, `observability`, `ollama`, `remediation`, `root-cause-analysis`, `site-reliability-engineering`, `slack`
-
-### 14. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
-
-- 描述: There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
-- 指标: stars 82,161 · forks 6,168 · open_issues 679 · language typescript
-- 本周期新增 (daily): +446 Star
-- topics: `app`, `crdt`, `editor`, `electron`, `knowledge-base`, `markdown`, `miro`, `notes`, `notion`, `notion-alternative`, `rust`, `rust-lang`, `rust-language`, `table`, `tableview`, `whiteboard`, `wiki`, `workspace`
-
-### 15. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
-
-- 描述: The only downloader you need. 下载器的集大成者。
-- 指标: stars 24,282 · forks 1,716 · open_issues 104 · language python
-- 本周期新增 (daily): +833 Star
-- topics: `async`, `asyncio`, `bittorent`, `bt`, `cross-platform`, `download-manager`, `downloader`, `fluent-design`, `ftp`, `http3`, `magnet`, `pyqt`, `pyside6`, `python`, `qt`, `quic`, `react`, `software`, `streaming`
-
-### 16. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
-
-- 描述: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-- 指标: stars 21,588 · forks 2,989 · open_issues 39 · language python
-- 本周期新增 (daily): +694 Star
-- topics: `ai-agent`, `ai-video-editor`, `claude-code`, `content-repurposing`, `desktop-app`, `douyin`, `instagram-reels`, `local-first`, `mcp`, `mcp-server`, `open-source`, `opusclip-alternative`, `podcast`, `subtitles`, `tiktok`, `video-clipping`, `video-editing-software`, `whisper`, `xiaohongshu`, `youtube-shorts`
+- 描述: TradingAgents: Towards Agentic Finance Research
+- 指标: stars 125,329 · forks 23,966 · open_issues 159 · language typescript
+- 本周期新增 (daily): +215 Star
+- topics: `agent`, `finance`, `llm`, `multiagent`, `trading`
 
 ## 6. 口径与方法
 

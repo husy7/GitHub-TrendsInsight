@@ -2,7 +2,7 @@ repo_full_name,snapshot_date,rank_momentum
 ChromeDevTools/chrome-devtools-mcp,2026-11-15,8
 ChromeDevTools/chrome-devtools-mcp,2026-11-16,-1
 ChromeDevTools/chrome-devtools-mcp,2026-11-17,-8
-D4Vinci/Scrapling,2026-11-06,9
+ChromeDevTools/chrome-devtools-mcp,2026-12-05,3
 DeanChensj/jiangshan-map,2026-11-19,-9
 GoogleChrome/modern-web-guidance-src,2026-11-13,2
 GoogleChrome/modern-web-guidance-src,2026-11-14,-1
@@ -22,11 +22,9 @@ HKUDS/CLI-Anything,2026-11-30,0
 HKUDS/CLI-Anything,2026-12-01,0
 HKUDS/CLI-Anything,2026-12-02,0
 HKUDS/CLI-Anything,2026-12-04,0
-JiaFeiMiao-K-Cat/DiscImageStudio,2026-11-06,-3
 Likely7/Veyra-NRVideo,2026-11-15,-3
 NVIDIA/SkillEvaluator,2026-11-17,2
 NVIDIA/SkillEvaluator,2026-11-19,5
-NVIDIA/auto-ontology,2026-11-06,0
 NVIDIA/auto-ontology,2026-11-07,-1
 QwenLM/qwen-code,2026-11-15,0
 Tencent/LoopForge,2026-11-16,6
@@ -109,6 +107,7 @@ cursor/plugins,2026-11-30,0
 cursor/plugins,2026-12-01,0
 cursor/plugins,2026-12-02,0
 cursor/plugins,2026-12-04,0
+cursor/plugins,2026-12-05,-4
 dream-num/univer,2026-11-16,6
 dream-num/univer,2026-11-17,-2
 dream-num/univer,2026-11-18,-2
@@ -142,8 +141,6 @@ firecrawl/firecrawl,2026-11-30,0
 firecrawl/firecrawl,2026-12-01,0
 firecrawl/firecrawl,2026-12-02,0
 firecrawl/firecrawl,2026-12-04,0
-floci-io/floci,2026-11-06,-10
-garrytan/gstack,2026-11-06,7
 getarcaneapp/arcane,2026-11-18,0
 getarcaneapp/arcane,2026-11-19,2
 google-deepmind/mujoco,2026-11-10,4
@@ -187,11 +184,10 @@ jingyaogong/minimind,2026-12-02,0
 jingyaogong/minimind,2026-12-04,0
 louislam/uptime-kuma,2026-11-15,-4
 lz4/lz4,2026-11-07,-4
-mattpocock/skills,2026-11-06,1
 mattpocock/skills,2026-11-07,-14
 mattpocock/skills,2026-11-08,12
 mattpocock/skills,2026-11-11,-8
-max-sixty/worktrunk,2026-11-06,-5
+mattpocock/skills,2026-12-05,11
 meta/astryx,2026-11-09,0
 meta/astryx,2026-11-10,4
 meta/astryx,2026-11-11,1
@@ -276,7 +272,6 @@ openvinotoolkit/openvino,2026-12-04,0
 prometheus/prometheus,2026-11-08,2
 ranxianglei/billion-context,2026-11-09,5
 ranxianglei/billion-context,2026-11-11,-2
-scenario-labs/skills,2026-11-06,5
 sherlock-project/sherlock,2026-11-09,7
 sherlock-project/sherlock,2026-11-10,-2
 sherlock-project/sherlock,2026-11-11,-6
@@ -303,7 +298,6 @@ vercel-labs/agent-browser,2026-11-09,-4
 vercel-labs/agent-browser,2026-11-10,-2
 vercel-labs/agent-browser,2026-11-11,-1
 vercel-labs/agent-browser,2026-11-12,2
-vercel-labs/agent-desktop,2026-11-06,0
 we-promise/sure,2026-11-12,-1
 we-promise/sure,2026-11-13,2
 we-promise/sure,2026-11-14,0
