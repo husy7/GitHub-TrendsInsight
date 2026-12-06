@@ -28,7 +28,7 @@ Ebony-Vinyl/dsh-our-free-model,2026-11-30,0
 Ebony-Vinyl/dsh-our-free-model,2026-12-01,0
 Ebony-Vinyl/dsh-our-free-model,2026-12-02,0
 Ebony-Vinyl/dsh-our-free-model,2026-12-04,0
-HKUDS/DeepTutor,2026-11-07,0
+HKUDS/CLI-Anything,2026-12-06,1
 HKUDS/DeepTutor,2026-11-09,1
 HKUDS/DeepTutor,2026-11-10,3
 HKUDS/DeepTutor,2026-11-11,1
@@ -74,12 +74,11 @@ Leonxlnx/taste-skill,2026-11-16,-1
 Leonxlnx/taste-skill,2026-11-17,1
 Leonxlnx/taste-skill,2026-11-18,-1
 Leonxlnx/taste-skill,2026-11-19,-3
-NationalSecurityAgency/ghidra,2026-11-07,-3
+NVIDIA/auto-ontology,2026-12-06,-6
 NationalSecurityAgency/ghidra,2026-11-09,-2
 NationalSecurityAgency/ghidra,2026-11-10,1
 NationalSecurityAgency/ghidra,2026-11-11,0
 NationalSecurityAgency/ghidra,2026-11-12,-5
-Nutlope/hallmark,2026-11-07,0
 Nutlope/hallmark,2026-11-08,2
 Nutlope/hallmark,2026-11-09,0
 Nutlope/hallmark,2026-11-10,0
@@ -109,11 +108,11 @@ Nutlope/hallmark,2026-12-04,0
 Vincentwei1021/video-shotcraft,2026-11-16,1
 Vincentwei1021/video-shotcraft,2026-11-17,-1
 Vincentwei1021/video-shotcraft,2026-11-19,-2
+ZhuLinsen/daily_stock_analysis,2026-12-06,1
 anthropics/claude-plugins-official,2026-11-11,3
 anthropics/claude-plugins-official,2026-11-12,0
 anthropics/claude-plugins-official,2026-11-13,-1
 anthropics/claude-plugins-official,2026-11-14,-3
-anthropics/knowledge-work-plugins,2026-11-07,-2
 anthropics/knowledge-work-plugins,2026-11-11,0
 anthropics/knowledge-work-plugins,2026-11-12,-1
 anthropics/knowledge-work-plugins,2026-11-13,0
@@ -144,6 +143,7 @@ anthropics/skills,2026-12-01,0
 anthropics/skills,2026-12-02,0
 anthropics/skills,2026-12-04,0
 anthropics/skills,2026-12-05,1
+anthropics/skills,2026-12-06,0
 backnotprop/plannotator,2026-11-18,5
 backnotprop/plannotator,2026-11-19,-1
 backnotprop/plannotator,2026-11-20,1
@@ -161,11 +161,10 @@ backnotprop/plannotator,2026-12-01,0
 backnotprop/plannotator,2026-12-02,0
 backnotprop/plannotator,2026-12-04,0
 backnotprop/plannotator,2026-12-05,6
-boykopovar/AnyPS5,2026-11-07,-1
+backnotprop/plannotator,2026-12-06,0
 boykopovar/AnyPS5,2026-11-08,-2
 boykopovar/AnyPS5,2026-11-09,-4
 boykopovar/AnyPS5,2026-11-10,-3
-cloudflare/security-audit-skill,2026-11-07,-2
 cloudflare/security-audit-skill,2026-11-08,1
 cloudflare/security-audit-skill,2026-11-09,1
 cloudflare/security-audit-skill,2026-11-10,0
@@ -192,7 +191,6 @@ cloudflare/security-audit-skill,2026-11-30,0
 cloudflare/security-audit-skill,2026-12-01,0
 cloudflare/security-audit-skill,2026-12-02,0
 cloudflare/security-audit-skill,2026-12-04,0
-debpalash/VoiceStudio,2026-11-07,0
 debpalash/VoiceStudio,2026-11-08,0
 debpalash/VoiceStudio,2026-11-09,0
 debpalash/VoiceStudio,2026-11-10,-1
@@ -215,6 +213,7 @@ elementalsouls/Claude-BugHunter,2026-12-01,0
 elementalsouls/Claude-BugHunter,2026-12-02,0
 elementalsouls/Claude-BugHunter,2026-12-04,-1
 elementalsouls/Claude-BugHunter,2026-12-05,17
+elementalsouls/Claude-BugHunter,2026-12-06,0
 google-labs-code/stitch-skills,2026-11-21,0
 google-labs-code/stitch-skills,2026-11-22,0
 google-labs-code/stitch-skills,2026-11-23,0
@@ -229,7 +228,8 @@ google-labs-code/stitch-skills,2026-12-01,0
 google-labs-code/stitch-skills,2026-12-02,0
 google-labs-code/stitch-skills,2026-12-04,-1
 google-labs-code/stitch-skills,2026-12-05,13
-heygen-com/hyperframes,2026-11-07,-2
+google-labs-code/stitch-skills,2026-12-06,0
+google/elephant-goldfish-model,2026-12-06,0
 heygen-com/hyperframes,2026-11-08,0
 heygen-com/hyperframes,2026-11-09,2
 heygen-com/hyperframes,2026-11-10,0
@@ -270,6 +270,7 @@ kajisho5/ffmpeg-skill,2026-12-01,0
 kajisho5/ffmpeg-skill,2026-12-02,0
 kajisho5/ffmpeg-skill,2026-12-04,-1
 kajisho5/ffmpeg-skill,2026-12-05,7
+kajisho5/ffmpeg-skill,2026-12-06,3
 milind-soni/OpenMausBot,2026-11-20,2
 milind-soni/OpenMausBot,2026-11-21,0
 milind-soni/OpenMausBot,2026-11-22,0
@@ -285,7 +286,7 @@ milind-soni/OpenMausBot,2026-12-01,0
 milind-soni/OpenMausBot,2026-12-02,0
 milind-soni/OpenMausBot,2026-12-04,0
 milind-soni/OpenMausBot,2026-12-05,-2
-morluto/rea,2026-11-07,0
+milind-soni/OpenMausBot,2026-12-06,-5
 morluto/rea,2026-11-08,0
 morluto/rea,2026-11-09,0
 morluto/rea,2026-11-10,0
@@ -294,7 +295,9 @@ morluto/rea,2026-11-12,0
 morluto/rea,2026-11-13,0
 morluto/rea,2026-11-14,-1
 morluto/rea,2026-11-15,-1
-pbakaus/impeccable,2026-11-07,-1
+mvanhorn/last30days-skill,2026-12-06,1
+obra/superpowers,2026-12-06,2
+p-e-w/heretic,2026-12-06,3
 pbakaus/impeccable,2026-11-08,1
 pbakaus/impeccable,2026-11-09,0
 pbakaus/impeccable,2026-11-10,1
@@ -321,7 +324,6 @@ pbakaus/impeccable,2026-11-30,0
 pbakaus/impeccable,2026-12-01,0
 pbakaus/impeccable,2026-12-02,0
 pbakaus/impeccable,2026-12-04,0
-pingdotgg/t3code,2026-11-07,1
 pingdotgg/t3code,2026-11-08,0
 pingdotgg/t3code,2026-11-09,1
 pingdotgg/t3code,2026-11-10,3
@@ -349,6 +351,7 @@ pingdotgg/t3code,2026-12-01,0
 pingdotgg/t3code,2026-12-02,0
 pingdotgg/t3code,2026-12-04,0
 pingdotgg/t3code,2026-12-05,-4
+pingdotgg/t3code,2026-12-06,0
 sherlock-project/sherlock,2026-11-16,3
 sherlock-project/sherlock,2026-11-17,0
 sherlock-project/sherlock,2026-11-18,0
@@ -368,10 +371,10 @@ sherlock-project/sherlock,2026-12-01,0
 sherlock-project/sherlock,2026-12-02,0
 sherlock-project/sherlock,2026-12-04,-1
 sherlock-project/sherlock,2026-12-05,5
+sherlock-project/sherlock,2026-12-06,-2
 storytold/artcraft,2026-11-08,-1
 storytold/artcraft,2026-11-09,-1
 storytold/artcraft,2026-11-10,-6
-thedotmack/claude-mem,2026-11-07,-1
 thedotmack/claude-mem,2026-11-08,0
 thedotmack/claude-mem,2026-11-09,1
 thedotmack/claude-mem,2026-11-10,2
@@ -398,6 +401,7 @@ thedotmack/claude-mem,2026-11-30,0
 thedotmack/claude-mem,2026-12-01,0
 thedotmack/claude-mem,2026-12-02,0
 thedotmack/claude-mem,2026-12-04,0
+tradermonty/claude-trading-skills,2026-12-06,1
 vercel-labs/agent-browser,2026-11-15,0
 vercel-labs/agent-browser,2026-11-16,1
 vercel-labs/agent-browser,2026-11-17,-1
@@ -418,6 +422,7 @@ vercel-labs/agent-browser,2026-12-01,0
 vercel-labs/agent-browser,2026-12-02,0
 vercel-labs/agent-browser,2026-12-04,-1
 vercel-labs/agent-browser,2026-12-05,6
+vercel-labs/agent-browser,2026-12-06,1
 yetone/magpie,2026-11-25,-1
 yetone/magpie,2026-11-26,0
 yetone/magpie,2026-11-27,0
