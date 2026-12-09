@@ -1,202 +1,143 @@
-# GitHub Trending 洞察报告 · 2026-12-08
+# GitHub Trending 洞察报告 · 2026-12-09
 
-- 生成时间 (UTC): `2026-12-08T11:09:43Z`
+- 生成时间 (UTC): `2026-12-09T11:52:35Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-08` · 仓库数: 21
+- snapshot_date: `2026-12-09` · 仓库数: 13
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 21 |
-| 榜单 Star 合计 | 877,711 |
-| 本周期新增 Star | +7,257 |
+| 趋势仓库数 | 13 |
+| 榜单 Star 合计 | 504,638 |
+| 本周期新增 Star | +6,825 |
 | 覆盖语言数 | 7 |
-| 有 7 天速度的仓库数 | 4 |
+| 有 7 天速度的仓库数 | 2 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | python | 21,994 | +720 | 306.6 | — | -18 |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | rust | 12,350 | +1,026 | 297.0 | — | — |
-| 3 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | typescript | 61,968 | +432 | 272.1 | — | +6 |
-| 4 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | c++ | 4,340 | +523 | 185.1 | — | -12 |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | rust | 13,978 | +1,585 | 453.1 | — | +9 |
+| 2 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | typescript | 62,571 | +577 | 338.3 | — | +0 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +6 | 排名上升 |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +5 | 排名上升 |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | +2 | 排名上升 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +0 | 排名不变 |
-| [nodejs/node](https://github.com/nodejs/node) | -2 | 排名下滑 |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | -4 | 排名下滑 |
-| [jesdga95/basalt](https://github.com/jesdga95/basalt) | -12 | 排名下滑 |
-| [andrewyng/openworker](https://github.com/andrewyng/openworker) | -18 | 排名下滑 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +9 | 排名上升 |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +9 | 排名上升 |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | +9 | 排名上升 |
+| [rancher/rancher](https://github.com/rancher/rancher) | +3 | 排名上升 |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +0 | 排名不变 |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | -2 | 排名下滑 |
+| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | -4 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| go | 6 | 28.6% |
-| python | 5 | 23.8% |
-| javascript | 3 | 14.3% |
-| typescript | 3 | 14.3% |
-| c++ | 2 | 9.5% |
-| java | 1 | 4.8% |
-| rust | 1 | 4.8% |
+| python | 5 | 38.5% |
+| typescript | 3 | 23.1% |
+| css | 1 | 7.7% |
+| go | 1 | 7.7% |
+| java | 1 | 7.7% |
+| javascript | 1 | 7.7% |
+| rust | 1 | 7.7% |
 
 ## 5. 仓库明细
 
 ### 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
 - 描述: Chrome DevTools for coding agents
-- 指标: stars 61,968 · forks 5,240 · open_issues 79 · language typescript
-- 本周期新增 (daily): +432 Star
+- 指标: stars 62,571 · forks 5,274 · open_issues 78 · language typescript
+- 本周期新增 (daily): +577 Star
 - topics: `browser`, `chrome`, `chrome-devtools`, `debugging`, `devtools`, `mcp`, `mcp-server`, `puppeteer`
 
-### 2. [helm/helm](https://github.com/helm/helm)
-
-- 描述: The Kubernetes Package Manager
-- 指标: stars 30,641 · forks 7,966 · open_issues 537 · language go
-- 本周期新增 (daily): +17 Star
-- topics: `chart`, `charts`, `cncf`, `helm`, `kubernetes`
-
-### 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
-
-- 描述: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-- 指标: stars 9,538 · forks 899 · open_issues 25 · language python
-- 本周期新增 (daily): +1,293 Star
-- topics: —
-
-### 4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
-
-- 描述: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-- 指标: stars 83,166 · forks 9,816 · open_issues 596 · language typescript
-- 本周期新增 (daily): +135 Star
-- topics: `agent-memory`, `agent-orchestration`, `agentic-ai`, `agentic-workflow`, `ai-agents`, `autonomous-agents`, `claude`, `claude-code`, `codex`, `hnsw`, `mcp`, `mcp-server`, `multi-agent`, `multi-agent-systems`, `plugins`, `rvf`, `swarm`, `swarm-intelligence`, `typescript`, `vector-search`
-
-### 5. [prettier/prettier](https://github.com/prettier/prettier)
-
-- 描述: Prettier is an opinionated code formatter.
-- 指标: stars 52,524 · forks 5,078 · open_issues 1,515 · language javascript
-- 本周期新增 (daily): +17 Star
-- topics: `angular`, `ast`, `css`, `flow`, `formatter`, `graphql`, `html`, `javascript`, `json`, `jsx`, `less`, `markdown`, `prettier`, `printer`, `scss`, `typescript`, `vue`, `yaml`
-
-### 6. [fluxcd/flux2](https://github.com/fluxcd/flux2)
-
-- 描述: Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-- 指标: stars 8,594 · forks 841 · open_issues 253 · language go
-- 本周期新增 (daily): +5 Star
-- topics: `continuous-delivery`, `gitops`, `gitops-toolkit`, `helm`, `kubernetes`, `kustomize`
-
-### 7. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
-
-- 描述: Learn AI Engineering! Learn it. Build it. Ship it for others.
-- 指标: stars 82,121 · forks 14,831 · open_issues 73 · language python
-- 本周期新增 (daily): +219 Star
-- topics: `agents`, `ai`, `ai-agents`, `ai-engineering`, `computer-vision`, `course`, `deep-learning`, `dsh`, `from-scratch`, `generative-ai`, `llm`, `machine-learning`, `mcp`, `python`, `rea`, `reinforcement-learning`, `rust`, `transformers`, `tutorial`, `typescript`
-
-### 8. [thesysdev/openui](https://github.com/thesysdev/openui)
-
-- 描述: The Open Standard for Generative UI
-- 指标: stars 21,137 · forks 1,668 · open_issues 229 · language typescript
-- 本周期新增 (daily): +1,306 Star
-- topics: `ag-ui`, `agent`, `agents`, `ai`, `generative-ui`, `javascript`, `langchain`, `llm`, `mastra`, `react`
-
-### 9. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
-
-- 描述: Free and Open Source, Distributed, RESTful Search Engine
-- 指标: stars 78,997 · forks 26,135 · open_issues 6,787 · language java
-- 本周期新增 (daily): +40 Star
-- topics: `elasticsearch`, `java`, `search-engine`
-
-### 10. [nodejs/node](https://github.com/nodejs/node)
-
-- 描述: Node.js JavaScript runtime ✨🐢🚀✨
-- 指标: stars 123,670 · forks 37,963 · open_issues 1,312 · language javascript
-- 本周期新增 (daily): +79 Star
-- topics: `javascript`, `js`, `linux`, `macos`, `mit`, `node`, `nodejs`, `runtime`, `windows`
-
-### 11. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+### 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 - 描述: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-- 指标: stars 12,350 · forks 1,028 · open_issues 76 · language rust
-- 本周期新增 (daily): +1,026 Star
+- 指标: stars 13,978 · forks 1,175 · open_issues 87 · language rust
+- 本周期新增 (daily): +1,585 Star
 - topics: —
 
-### 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+### 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 - 描述: Autonomous Hacking Agent for Red Team
-- 指标: stars 8,878 · forks 1,787 · open_issues 24 · language python
-- 本周期新增 (daily): +684 Star
+- 指标: stars 9,490 · forks 1,858 · open_issues 25 · language python
+- 本周期新增 (daily): +602 Star
 - topics: `agent`, `ai`, `ai-penetration-testing`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
 
-### 13. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+### 4. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 - 描述: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-- 指标: stars 82,341 · forks 7,921 · open_issues 766 · language python
-- 本周期新增 (daily): +483 Star
+- 指标: stars 82,675 · forks 7,957 · open_issues 738 · language python
+- 本周期新增 (daily): +344 Star
 - topics: `agent`, `ai`, `chatgpt`, `deepseek`, `fine-tuning`, `gemma`, `image-generation`, `llama`, `llm`, `llms`, `openai`, `python`, `qwen`, `reinforcement-learning`, `self-hosted`, `stable-diffusion`, `text-to-speech`, `tts`, `ui`, `unsloth`
 
-### 14. [rancher/rancher](https://github.com/rancher/rancher)
+### 5. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+
+- 描述: Hindsight: Agent Memory That Learns
+- 指标: stars 66,936 · forks 7,886 · open_issues 204 · language python
+- 本周期新增 (daily): +1,563 Star
+- topics: `agentic-ai`, `agents`, `ai-memory`, `memory`
+
+### 6. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+
+- 描述: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+- 指标: stars 83,621 · forks 9,874 · open_issues 603 · language typescript
+- 本周期新增 (daily): +470 Star
+- topics: `agent-memory`, `agent-orchestration`, `agentic-ai`, `agentic-workflow`, `ai-agents`, `autonomous-agents`, `claude`, `claude-code`, `codex`, `hnsw`, `mcp`, `mcp-server`, `multi-agent`, `multi-agent-systems`, `plugins`, `rvf`, `swarm`, `swarm-intelligence`, `typescript`, `vector-search`
+
+### 7. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
+- 描述: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+- 指标: stars 35,211 · forks 2,429 · open_issues 10 · language javascript
+- 本周期新增 (daily): +117 Star
+- topics: `antigravity`, `claude`, `claude-code`, `claude-code-hooks`, `claude-code-plugins`, `claude-code-skill`, `codex`, `codex-cli`, `context-mode`, `copilot`, `cursor-plugin`, `kiro`, `mcp`, `mcp-server`, `mcp-tools`, `openclaw`, `opencode`, `pi-agent`, `skills`, `zed-extension`
+
+### 8. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+
+- 描述: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+- 指标: stars 5,737 · forks 904 · open_issues 40 · language typescript
+- 本周期新增 (daily): +463 Star
+- topics: `agent`, `ai-chat`, `ai-studio`, `all-in-one`, `coding-agent`, `desktop-app`, `flux`, `image-generation`, `linux`, `llm`, `local-ai`, `local-llm`, `open-source`, `privacy`, `self-hosted`, `stable-diffusion`, `uncensored`, `uncensored-ai`, `video-generation`, `windows`
+
+### 9. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+
+- 描述: Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
+- 指标: stars 20,266 · forks 1,923 · open_issues 74 · language python
+- 本周期新增 (daily): +282 Star
+- topics: `agent`, `coze`, `deepseek`, `dify`, `dingtalk`, `discord`, `feishu`, `kook`, `langbot`, `lark`, `line`, `llm`, `n8n`, `ollama`, `openai`, `plugins`, `qq`, `rag`, `telegram`, `wechat`
+
+### 10. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+
+- 描述: Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+- 指标: stars 9,351 · forks 1,966 · open_issues 144 · language python
+- 本周期新增 (daily): +241 Star
+- topics: `ai-agent`, `autonomous-agent`, `claude`, `claude-code`, `codex`, `cold-email`, `email-verification`, `grok`, `grok-bot`, `harvey`, `lead-generation`, `outreach`, `prospecting`, `python`, `sales-agent`, `sales-automation`, `sellbird`
+
+### 11. [rancher/rancher](https://github.com/rancher/rancher)
 
 - 描述: Complete container management platform
-- 指标: stars 26,127 · forks 3,253 · open_issues 3,418 · language go
-- 本周期新增 (daily): +2 Star
+- 指标: stars 26,297 · forks 3,279 · open_issues 3,425 · language go
+- 本周期新增 (daily): +168 Star
 - topics: `cattle`, `containers`, `docker`, `kubernetes`, `orchestration`, `rancher`
 
-### 15. [goharbor/harbor](https://github.com/goharbor/harbor)
+### 12. [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)
 
-- 描述: Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
-- 指标: stars 29,881 · forks 5,467 · open_issues 1,111 · language go
-- 本周期新增 (daily): +22 Star
-- topics: `cloud-native`, `cncf`, `cncf-project`, `container`, `container-management`, `container-registry`, `containers`, `docker`, `hacktoberfest`, `helm`, `kubernetes`, `registry`
+- 描述: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
+- 指标: stars 9,309 · forks 864 · open_issues 17 · language css
+- 本周期新增 (daily): +217 Star
+- topics: `awesome`, `jobleap`
 
-### 16. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+### 13. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
-- 描述: Mesh optimization library that makes meshes smaller and faster to render
-- 指标: stars 9,217 · forks 797 · open_issues 7 · language c++
-- 本周期新增 (daily): +60 Star
-- topics: `compression`, `gltf`, `gpu`, `mesh-processing`, `optimization`, `simplification`
-
-### 17. [jesdga95/basalt](https://github.com/jesdga95/basalt)
-
-- 描述: Local inference engine optimized for NVIDIA Blackwell
-- 指标: stars 4,340 · forks 849 · open_issues 333 · language c++
-- 本周期新增 (daily): +523 Star
-- topics: —
-
-### 18. [prometheus/prometheus](https://github.com/prometheus/prometheus)
-
-- 描述: The Prometheus monitoring system and time series database.
-- 指标: stars 68,303 · forks 11,117 · open_issues 1,211 · language go
-- 本周期新增 (daily): +42 Star
-- topics: `alerting`, `graphing`, `hacktoberfest`, `metrics`, `monitoring`, `prometheus`, `time-series`
-
-### 19. [grafana/loki](https://github.com/grafana/loki)
-
-- 描述: Like Prometheus, but for logs.
-- 指标: stars 29,410 · forks 4,243 · open_issues 1,080 · language go
-- 本周期新增 (daily): +28 Star
-- topics: `cloudnative`, `grafana`, `hacktoberfest`, `logging`, `loki`, `prometheus`
-
-### 20. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-
-- 描述: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-- 指标: stars 32,514 · forks 3,260 · open_issues 364 · language javascript
-- 本周期新增 (daily): +124 Star
-- topics: `agent-browser`, `ai-agent`, `ai-agents`, `ai-tools`, `automation`, `browser-automation`, `browser-use`, `chrome-extension`, `claude-code`, `cli`, `cursor`, `developer-tools`, `mcp`, `opencli`, `playwright`, `web-automation`
-
-### 21. [andrewyng/openworker](https://github.com/andrewyng/openworker)
-
-- 描述: —
-- 指标: stars 21,994 · forks 3,263 · open_issues 474 · language python
-- 本周期新增 (daily): +720 Star
-- topics: —
+- 描述: Free and Open Source, Distributed, RESTful Search Engine
+- 指标: stars 79,196 · forks 26,182 · open_issues 6,834 · language java
+- 本周期新增 (daily): +196 Star
+- topics: `elasticsearch`, `java`, `search-engine`
 
 ## 6. 口径与方法
 
