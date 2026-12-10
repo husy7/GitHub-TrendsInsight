@@ -37,6 +37,7 @@ Likely7/Veyra-NRVideo,2026-11-15,-3
 NVIDIA/SkillEvaluator,2026-11-17,2
 NVIDIA/SkillEvaluator,2026-11-19,5
 Niko1221/Strata,2026-12-07,5
+PurpleDoubleD/locally-uncensored,2026-12-10,-4
 QwenLM/qwen-code,2026-11-15,0
 RinDig/icm-architect,2026-12-08,5
 Tencent/LoopForge,2026-11-16,6
@@ -67,7 +68,7 @@ XiaoYouChR/Ghost-Downloader-3,2026-11-30,0
 XiaoYouChR/Ghost-Downloader-3,2026-12-01,0
 XiaoYouChR/Ghost-Downloader-3,2026-12-02,0
 XiaoYouChR/Ghost-Downloader-3,2026-12-04,0
-ZhuLinsen/daily_stock_analysis,2026-11-12,7
+XiaomingX/ai-money-maker-handbook,2026-12-10,5
 ZhuLinsen/daily_stock_analysis,2026-11-14,-2
 addyosmani/agent-skills,2026-11-12,-2
 addyosmani/agent-skills,2026-11-13,-4
@@ -81,8 +82,6 @@ alibaba/open-code-review,2026-11-17,-5
 alibaba/open-code-review,2026-11-18,8
 andrewyng/openworker,2026-12-07,1
 andrewyng/openworker,2026-12-08,-18
-anthropics/claude-quickstarts,2026-11-11,1
-anthropics/skills,2026-11-11,-1
 ashhart/TensorFold,2026-11-15,-2
 backnotprop/plannotator,2026-11-15,5
 backnotprop/plannotator,2026-11-16,-3
@@ -124,6 +123,7 @@ dream-num/univer,2026-11-16,6
 dream-num/univer,2026-11-17,-2
 dream-num/univer,2026-11-18,-2
 elastic/elasticsearch,2026-12-09,-4
+elastic/elasticsearch,2026-12-10,2
 elementalsouls/Claude-BugHunter,2026-11-17,4
 elementalsouls/Claude-BugHunter,2026-11-18,4
 elementalsouls/Claude-BugHunter,2026-11-20,0
@@ -156,7 +156,6 @@ firecrawl/firecrawl,2026-12-04,0
 getarcaneapp/arcane,2026-11-18,0
 getarcaneapp/arcane,2026-11-19,2
 ggml-org/llama.cpp,2026-12-06,6
-google-deepmind/mujoco,2026-11-11,-1
 google-labs-code/stitch-skills,2026-11-17,-5
 google-labs-code/stitch-skills,2026-11-18,1
 google-labs-code/stitch-skills,2026-11-19,-2
@@ -176,7 +175,7 @@ google-labs-code/stitch-skills,2026-12-02,0
 google-labs-code/stitch-skills,2026-12-04,0
 google-research/paper-orchestra,2026-11-18,-3
 google-research/paper-orchestra,2026-11-19,7
-homeassistant-ai/ha-mcp,2026-11-11,3
+hindsightai/hindsight,2026-12-10,-1
 homeassistant-ai/ha-mcp,2026-11-12,-1
 jesdga95/basalt,2026-12-08,-12
 jingyaogong/minimind,2026-11-20,10
@@ -194,11 +193,12 @@ jingyaogong/minimind,2026-12-01,0
 jingyaogong/minimind,2026-12-02,0
 jingyaogong/minimind,2026-12-04,0
 jundot/omlx,2026-12-07,-2
+langbot-app/LangBot,2026-12-10,8
 louislam/uptime-kuma,2026-11-15,-4
 magnitudedev/magnitude,2026-12-09,9
+magnitudedev/magnitude,2026-12-10,0
 mattpocock/skills,2026-12-05,11
 mattpocock/skills,2026-12-06,-3
-meta/astryx,2026-11-11,1
 meta/astryx,2026-11-12,0
 meta/astryx,2026-11-13,-9
 mjmirza/app-store-compliance,2026-11-21,0
@@ -214,6 +214,7 @@ mjmirza/app-store-compliance,2026-11-30,0
 mjmirza/app-store-compliance,2026-12-01,0
 mjmirza/app-store-compliance,2026-12-02,0
 mjmirza/app-store-compliance,2026-12-04,0
+mksglu/context-mode,2026-12-10,4
 mvanhorn/last30days-skill,2026-11-18,7
 mvanhorn/last30days-skill,2026-11-19,-1
 mvanhorn/last30days-skill,2026-11-20,-7
@@ -278,7 +279,6 @@ openvinotoolkit/openvino,2026-12-02,0
 openvinotoolkit/openvino,2026-12-04,0
 rancher/rancher,2026-12-09,3
 ruvnet/ruflo,2026-12-09,-2
-sherlock-project/sherlock,2026-11-11,-6
 sveltejs/svelte,2026-11-18,2
 sveltejs/svelte,2026-11-19,2
 thesysdev/openui,2026-12-06,-6
@@ -303,7 +303,6 @@ tradermonty/claude-trading-skills,2026-11-17,7
 unslothai/unsloth,2026-12-07,-6
 unslothai/unsloth,2026-12-08,-4
 unslothai/unsloth,2026-12-09,9
-vercel-labs/agent-browser,2026-11-11,-1
 vercel-labs/agent-browser,2026-11-12,2
 we-promise/sure,2026-11-12,-1
 we-promise/sure,2026-11-13,2
