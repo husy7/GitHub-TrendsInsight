@@ -34,6 +34,7 @@ HKUDS/CLI-Anything,2026-12-04,0
 Infisical/infisical,2026-12-06,7
 Infisical/infisical,2026-12-07,-5
 Likely7/Veyra-NRVideo,2026-11-15,-3
+MiniMax-AI/minimax-code,2026-12-11,2
 NVIDIA/SkillEvaluator,2026-11-17,2
 NVIDIA/SkillEvaluator,2026-11-19,5
 Niko1221/Strata,2026-12-07,5
@@ -69,8 +70,8 @@ XiaoYouChR/Ghost-Downloader-3,2026-12-01,0
 XiaoYouChR/Ghost-Downloader-3,2026-12-02,0
 XiaoYouChR/Ghost-Downloader-3,2026-12-04,0
 XiaomingX/ai-money-maker-handbook,2026-12-10,5
+XiaomingX/ai-money-maker-handbook,2026-12-11,-6
 ZhuLinsen/daily_stock_analysis,2026-11-14,-2
-addyosmani/agent-skills,2026-11-12,-2
 addyosmani/agent-skills,2026-11-13,-4
 affaan-m/ECC,2026-11-19,-2
 ag-ui-protocol/ag-ui,2026-11-16,6
@@ -153,6 +154,7 @@ firecrawl/firecrawl,2026-11-30,0
 firecrawl/firecrawl,2026-12-01,0
 firecrawl/firecrawl,2026-12-02,0
 firecrawl/firecrawl,2026-12-04,0
+forcedotcom/sf-skills,2026-12-11,-3
 getarcaneapp/arcane,2026-11-18,0
 getarcaneapp/arcane,2026-11-19,2
 ggml-org/llama.cpp,2026-12-06,6
@@ -176,7 +178,7 @@ google-labs-code/stitch-skills,2026-12-04,0
 google-research/paper-orchestra,2026-11-18,-3
 google-research/paper-orchestra,2026-11-19,7
 hindsightai/hindsight,2026-12-10,-1
-homeassistant-ai/ha-mcp,2026-11-12,-1
+hindsightai/hindsight,2026-12-11,0
 jesdga95/basalt,2026-12-08,-12
 jingyaogong/minimind,2026-11-20,10
 jingyaogong/minimind,2026-11-21,0
@@ -193,13 +195,13 @@ jingyaogong/minimind,2026-12-01,0
 jingyaogong/minimind,2026-12-02,0
 jingyaogong/minimind,2026-12-04,0
 jundot/omlx,2026-12-07,-2
+koala73/worldmonitor,2026-12-11,5
 langbot-app/LangBot,2026-12-10,8
+langbot-app/LangBot,2026-12-11,-2
 louislam/uptime-kuma,2026-11-15,-4
 magnitudedev/magnitude,2026-12-09,9
 magnitudedev/magnitude,2026-12-10,0
-mattpocock/skills,2026-12-05,11
 mattpocock/skills,2026-12-06,-3
-meta/astryx,2026-11-12,0
 meta/astryx,2026-11-13,-9
 mjmirza/app-store-compliance,2026-11-21,0
 mjmirza/app-store-compliance,2026-11-22,0
@@ -215,6 +217,7 @@ mjmirza/app-store-compliance,2026-12-01,0
 mjmirza/app-store-compliance,2026-12-02,0
 mjmirza/app-store-compliance,2026-12-04,0
 mksglu/context-mode,2026-12-10,4
+mksglu/context-mode,2026-12-11,2
 mvanhorn/last30days-skill,2026-11-18,7
 mvanhorn/last30days-skill,2026-11-19,-1
 mvanhorn/last30days-skill,2026-11-20,-7
@@ -303,11 +306,10 @@ tradermonty/claude-trading-skills,2026-11-17,7
 unslothai/unsloth,2026-12-07,-6
 unslothai/unsloth,2026-12-08,-4
 unslothai/unsloth,2026-12-09,9
-vercel-labs/agent-browser,2026-11-12,2
-we-promise/sure,2026-11-12,-1
 we-promise/sure,2026-11-13,2
 we-promise/sure,2026-11-14,0
 we-promise/sure,2026-11-15,-7
+zed-industries/gpui,2026-12-11,-6
 zhouxiaoka/autoclip,2026-11-21,0
 zhouxiaoka/autoclip,2026-11-22,0
 zhouxiaoka/autoclip,2026-11-23,0
