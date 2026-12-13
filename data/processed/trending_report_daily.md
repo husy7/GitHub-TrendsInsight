@@ -1,52 +1,47 @@
-# GitHub Trending 洞察报告 · 2026-12-12
+# GitHub Trending 洞察报告 · 2026-12-13
 
-- 生成时间 (UTC): `2026-12-12T15:00:51Z`
+- 生成时间 (UTC): `2026-12-13T13:45:31Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-12` · 仓库数: 12
+- snapshot_date: `2026-12-13` · 仓库数: 12
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
 | 趋势仓库数 | 12 |
-| 榜单 Star 合计 | 798,903 |
-| 本周期新增 Star | +10,082 |
-| 覆盖语言数 | 6 |
-| 有 7 天速度的仓库数 | 3 |
+| 榜单 Star 合计 | 879,378 |
+| 本周期新增 Star | +6,654 |
+| 覆盖语言数 | 5 |
+| 有 7 天速度的仓库数 | 2 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | python | 23,638 | +926 | 478.0 | — | +0 |
-| 2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | javascript | 37,517 | +1,273 | 232.9 | — | +0 |
-| 3 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | typescript | 93,289 | +608 | 196.0 | — | -3 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | javascript | 38,497 | +1,067 | 379.3 | — | +0 |
+| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | typescript | 93,847 | +606 | 259.6 | — | +2 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [zed-industries/gpui](https://github.com/zed-industries/gpui) | +12 | 排名上升 |
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | +7 | 排名上升 |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | +3 | 排名上升 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +0 | 排名不变 |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | +0 | 排名不变 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +8 | 排名上升 |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +8 | 排名上升 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +3 | 排名上升 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | +2 | 排名上升 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +1 | 排名上升 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | +0 | 排名不变 |
-| [weave-os/router](https://github.com/weave-os/router) | +0 | 排名不变 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | -3 | 排名下滑 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | -4 | 排名下滑 |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | -4 | 排名下滑 |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | -1 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
+| python | 4 | 33.3% |
 | javascript | 3 | 25.0% |
 | typescript | 3 | 25.0% |
-| go | 2 | 16.7% |
-| python | 2 | 16.7% |
-| lua | 1 | 8.3% |
+| go | 1 | 8.3% |
 | rust | 1 | 8.3% |
 
 ## 5. 仓库明细
@@ -54,86 +49,86 @@
 ### 1. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
 - 描述: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- 指标: stars 37,517 · forks 2,518 · open_issues 20 · language javascript
-- 本周期新增 (daily): +1,273 Star
+- 指标: stars 38,497 · forks 2,751 · open_issues 26 · language javascript
+- 本周期新增 (daily): +1,067 Star
 - topics: `antigravity`, `claude`, `claude-code`, `claude-code-hooks`, `claude-code-plugins`, `claude-code-skill`, `codex`, `codex-cli`, `context-mode`, `copilot`, `cursor-plugin`, `kiro`, `mcp`, `mcp-server`, `mcp-tools`, `openclaw`, `opencode`, `pi-agent`, `skills`, `zed-extension`
 
-### 2. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-- 描述: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-- 指标: stars 5,767 · forks 344 · open_issues 275 · language rust
-- 本周期新增 (daily): +648 Star
-- topics: `cross-platform`, `desktop`, `framework`, `gpu`, `gpu-acceleration`, `gpui`, `gui`, `mobile`, `rust`, `web`
-
-### 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
-
-- 描述: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-- 指标: stars 23,638 · forks 2,318 · open_issues 83 · language python
-- 本周期新增 (daily): +926 Star
-- topics: `agent`, `coze`, `deepseek`, `dify`, `dingtalk`, `discord`, `feishu`, `kook`, `langbot`, `lark`, `line`, `llm`, `n8n`, `ollama`, `openai`, `plugins`, `qq`, `rag`, `telegram`, `wechat`
-
-### 4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-
-- 描述: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-- 指标: stars 38,704 · forks 14,006 · open_issues 177 · language go
-- 本周期新增 (daily): +1,501 Star
-- topics: `ai`, `ai-agents`, `artex`, `autonomous-agents`, `bug-bounty`, `docker`, `golang`, `linux`, `llm`, `mcp`, `nextjs`, `penetration-testing`, `pentest`, `postgresql`, `rea`, `red-team`, `security`, `security-automation`, `sqlite`, `typescript`
-
-### 5. [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
-
-- 描述: —
-- 指标: stars 2,153 · forks 678 · open_issues 238 · language lua
-- 本周期新增 (daily): +108 Star
-- topics: —
-
-### 6. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-
-- 描述: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-- 指标: stars 85,941 · forks 5,997 · open_issues 165 · language javascript
-- 本周期新增 (daily): +1,418 Star
-- topics: —
-
-### 7. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-
-- 描述: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- 指标: stars 93,289 · forks 14,658 · open_issues 353 · language typescript
-- 本周期新增 (daily): +608 Star
-- topics: `agent`, `ai`, `dashboard`, `gemini-cli-extension`, `geopolitics`, `mcp`, `mcp-server`, `monitoring`, `news`, `opensource`, `osint`, `palantir`, `situation`
-
-### 8. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
-
-- 描述: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
-- 指标: stars 15,367 · forks 1,991 · open_issues 420 · language typescript
-- 本周期新增 (daily): +223 Star
-- topics: `ag-ui`, `agent-governance`, `ai-agents`, `browser-automation`, `copilotkit`, `generative-ui`, `mcp`
-
-### 9. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-- 描述: The agent that grows with you
-- 指标: stars 270,913 · forks 61,939 · open_issues 55,459 · language python
-- 本周期新增 (daily): +336 Star
-- topics: `ai`, `ai-agent`, `ai-agents`, `anthropic`, `chatgpt`, `claude`, `claude-code`, `codex`, `hermes`, `hermes-agent`, `llm`, `nous-research`, `openai`
-
-### 10. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+### 2. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 - 描述: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- 指标: stars 210,115 · forks 12,347 · open_issues 343 · language javascript
-- 本周期新增 (daily): +1,110 Star
+- 指标: stars 211,341 · forks 12,642 · open_issues 357 · language javascript
+- 本周期新增 (daily): +1,323 Star
 - topics: `agent-skills`, `ai-agents`, `claude`, `claude-code`, `claude-code-plugin`, `cursor-rules`, `developer-tools`, `llm`, `prompt-engineering`, `yagni`
 
-### 11. [weave-os/router](https://github.com/weave-os/router)
+### 3. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
-- 描述: Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
-- 指标: stars 6,180 · forks 315 · open_issues 535 · language go
-- 本周期新增 (daily): +293 Star
-- topics: `agentic-coding`, `ai-gateway`, `anthropic`, `claude-code`, `codex`, `model-router`, `openai-compatible`
+- 描述: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+- 指标: stars 86,691 · forks 6,273 · open_issues 171 · language javascript
+- 本周期新增 (daily): +835 Star
+- topics: —
 
-### 12. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+### 4. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
 - 描述: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-- 指标: stars 9,319 · forks 975 · open_issues 29 · language typescript
-- 本周期新增 (daily): +1,638 Star
+- 指标: stars 10,873 · forks 1,353 · open_issues 32 · language typescript
+- 本周期新增 (daily): +1,651 Star
 - topics: —
+
+### 5. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+
+- 描述: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- 指标: stars 93,847 · forks 14,847 · open_issues 361 · language typescript
+- 本周期新增 (daily): +606 Star
+- topics: `agent`, `ai`, `dashboard`, `gemini-cli-extension`, `geopolitics`, `mcp`, `mcp-server`, `monitoring`, `news`, `opensource`, `osint`, `palantir`, `situation`
+
+### 6. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+
+- 描述: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+- 指标: stars 53,148 · forks 6,315 · open_issues 26 · language typescript
+- 本周期新增 (daily): +78 Star
+- topics: `ai-penetration-testing`, `ai-security`, `api-security`, `appsec`, `ci-cd`, `cybersecurity`, `devsecops`, `ethical-hacking`, `offensive-security`, `owasp`, `penetration-testing`, `pentesting`, `pentesting-tools`, `red-teaming`, `sarif`, `security`, `security-audit`, `security-automation`, `security-testing`, `security-tools`
+
+### 7. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+
+- 描述: Hundreds of models & providers. One command to find what runs on your hardware.
+- 指标: stars 40,015 · forks 2,661 · open_issues 82 · language rust
+- 本周期新增 (daily): +193 Star
+- topics: `gguf`, `llm`, `localai`, `mlx`, `skill`, `unsloth`
+
+### 8. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+- 描述: The agent that grows with you
+- 指标: stars 271,415 · forks 62,276 · open_issues 55,727 · language python
+- 本周期新增 (daily): +579 Star
+- topics: `ai`, `ai-agent`, `ai-agents`, `anthropic`, `chatgpt`, `claude`, `claude-code`, `codex`, `hermes`, `hermes-agent`, `llm`, `nous-research`, `openai`
+
+### 9. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+
+- 描述: Kronos: A Foundation Model for the Language of Financial Markets
+- 指标: stars 48,910 · forks 8,110 · open_issues 302 · language python
+- 本周期新增 (daily): +65 Star
+- topics: —
+
+### 10. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
+
+- 描述: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+- 指标: stars 10,173 · forks 1,805 · open_issues 172 · language python
+- 本周期新增 (daily): +27 Star
+- topics: `agents`, `ai`, `ai-agent-framework`, `ai-agent-sdk`, `ai-agents`, `ai-agents-sdk`, `aiagents`, `air-gapped`, `framework`, `llm`, `multi-agent`, `multi-agent-system`, `multi-agents`, `on-premise`, `openclaw`, `private-ai`, `python`, `regulated-industries`, `self-hosted`
+
+### 11. [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
+
+- 描述: An OSINT tool to search for accounts by username and email in social networks.
+- 指标: stars 10,598 · forks 1,581 · open_issues 16 · language python
+- 本周期新增 (daily): +61 Star
+- topics: `cybersecurity`, `osint`, `pentesting`, `python`
+
+### 12. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
+
+- 描述: Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+- 指标: stars 3,870 · forks 441 · open_issues 146 · language go
+- 本周期新增 (daily): +169 Star
+- topics: `ai-agent`, `chat-widget`, `customer-service`, `customer-success`, `customer-support`, `customer-support-automation`, `golang`, `helpcenter`, `helpdesk`, `intercom`, `knowledge-base`, `livechat`, `omnichannel`, `self-hosted`, `support`, `ticketing-system`, `vue`, `zendesk`
 
 ## 6. 口径与方法
 
