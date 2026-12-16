@@ -6,7 +6,7 @@ BitterSecurity/Decepticon,2026-12-07,-5
 BitterSecurity/Decepticon,2026-12-08,0
 BitterSecurity/Decepticon,2026-12-09,9
 BitterSecurity/Decepticon,2026-12-15,2
-ChromeDevTools/chrome-devtools-mcp,2026-11-17,-8
+BitterSecurity/Decepticon,2026-12-16,-5
 ChromeDevTools/chrome-devtools-mcp,2026-12-05,3
 ChromeDevTools/chrome-devtools-mcp,2026-12-06,-2
 ChromeDevTools/chrome-devtools-mcp,2026-12-07,5
@@ -34,7 +34,6 @@ Infisical/infisical,2026-12-07,-5
 KeygraphHQ/shannon,2026-12-14,-3
 MervinPraison/PraisonAI,2026-12-13,-1
 MiniMax-AI/minimax-code,2026-12-11,2
-NVIDIA/SkillEvaluator,2026-11-17,2
 NVIDIA/SkillEvaluator,2026-11-19,5
 Niko1221/Strata,2026-12-07,5
 NousResearch/hermes-agent,2026-12-12,-4
@@ -44,7 +43,6 @@ NousResearch/hermes-agent,2026-12-15,7
 PathOfBuildingCommunity/PathOfBuilding-PoE2,2026-12-12,7
 PurpleDoubleD/locally-uncensored,2026-12-10,-4
 RinDig/icm-architect,2026-12-08,5
-Tencent/LoopForge,2026-11-18,3
 Tracer-Cloud/opensre,2026-11-21,0
 Tracer-Cloud/opensre,2026-11-22,0
 Tracer-Cloud/opensre,2026-11-23,0
@@ -75,13 +73,10 @@ XiaomingX/ai-money-maker-handbook,2026-12-10,5
 XiaomingX/ai-money-maker-handbook,2026-12-11,-6
 abhinavxd/libredesk,2026-12-14,9
 affaan-m/ECC,2026-11-19,-2
-ag-ui-protocol/ag-ui,2026-11-17,1
 ag-ui-protocol/ag-ui,2026-11-18,-9
-alibaba/open-code-review,2026-11-17,-5
 alibaba/open-code-review,2026-11-18,8
 andrewyng/openworker,2026-12-07,1
 andrewyng/openworker,2026-12-08,-18
-backnotprop/plannotator,2026-11-17,2
 backnotprop/plannotator,2026-11-18,-9
 bitcoin/bitcoin,2026-12-06,-3
 bitcoin/bitcoin,2026-12-07,3
@@ -117,11 +112,10 @@ cursor/plugins,2026-12-02,0
 cursor/plugins,2026-12-04,0
 cursor/plugins,2026-12-05,-4
 cursor/plugins,2026-12-06,1
-dream-num/univer,2026-11-17,-2
+danieldaeschle/rusty-teams,2026-12-16,8
 dream-num/univer,2026-11-18,-2
 elastic/elasticsearch,2026-12-09,-4
 elastic/elasticsearch,2026-12-10,2
-elementalsouls/Claude-BugHunter,2026-11-17,4
 elementalsouls/Claude-BugHunter,2026-11-18,4
 elementalsouls/Claude-BugHunter,2026-11-20,0
 elementalsouls/Claude-BugHunter,2026-11-21,0
@@ -153,7 +147,6 @@ firecrawl/firecrawl,2026-12-04,0
 forcedotcom/sf-skills,2026-12-11,-3
 getarcaneapp/arcane,2026-11-18,0
 getarcaneapp/arcane,2026-11-19,2
-google-labs-code/stitch-skills,2026-11-17,-5
 google-labs-code/stitch-skills,2026-11-18,1
 google-labs-code/stitch-skills,2026-11-19,-2
 google-labs-code/stitch-skills,2026-11-20,-2
@@ -173,9 +166,11 @@ google-labs-code/stitch-skills,2026-12-04,0
 google-research/paper-orchestra,2026-11-18,-3
 google-research/paper-orchestra,2026-11-19,7
 heygen-com/hyperframes,2026-12-15,-1
+heygen-com/hyperframes,2026-12-16,-1
 hindsightai/hindsight,2026-12-10,-1
 hindsightai/hindsight,2026-12-11,0
 horizon-rust/horizon,2026-12-15,0
+horizon-rust/horizon,2026-12-16,-4
 jesdga95/basalt,2026-12-08,-12
 jingyaogong/minimind,2026-11-20,10
 jingyaogong/minimind,2026-11-21,0
@@ -202,6 +197,7 @@ magnitudedev/magnitude,2026-12-09,9
 magnitudedev/magnitude,2026-12-10,0
 mattpocock/skills,2026-12-06,-3
 mattpocock/skills,2026-12-15,-5
+mattpocock/skills,2026-12-16,4
 mjmirza/app-store-compliance,2026-11-21,0
 mjmirza/app-store-compliance,2026-11-22,0
 mjmirza/app-store-compliance,2026-11-23,0
@@ -266,6 +262,7 @@ obra/superpowers,2026-12-01,0
 obra/superpowers,2026-12-02,0
 obra/superpowers,2026-12-04,0
 obra/superpowers,2026-12-15,-4
+openai/plugins,2026-12-16,10
 openvinotoolkit/openvino,2026-11-20,5
 openvinotoolkit/openvino,2026-11-21,0
 openvinotoolkit/openvino,2026-11-22,0
@@ -301,7 +298,6 @@ toeverything/AFFiNE,2026-11-30,0
 toeverything/AFFiNE,2026-12-01,0
 toeverything/AFFiNE,2026-12-02,0
 toeverything/AFFiNE,2026-12-04,0
-tradermonty/claude-trading-skills,2026-11-17,7
 twobirdsfly/Hentai-Park,2026-12-13,8
 twobirdsfly/Hentai-Park,2026-12-14,-3
 twobirdsfly/Hentai-Park,2026-12-15,2

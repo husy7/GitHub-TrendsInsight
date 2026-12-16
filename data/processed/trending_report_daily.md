@@ -1,131 +1,136 @@
-# GitHub Trending 洞察报告 · 2026-12-15
+# GitHub Trending 洞察报告 · 2026-12-16
 
-- 生成时间 (UTC): `2026-12-15T19:46:41Z`
+- 生成时间 (UTC): `2026-12-16T11:53:31Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-15` · 仓库数: 11
+- snapshot_date: `2026-12-16` · 仓库数: 12
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 11 |
-| 榜单 Star 合计 | 1,213,697 |
-| 本周期新增 Star | +12,838 |
-| 覆盖语言数 | 5 |
-| 有 7 天速度的仓库数 | 4 |
+| 趋势仓库数 | 12 |
+| 榜单 Star 合计 | 667,164 |
+| 本周期新增 Star | +9,477 |
+| 覆盖语言数 | 8 |
+| 有 7 天速度的仓库数 | 2 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | javascript | 41,060 | +970 | 714.0 | — | -5 |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 15,591 | +1,689 | 681.4 | — | +2 |
-| 3 | [obra/superpowers](https://github.com/obra/superpowers) | shell | 338,407 | +589 | 525.9 | 811.8 | -4 |
-| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | python | 272,896 | +671 | 495.0 | — | +7 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 17,159 | +2,615 | 820.7 | — | -5 |
+| 2 | [openai/plugins](https://github.com/openai/plugins) | javascript | 9,487 | +621 | 125.1 | — | +10 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +7 | 排名上升 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2 | 排名上升 |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +2 | 排名上升 |
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | +1 | 排名上升 |
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | +0 | 排名不变 |
+| [openai/plugins](https://github.com/openai/plugins) | +10 | 排名上升 |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +8 | 排名上升 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | +4 | 排名上升 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | -1 | 排名下滑 |
-| [obra/superpowers](https://github.com/obra/superpowers) | -4 | 排名下滑 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | -5 | 排名下滑 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | -5 | 排名下滑 |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | -4 | 排名下滑 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | -5 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 3 | 27.3% |
-| javascript | 2 | 18.2% |
-| rust | 2 | 18.2% |
-| shell | 2 | 18.2% |
-| typescript | 2 | 18.2% |
+| python | 3 | 25.0% |
+| go | 2 | 16.7% |
+| rust | 2 | 16.7% |
+| c# | 1 | 8.3% |
+| html | 1 | 8.3% |
+| javascript | 1 | 8.3% |
+| shell | 1 | 8.3% |
+| typescript | 1 | 8.3% |
 
 ## 5. 仓库明细
 
-### 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-- 描述: Autonomous Hacking Agent for Red Team
-- 指标: stars 15,591 · forks 2,798 · open_issues 50 · language python
-- 本周期新增 (daily): +1,689 Star
-- topics: `agent`, `ai`, `ai-penetration-testing`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
-
-### 2. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-- 描述: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- 指标: stars 106,427 · forks 10,067 · open_issues 311 · language typescript
-- 本周期新增 (daily): +3,188 Star
-- topics: `agent-skills`, `ai`, `ai-agents`, `ai-video`, `ai-video-editor`, `animation`, `claude-code`, `ffmpeg`, `gsap`, `html`, `html-to-video`, `mcp`, `motion-graphics`, `puppeteer`, `remotion-alternative`, `rendering`, `typescript`, `video-editing`, `video-editor`, `video-generation`
-
-### 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-- 描述: The agent that grows with you
-- 指标: stars 272,896 · forks 62,540 · open_issues 56,386 · language python
-- 本周期新增 (daily): +671 Star
-- topics: `ai`, `ai-agent`, `ai-agents`, `anthropic`, `chatgpt`, `claude`, `claude-code`, `codex`, `hermes`, `hermes-agent`, `llm`, `nous-research`, `openai`
-
-### 4. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
-
-- 描述: Minecraft 26.3 rewritten in Rust.
-- 指标: stars 13,821 · forks 2,547 · open_issues 1,546 · language rust
-- 本周期新增 (daily): +1,215 Star
-- topics: `game-engine`, `gamedev`, `linux`, `minecraft`, `minecraft-java`, `reimplementation`, `rust`, `voxel`, `vulkan`, `wgpu`
-
-### 5. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
-
-- 描述: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-- 指标: stars 17,215 · forks 2,012 · open_issues 32 · language typescript
-- 本周期新增 (daily): +2,655 Star
-- topics: —
-
-### 6. [obra/superpowers](https://github.com/obra/superpowers)
-
-- 描述: An agentic skills framework & software development methodology that works.
-- 指标: stars 338,407 · forks 30,200 · open_issues 242 · language shell
-- 本周期新增 (daily): +589 Star
-- topics: `ai`, `brainstorming`, `coding`, `obra`, `sdlc`, `skills`, `subagent-driven-development`, `superpowers`
-
-### 7. [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-- 描述: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- 指标: stars 41,060 · forks 2,718 · open_issues 51 · language javascript
-- 本周期新增 (daily): +970 Star
-- topics: `antigravity`, `claude`, `claude-code`, `claude-code-hooks`, `claude-code-plugins`, `claude-code-skill`, `codex`, `codex-cli`, `context-mode`, `copilot`, `cursor-plugin`, `kiro`, `mcp`, `mcp-server`, `mcp-tools`, `openclaw`, `opencode`, `pi-agent`, `skills`, `zed-extension`
-
-### 8. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
-
-- 描述: Kronos: A Foundation Model for the Language of Financial Markets
-- 指标: stars 49,401 · forks 8,273 · open_issues 302 · language python
-- 本周期新增 (daily): +109 Star
-- topics: —
-
-### 9. [mattpocock/skills](https://github.com/mattpocock/skills)
-
-- 描述: Skills for Real Engineers. Straight from my .agents directory.
-- 指标: stars 348,089 · forks 29,568 · open_issues 228 · language shell
-- 本周期新增 (daily): +904 Star
-- topics: —
-
-### 10. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
-
-- 描述: A fast, native Microsoft Teams chat client.
-- 指标: stars 1,712 · forks 205 · open_issues 183 · language rust
-- 本周期新增 (daily): +616 Star
-- topics: `artcraft`, `gpui`, `ms-teams`, `rust`
-
-### 11. [openai/plugins](https://github.com/openai/plugins)
+### 1. [openai/plugins](https://github.com/openai/plugins)
 
 - 描述: OpenAI Plugins
-- 指标: stars 9,078 · forks 1,181 · open_issues 71 · language javascript
-- 本周期新增 (daily): +232 Star
+- 指标: stars 9,487 · forks 1,220 · open_issues 73 · language javascript
+- 本周期新增 (daily): +621 Star
 - topics: —
+
+### 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+
+- 描述: A fast, native Microsoft Teams chat client.
+- 指标: stars 2,232 · forks 261 · open_issues 245 · language rust
+- 本周期新增 (daily): +830 Star
+- topics: `artcraft`, `gpui`, `ms-teams`, `rust`
+
+### 3. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
+- 描述: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- 指标: stars 107,789 · forks 10,152 · open_issues 325 · language typescript
+- 本周期新增 (daily): +2,126 Star
+- topics: `agent-skills`, `ai`, `ai-agents`, `ai-video`, `ai-video-editor`, `animation`, `claude-code`, `ffmpeg`, `gsap`, `html`, `html-to-video`, `mcp`, `motion-graphics`, `puppeteer`, `remotion-alternative`, `rendering`, `typescript`, `video-editing`, `video-editor`, `video-generation`
+
+### 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
+- 描述: from vibe coding to agentic engineering - practice makes claude perfect
+- 指标: stars 70,668 · forks 6,989 · open_issues 59 · language html
+- 本周期新增 (daily): +160 Star
+- topics: `agentic-ai`, `agentic-coding`, `agentic-engineering`, `agentic-workflow`, `ai`, `ai-agents`, `anthropic`, `best-practices`, `boris`, `claude`, `claude-ai`, `claude-code`, `claude-code-agents`, `claude-code-best-practices`, `claude-code-commands`, `claude-code-skills`, `context-engineering`, `pakistan`, `pakistani-developer`, `vibe-coding`
+
+### 5. [mattpocock/skills](https://github.com/mattpocock/skills)
+
+- 描述: Skills for Real Engineers. Straight from my .agents directory.
+- 指标: stars 348,966 · forks 29,641 · open_issues 226 · language shell
+- 本周期新增 (daily): +1,313 Star
+- topics: —
+
+### 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+- 描述: Autonomous Hacking Agent for Red Team
+- 指标: stars 17,159 · forks 3,044 · open_issues 90 · language python
+- 本周期新增 (daily): +2,615 Star
+- topics: `agent`, `ai`, `ai-penetration-testing`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
+
+### 7. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+
+- 描述: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+- 指标: stars 1,661 · forks 120 · open_issues 140 · language c#
+- 本周期新增 (daily): +521 Star
+- topics: `avalonia`, `csharp`, `debugger`, `dotnet`, `ide`, `mcp`, `profiler`, `roslyn`
+
+### 8. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+
+- 描述: Minecraft 26.3 rewritten in Rust.
+- 指标: stars 14,465 · forks 2,583 · open_issues 1,453 · language rust
+- 本周期新增 (daily): +1,040 Star
+- topics: `game-engine`, `gamedev`, `linux`, `minecraft`, `minecraft-java`, `reimplementation`, `rust`, `voxel`, `vulkan`, `wgpu`
+
+### 9. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
+
+- 描述: —
+- 指标: stars 10,685 · forks 2,333 · open_issues 28 · language python
+- 本周期新增 (daily): +170 Star
+- topics: —
+
+### 10. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
+
+- 描述: Community maintained hardware plugin for vLLM on Huawei Ascend
+- 指标: stars 3,292 · forks 3,046 · open_issues 5,933 · language python
+- 本周期新增 (daily): +6 Star
+- topics: `inference`, `llm`, `llm-serving`, `llmops`, `mlops`, `model-serving`, `transformer`, `vllm`
+
+### 11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
+- 描述: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+- 指标: stars 40,299 · forks 1,050 · open_issues 376 · language go
+- 本周期新增 (daily): +48 Star
+- topics: `containers`, `devsecops`, `docker`, `go`, `golang`, `hacktoberfest`, `iac`, `infrastructure-as-code`, `kubernetes`, `misconfiguration`, `security`, `security-tools`, `vulnerability`, `vulnerability-detection`, `vulnerability-scanners`
+
+### 12. [gofiber/fiber](https://github.com/gofiber/fiber)
+
+- 描述: ⚡️ Express inspired web framework written in Go
+- 指标: stars 40,461 · forks 2,290 · open_issues 20 · language go
+- 本周期新增 (daily): +27 Star
+- topics: `express`, `expressjs`, `fast`, `fiber`, `flexible`, `framework`, `friendly`, `go`, `golang`, `hacktoberfest`, `hacktoberfest2020`, `nodejs`, `performance`, `rest-api`, `web`
 
 ## 6. 口径与方法
 

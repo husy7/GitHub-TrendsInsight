@@ -2,11 +2,13 @@ repo_full_name,snapshot_date,rank_momentum
 ArnasDon/wacrm,2026-12-10,0
 ArnasDon/wacrm,2026-12-11,2
 ArnasDon/wacrm,2026-12-12,-6
+ArnasDon/wacrm,2026-12-16,-1
 BitterSecurity/Decepticon,2026-12-11,7
 BitterSecurity/Decepticon,2026-12-12,4
 BitterSecurity/Decepticon,2026-12-13,-3
 BitterSecurity/Decepticon,2026-12-14,1
 BitterSecurity/Decepticon,2026-12-15,3
+BitterSecurity/Decepticon,2026-12-16,0
 ChromeDevTools/chrome-devtools-mcp,2026-11-19,2
 ChromeDevTools/chrome-devtools-mcp,2026-11-20,2
 ChromeDevTools/chrome-devtools-mcp,2026-11-21,0
@@ -22,6 +24,7 @@ ChromeDevTools/chrome-devtools-mcp,2026-11-30,0
 ChromeDevTools/chrome-devtools-mcp,2026-12-01,0
 ChromeDevTools/chrome-devtools-mcp,2026-12-02,0
 ChromeDevTools/chrome-devtools-mcp,2026-12-04,0
+DietrichGebert/ponytail,2026-12-16,-1
 GoogleChrome/modern-web-guidance-src,2026-11-18,0
 GoogleChrome/modern-web-guidance-src,2026-11-19,0
 GoogleChrome/modern-web-guidance-src,2026-11-20,-2
@@ -49,11 +52,14 @@ Niko1221/Strata,2026-12-12,-2
 Niko1221/Strata,2026-12-13,-2
 Niko1221/Strata,2026-12-14,-1
 Niko1221/Strata,2026-12-15,-7
+NousResearch/hermes-agent,2026-12-16,1
 PurpleDoubleD/locally-uncensored,2026-12-13,1
 PurpleDoubleD/locally-uncensored,2026-12-14,2
 PurpleDoubleD/locally-uncensored,2026-12-15,4
+PurpleDoubleD/locally-uncensored,2026-12-16,-2
 RinDig/icm-architect,2026-12-14,-2
 RinDig/icm-architect,2026-12-15,-3
+RinDig/icm-architect,2026-12-16,-8
 VoltAgent/awesome-design-md,2026-12-06,3
 VoltAgent/awesome-design-md,2026-12-07,1
 VoltAgent/awesome-design-md,2026-12-08,1
@@ -62,10 +68,8 @@ VoltAgent/awesome-design-md,2026-12-10,-3
 VoltAgent/awesome-design-md,2026-12-11,-1
 VoltAgent/awesome-design-md,2026-12-12,-6
 VoltAgent/awesome-design-md,2026-12-13,-4
-ZhuLinsen/daily_stock_analysis,2026-11-17,-1
 ZhuLinsen/daily_stock_analysis,2026-11-18,2
 ZhuLinsen/daily_stock_analysis,2026-11-19,-5
-addyosmani/agent-skills,2026-11-17,-1
 addyosmani/agent-skills,2026-11-18,-2
 ag-ui-protocol/ag-ui,2026-11-20,4
 ag-ui-protocol/ag-ui,2026-11-21,0
@@ -107,10 +111,8 @@ anthropics/formal-math,2026-12-06,0
 anthropics/formal-math,2026-12-07,0
 anthropics/formal-math,2026-12-08,-1
 anthropics/formal-math,2026-12-09,-9
-anthropics/skills,2026-11-17,-2
 anthropics/skills,2026-11-18,-2
 anthropics/skills,2026-11-19,-3
-backnotprop/plannotator,2026-11-17,1
 backnotprop/plannotator,2026-11-18,1
 backnotprop/plannotator,2026-11-19,0
 backnotprop/plannotator,2026-11-20,1
@@ -161,7 +163,7 @@ ethanplusai/sellbird,2026-12-14,-1
 figma/mcp-server-guide,2026-12-10,-2
 figma/mcp-server-guide,2026-12-11,0
 forcedotcom/sf-skills,2026-12-15,3
-google-deepmind/mujoco,2026-11-17,0
+forcedotcom/sf-skills,2026-12-16,1
 google-labs-code/stitch-skills,2026-11-19,6
 google-labs-code/stitch-skills,2026-11-20,4
 google-labs-code/stitch-skills,2026-11-21,0
@@ -180,9 +182,9 @@ google-labs-code/stitch-skills,2026-12-04,0
 google-labs-code/stitch-skills,2026-12-05,-8
 google-labs-code/stitch-skills,2026-12-06,0
 google-labs-code/stitch-skills,2026-12-07,-5
-google/elephant-goldfish-model,2026-11-17,0
 hindsightai/hindsight,2026-12-14,3
 hindsightai/hindsight,2026-12-15,4
+hindsightai/hindsight,2026-12-16,-4
 jackwener/OpenCLI,2026-12-13,-1
 jesdga95/basalt,2026-12-09,0
 jesdga95/basalt,2026-12-10,1
@@ -191,6 +193,7 @@ jesdga95/basalt,2026-12-12,0
 jesdga95/basalt,2026-12-13,-3
 jesdga95/basalt,2026-12-14,-1
 jesdga95/basalt,2026-12-15,-3
+jesdga95/basalt,2026-12-16,0
 jundot/omlx,2026-12-09,1
 jundot/omlx,2026-12-10,-1
 jundot/omlx,2026-12-11,1
@@ -212,6 +215,7 @@ kajisho5/ffmpeg-skill,2026-12-04,0
 koala73/worldmonitor,2026-12-13,7
 koala73/worldmonitor,2026-12-14,2
 koala73/worldmonitor,2026-12-15,2
+koala73/worldmonitor,2026-12-16,-2
 kunkundi/crossdesk,2026-12-08,-2
 kunkundi/crossdesk,2026-12-09,-7
 langbot-app/LangBot,2026-12-11,9
@@ -219,6 +223,7 @@ langbot-app/LangBot,2026-12-12,6
 langbot-app/LangBot,2026-12-13,1
 langbot-app/LangBot,2026-12-14,0
 langbot-app/LangBot,2026-12-15,-1
+langbot-app/LangBot,2026-12-16,0
 magnitudedev/magnitude,2026-12-09,4
 magnitudedev/magnitude,2026-12-10,1
 magnitudedev/magnitude,2026-12-11,1
@@ -226,7 +231,7 @@ magnitudedev/magnitude,2026-12-12,0
 magnitudedev/magnitude,2026-12-13,0
 magnitudedev/magnitude,2026-12-14,0
 magnitudedev/magnitude,2026-12-15,-2
-meta/astryx,2026-11-17,-1
+magnitudedev/magnitude,2026-12-16,-3
 meta/astryx,2026-11-18,-1
 meta/astryx,2026-11-19,0
 meta/astryx,2026-11-20,-6
@@ -246,6 +251,7 @@ meta/astryx,2026-12-04,0
 mksglu/context-mode,2026-12-13,6
 mksglu/context-mode,2026-12-14,2
 mksglu/context-mode,2026-12-15,1
+mksglu/context-mode,2026-12-16,0
 mvanhorn/last30days-skill,2026-11-20,6
 mvanhorn/last30days-skill,2026-11-21,0
 mvanhorn/last30days-skill,2026-11-22,0
@@ -298,7 +304,6 @@ pookjw/HermesEnabler,2026-11-30,0
 pookjw/HermesEnabler,2026-12-01,0
 pookjw/HermesEnabler,2026-12-02,0
 pookjw/HermesEnabler,2026-12-04,0
-sherlock-project/sherlock,2026-11-17,-5
 stablyai/orca,2026-12-06,3
 stablyai/orca,2026-12-07,2
 stablyai/orca,2026-12-08,1
@@ -309,6 +314,7 @@ stablyai/orca,2026-12-12,3
 stablyai/orca,2026-12-13,-1
 stablyai/orca,2026-12-14,2
 stablyai/orca,2026-12-15,0
+stablyai/orca,2026-12-16,-5
 thesysdev/openui,2026-12-07,6
 thesysdev/openui,2026-12-09,6
 thesysdev/openui,2026-12-10,0
@@ -340,10 +346,8 @@ unslothai/unsloth,2026-12-12,1
 unslothai/unsloth,2026-12-13,0
 unslothai/unsloth,2026-12-14,2
 unslothai/unsloth,2026-12-15,1
-vercel-labs/agent-browser,2026-11-17,0
 vercel-labs/agent-browser,2026-11-18,-4
 vercel-labs/agent-browser,2026-11-19,-4
-we-promise/sure,2026-11-17,1
 we-promise/sure,2026-11-18,2
 we-promise/sure,2026-11-19,0
 we-promise/sure,2026-11-20,-7
