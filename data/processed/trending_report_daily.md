@@ -1,142 +1,133 @@
-# GitHub Trending 洞察报告 · 2026-12-17
+# GitHub Trending 洞察报告 · 2026-12-18
 
-- 生成时间 (UTC): `2026-12-17T06:24:07Z`
+- 生成时间 (UTC): `2026-12-18T05:46:57Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-17` · 仓库数: 12
+- snapshot_date: `2026-12-18` · 仓库数: 11
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 12 |
-| 榜单 Star 合计 | 674,645 |
-| 本周期新增 Star | +10,066 |
-| 覆盖语言数 | 8 |
-| 有 7 天速度的仓库数 | 2 |
+| 趋势仓库数 | 11 |
+| 榜单 Star 合计 | 953,580 |
+| 本周期新增 Star | +8,143 |
+| 覆盖语言数 | 7 |
+| 有 7 天速度的仓库数 | 4 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 18,258 | +2,614 | 1,108.0 | — | +0 |
-| 2 | [openai/plugins](https://github.com/openai/plugins) | javascript | 10,411 | +620 | 129.6 | — | +0 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 19,389 | +1,419 | 1,189.1 | — | -4 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | shell | 339,929 | +571 | 517.9 | 781.4 | -5 |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | html | 72,769 | +1,265 | 322.3 | — | +1 |
+| 4 | [openai/plugins](https://github.com/openai/plugins) | javascript | 11,499 | +1,248 | 315.6 | 94.7 | +0 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +0 | 排名不变 |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | +0 | 排名不变 |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +0 | 排名不变 |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +0 | 排名不变 |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | +0 | 排名不变 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +0 | 排名不变 |
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | +0 | 排名不变 |
-| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | +0 | 排名不变 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | +0 | 排名不变 |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | +6 | 排名上升 |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +3 | 排名上升 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | +3 | 排名上升 |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1 | 排名上升 |
 | [openai/plugins](https://github.com/openai/plugins) | +0 | 排名不变 |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +0 | 排名不变 |
-| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | +0 | 排名不变 |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | -2 | 排名下滑 |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | -3 | 排名下滑 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | -4 | 排名下滑 |
+| [obra/superpowers](https://github.com/obra/superpowers) | -5 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 3 | 25.0% |
-| go | 2 | 16.7% |
-| rust | 2 | 16.7% |
-| c# | 1 | 8.3% |
-| html | 1 | 8.3% |
-| javascript | 1 | 8.3% |
-| shell | 1 | 8.3% |
-| typescript | 1 | 8.3% |
+| python | 3 | 27.3% |
+| go | 2 | 18.2% |
+| shell | 2 | 18.2% |
+| c# | 1 | 9.1% |
+| html | 1 | 9.1% |
+| javascript | 1 | 9.1% |
+| rust | 1 | 9.1% |
 
 ## 5. 仓库明细
 
 ### 1. [openai/plugins](https://github.com/openai/plugins)
 
 - 描述: OpenAI Plugins
-- 指标: stars 10,411 · forks 1,282 · open_issues 98 · language javascript
-- 本周期新增 (daily): +620 Star
+- 指标: stars 11,499 · forks 1,352 · open_issues 104 · language javascript
+- 本周期新增 (daily): +1,248 Star
 - topics: —
 
-### 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
-
-- 描述: A fast, native Microsoft Teams chat client.
-- 指标: stars 2,733 · forks 295 · open_issues 275 · language rust
-- 本周期新增 (daily): +825 Star
-- topics: `artcraft`, `gpui`, `ms-teams`, `rust`
-
-### 3. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-- 描述: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- 指标: stars 108,986 · forks 10,157 · open_issues 329 · language typescript
-- 本周期新增 (daily): +2,118 Star
-- topics: `agent-skills`, `ai`, `ai-agents`, `ai-video`, `ai-video-editor`, `animation`, `claude-code`, `ffmpeg`, `gsap`, `html`, `html-to-video`, `mcp`, `motion-graphics`, `puppeteer`, `remotion-alternative`, `rendering`, `typescript`, `video-editing`, `video-editor`, `video-generation`
-
-### 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-
-- 描述: from vibe coding to agentic engineering - practice makes claude perfect
-- 指标: stars 71,616 · forks 7,046 · open_issues 63 · language html
-- 本周期新增 (daily): +753 Star
-- topics: `agentic-ai`, `agentic-coding`, `agentic-engineering`, `agentic-workflow`, `ai`, `ai-agents`, `anthropic`, `best-practices`, `boris`, `claude`, `claude-ai`, `claude-code`, `claude-code-agents`, `claude-code-best-practices`, `claude-code-commands`, `claude-code-skills`, `context-engineering`, `pakistan`, `pakistani-developer`, `vibe-coding`
-
-### 5. [mattpocock/skills](https://github.com/mattpocock/skills)
+### 2. [mattpocock/skills](https://github.com/mattpocock/skills)
 
 - 描述: Skills for Real Engineers. Straight from my .agents directory.
-- 指标: stars 349,942 · forks 29,679 · open_issues 228 · language shell
-- 本周期新增 (daily): +1,313 Star
+- 指标: stars 351,131 · forks 29,771 · open_issues 229 · language shell
+- 本周期新增 (daily): +1,347 Star
 - topics: —
 
-### 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+### 3. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-- 描述: Autonomous Hacking Agent for Red Team
-- 指标: stars 18,258 · forks 3,138 · open_issues 91 · language python
-- 本周期新增 (daily): +2,614 Star
-- topics: `agent`, `ai`, `ai-penetration-testing`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
+- 描述: from vibe coding to agentic engineering - practice makes claude perfect
+- 指标: stars 72,769 · forks 7,112 · open_issues 70 · language html
+- 本周期新增 (daily): +1,265 Star
+- topics: `agentic-ai`, `agentic-coding`, `agentic-engineering`, `agentic-workflow`, `ai`, `ai-agents`, `anthropic`, `best-practices`, `boris`, `claude`, `claude-ai`, `claude-code`, `claude-code-agents`, `claude-code-best-practices`, `claude-code-commands`, `claude-code-skills`, `context-engineering`, `pakistan`, `pakistani-developer`, `vibe-coding`
 
-### 7. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+### 4. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
-- 描述: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-- 指标: stars 1,967 · forks 143 · open_issues 169 · language c#
-- 本周期新增 (daily): +523 Star
-- topics: `avalonia`, `csharp`, `debugger`, `dotnet`, `ide`, `mcp`, `profiler`, `roslyn`
+- 描述: Skills for the Gemini API, SDK and model/agent interactions
+- 指标: stars 6,147 · forks 652 · open_issues 24 · language python
+- 本周期新增 (daily): +265 Star
+- topics: `gemini`, `gemini-api`, `skills`
 
-### 8. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+### 5. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
 
-- 描述: Minecraft 26.3 rewritten in Rust.
-- 指标: stars 14,949 · forks 2,518 · open_issues 1,231 · language rust
-- 本周期新增 (daily): +1,040 Star
-- topics: `game-engine`, `gamedev`, `linux`, `minecraft`, `minecraft-java`, `reimplementation`, `rust`, `voxel`, `vulkan`, `wgpu`
+- 描述: A fast, native Microsoft Teams chat client.
+- 指标: stars 3,114 · forks 332 · open_issues 309 · language rust
+- 本周期新增 (daily): +670 Star
+- topics: `artcraft`, `gpui`, `ms-teams`, `rust`
 
-### 9. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
-
-- 描述: —
-- 指标: stars 11,027 · forks 2,363 · open_issues 33 · language python
-- 本周期新增 (daily): +173 Star
-- topics: —
-
-### 10. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
-
-- 描述: Community maintained hardware plugin for vLLM on Huawei Ascend
-- 指标: stars 3,410 · forks 3,055 · open_issues 5,589 · language python
-- 本周期新增 (daily): +6 Star
-- topics: `inference`, `llm`, `llm-serving`, `llmops`, `mlops`, `model-serving`, `transformer`, `vllm`
-
-### 11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
-
-- 描述: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-- 指标: stars 40,576 · forks 1,072 · open_issues 386 · language go
-- 本周期新增 (daily): +48 Star
-- topics: `containers`, `devsecops`, `docker`, `go`, `golang`, `hacktoberfest`, `iac`, `infrastructure-as-code`, `kubernetes`, `misconfiguration`, `security`, `security-tools`, `vulnerability`, `vulnerability-detection`, `vulnerability-scanners`
-
-### 12. [gofiber/fiber](https://github.com/gofiber/fiber)
+### 6. [gofiber/fiber](https://github.com/gofiber/fiber)
 
 - 描述: ⚡️ Express inspired web framework written in Go
-- 指标: stars 40,770 · forks 2,240 · open_issues 27 · language go
-- 本周期新增 (daily): +33 Star
+- 指标: stars 41,026 · forks 2,251 · open_issues 20 · language go
+- 本周期新增 (daily): +385 Star
 - topics: `express`, `expressjs`, `fast`, `fiber`, `flexible`, `framework`, `friendly`, `go`, `golang`, `hacktoberfest`, `hacktoberfest2020`, `nodejs`, `performance`, `rest-api`, `web`
+
+### 7. [commaai/openpilot](https://github.com/commaai/openpilot)
+
+- 描述: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+- 指标: stars 65,483 · forks 11,588 · open_issues 209 · language python
+- 本周期新增 (daily): +218 Star
+- topics: `advanced-driver-assistance-systems`, `driver-assistance-systems`, `robotics`
+
+### 8. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
+- 描述: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+- 指标: stars 40,886 · forks 1,083 · open_issues 384 · language go
+- 本周期新增 (daily): +369 Star
+- topics: `containers`, `devsecops`, `docker`, `go`, `golang`, `hacktoberfest`, `iac`, `infrastructure-as-code`, `kubernetes`, `misconfiguration`, `security`, `security-tools`, `vulnerability`, `vulnerability-detection`, `vulnerability-scanners`
+
+### 9. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+
+- 描述: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
+- 指标: stars 2,207 · forks 155 · open_issues 180 · language c#
+- 本周期新增 (daily): +386 Star
+- topics: `avalonia`, `csharp`, `debugger`, `dotnet`, `ide`, `mcp`, `profiler`, `roslyn`
+
+### 10. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+- 描述: Autonomous Hacking Agent for Red Team
+- 指标: stars 19,389 · forks 3,264 · open_issues 92 · language python
+- 本周期新增 (daily): +1,419 Star
+- topics: `agent`, `ai`, `ai-penetration-testing`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
+
+### 11. [obra/superpowers](https://github.com/obra/superpowers)
+
+- 描述: An agentic skills framework & software development methodology that works.
+- 指标: stars 339,929 · forks 30,265 · open_issues 238 · language shell
+- 本周期新增 (daily): +571 Star
+- topics: `ai`, `brainstorming`, `coding`, `obra`, `sdlc`, `skills`, `subagent-driven-development`, `superpowers`
 
 ## 6. 口径与方法
 
