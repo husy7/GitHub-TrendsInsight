@@ -15,7 +15,6 @@ ChromeDevTools/chrome-devtools-mcp,2026-12-08,6
 ChromeDevTools/chrome-devtools-mcp,2026-12-09,0
 DietrichGebert/ponytail,2026-12-12,0
 DietrichGebert/ponytail,2026-12-13,8
-HKUDS/CLI-Anything,2026-11-20,-1
 HKUDS/CLI-Anything,2026-11-21,0
 HKUDS/CLI-Anything,2026-11-22,0
 HKUDS/CLI-Anything,2026-11-23,0
@@ -77,6 +76,7 @@ andrewyng/openworker,2026-12-07,1
 andrewyng/openworker,2026-12-08,-18
 aquasecurity/trivy,2026-12-17,0
 aquasecurity/trivy,2026-12-18,3
+aquasecurity/trivy,2026-12-19,-3
 bitcoin/bitcoin,2026-12-06,-3
 bitcoin/bitcoin,2026-12-07,3
 cathrynlavery/diagram-design,2026-11-21,0
@@ -94,7 +94,7 @@ cathrynlavery/diagram-design,2026-12-02,0
 cathrynlavery/diagram-design,2026-12-04,0
 cloudflare/security-audit-skill,2026-12-12,-4
 cloudflare/security-audit-skill,2026-12-13,3
-cursor/plugins,2026-11-20,-4
+commaai/openpilot,2026-12-19,1
 cursor/plugins,2026-11-21,0
 cursor/plugins,2026-11-22,0
 cursor/plugins,2026-11-23,0
@@ -144,7 +144,7 @@ firecrawl/firecrawl,2026-12-04,0
 forcedotcom/sf-skills,2026-12-11,-3
 gofiber/fiber,2026-12-17,0
 gofiber/fiber,2026-12-18,6
-google-labs-code/stitch-skills,2026-11-20,-2
+google-gemini/gemini-skills,2026-12-19,-1
 google-labs-code/stitch-skills,2026-11-21,0
 google-labs-code/stitch-skills,2026-11-22,0
 google-labs-code/stitch-skills,2026-11-23,0
@@ -195,6 +195,7 @@ mattpocock/skills,2026-12-15,-5
 mattpocock/skills,2026-12-16,4
 mattpocock/skills,2026-12-17,0
 mattpocock/skills,2026-12-18,3
+mattpocock/skills,2026-12-19,1
 mjmirza/app-store-compliance,2026-11-21,0
 mjmirza/app-store-compliance,2026-11-22,0
 mjmirza/app-store-compliance,2026-11-23,0
@@ -214,7 +215,6 @@ mksglu/context-mode,2026-12-12,0
 mksglu/context-mode,2026-12-13,0
 mksglu/context-mode,2026-12-14,-1
 mksglu/context-mode,2026-12-15,-5
-mvanhorn/last30days-skill,2026-11-20,-7
 mvanhorn/last30days-skill,2026-11-21,0
 mvanhorn/last30days-skill,2026-11-22,0
 mvanhorn/last30days-skill,2026-11-23,0
@@ -241,7 +241,6 @@ nginx/nginx,2026-11-30,0
 nginx/nginx,2026-12-01,0
 nginx/nginx,2026-12-02,0
 nginx/nginx,2026-12-04,0
-obra/superpowers,2026-11-20,12
 obra/superpowers,2026-11-21,0
 obra/superpowers,2026-11-22,0
 obra/superpowers,2026-11-23,0
@@ -257,10 +256,11 @@ obra/superpowers,2026-12-02,0
 obra/superpowers,2026-12-04,0
 obra/superpowers,2026-12-15,-4
 obra/superpowers,2026-12-18,-5
+obra/superpowers,2026-12-19,3
 openai/plugins,2026-12-16,10
 openai/plugins,2026-12-17,0
 openai/plugins,2026-12-18,0
-openvinotoolkit/openvino,2026-11-20,5
+openai/plugins,2026-12-19,-2
 openvinotoolkit/openvino,2026-11-21,0
 openvinotoolkit/openvino,2026-11-22,0
 openvinotoolkit/openvino,2026-11-23,0
@@ -278,6 +278,7 @@ rancher/rancher,2026-12-09,3
 ruvnet/ruflo,2026-12-09,-2
 shanraisshan/claude-code-best-practice,2026-12-17,0
 shanraisshan/claude-code-best-practice,2026-12-18,1
+shanraisshan/claude-code-best-practice,2026-12-19,-4
 shiyu-coder/Kronos,2026-12-15,1
 thesysdev/openui,2026-12-06,-6
 thesysdev/openui,2026-12-07,-1
@@ -302,6 +303,7 @@ unslothai/unsloth,2026-12-07,-6
 unslothai/unsloth,2026-12-08,-4
 unslothai/unsloth,2026-12-09,9
 vllm-project/vllm-ascend,2026-12-17,0
+vllm-project/vllm-ascend,2026-12-19,-2
 weave-os/router,2026-12-12,0
 zed-industries/gpui,2026-12-11,-6
 zed-industries/gpui,2026-12-12,12
