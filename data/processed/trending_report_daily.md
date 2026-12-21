@@ -1,148 +1,140 @@
-# GitHub Trending 洞察报告 · 2026-12-20
+# GitHub Trending 洞察报告 · 2026-12-21
 
-- 生成时间 (UTC): `2026-12-20T05:31:05Z`
+- 生成时间 (UTC): `2026-12-21T06:03:19Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-20` · 仓库数: 14
+- snapshot_date: `2026-12-21` · 仓库数: 13
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 14 |
-| 榜单 Star 合计 | 722,544 |
-| 本周期新增 Star | +5,444 |
-| 覆盖语言数 | 7 |
+| 趋势仓库数 | 13 |
+| 榜单 Star 合计 | 452,231 |
+| 本周期新增 Star | +6,913 |
+| 覆盖语言数 | 5 |
 | 有 7 天速度的仓库数 | 1 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | python | 7,186 | +464 | 215.4 | — | -8 |
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | typescript | 7,370 | +1,369 | 612.4 | — | -1 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | +5 | 排名上升 |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | +3 | 排名上升 |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | +0 | 排名不变 |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | +0 | 排名不变 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | -4 | 排名下滑 |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | -8 | 排名下滑 |
+| [antirez/ds4](https://github.com/antirez/ds4) | +3 | 排名上升 |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | +2 | 排名上升 |
+| [immich-app/immich](https://github.com/immich-app/immich) | +1 | 排名上升 |
+| [google/GNM](https://github.com/google/GNM) | +0 | 排名不变 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | -1 | 排名下滑 |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | -3 | 排名下滑 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | -4 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 7 | 50.0% |
-| typescript | 2 | 14.3% |
-| c | 1 | 7.1% |
-| javascript | 1 | 7.1% |
-| rust | 1 | 7.1% |
-| shell | 1 | 7.1% |
-| swift | 1 | 7.1% |
+| python | 5 | 38.5% |
+| typescript | 4 | 30.8% |
+| rust | 2 | 15.4% |
+| c | 1 | 7.7% |
+| javascript | 1 | 7.7% |
 
 ## 5. 仓库明细
 
 ### 1. [google/GNM](https://github.com/google/GNM)
 
 - 描述: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-- 指标: stars 3,166 · forks 296 · open_issues 45 · language python
-- 本周期新增 (daily): +351 Star
+- 指标: stars 4,724 · forks 418 · open_issues 65 · language python
+- 本周期新增 (daily): +1,240 Star
 - topics: `3dmm`, `digital-human`, `gnm`, `parametric-model`
 
-### 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-
-- 描述: Cinematic launch films and motion design from code, directed by your coding agent.
-- 指标: stars 5,576 · forks 358 · open_issues 17 · language typescript
-- 本周期新增 (daily): +1,319 Star
-- topics: `agent-skills`, `claude-code`, `claude-skills`, `launch-video`, `motion-design`, `remotion`
-
-### 3. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-- 描述: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- 指标: stars 52,265 · forks 7,601 · open_issues 12 · language python
-- 本周期新增 (daily): +91 Star
-- topics: `agent-skills`, `agentic-skills`, `ai-agent-skills`, `ai-agents`, `ai-coding`, `ai-workflows`, `antigravity`, `antigravity-skills`, `claude-code`, `claude-code-skills`, `codex-cli`, `codex-skills`, `cursor`, `cursor-skills`, `developer-tools`, `gemini-cli`, `gemini-skills`, `kiro`, `mcp`, `skill-library`
-
-### 4. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
+### 2. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
 
 - 描述: The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-- 指标: stars 520 · forks 280 · open_issues 1,126 · language javascript
-- 本周期新增 (daily): +21 Star
+- 指标: stars 945 · forks 339 · open_issues 1,178 · language javascript
+- 本周期新增 (daily): +327 Star
 - topics: `agent-skills`, `ai-agents`, `deterministic-search`, `gemini-cli-extension`, `knolo`, `knowledge-bases`, `knowledge-sharing`, `llm`, `local-first-ai`, `mcp`, `mcp-server`, `model-context-protocol`, `multi-agent-systems`, `provenance`, `rag`, `retrieval-engineering`, `verifiable-ai`
 
-### 5. [mattpocock/skills](https://github.com/mattpocock/skills)
+### 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-- 描述: Skills for Real Engineers. Straight from my .agents directory.
-- 指标: stars 353,205 · forks 29,939 · open_issues 230 · language shell
-- 本周期新增 (daily): +1,170 Star
-- topics: —
+- 描述: Cinematic launch films and motion design from code, directed by your coding agent.
+- 指标: stars 7,370 · forks 483 · open_issues 22 · language typescript
+- 本周期新增 (daily): +1,369 Star
+- topics: `agent-skills`, `claude-code`, `claude-skills`, `launch-video`, `motion-design`, `remotion`
 
-### 6. [commaai/openpilot](https://github.com/commaai/openpilot)
+### 4. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 
-- 描述: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-- 指标: stars 66,260 · forks 11,642 · open_issues 234 · language python
-- 本周期新增 (daily): +382 Star
-- topics: `advanced-driver-assistance-systems`, `driver-assistance-systems`, `robotics`
+- 描述: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+- 指标: stars 23,489 · forks 2,071 · open_issues 749 · language typescript
+- 本周期新增 (daily): +57 Star
+- topics: `ag-ui-protocol`, `agent-frontend`, `agent-ui`, `agentic-workflow`, `ai-agents`
 
-### 7. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+### 5. [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
-- 描述: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- 指标: stars 11,187 · forks 910 · open_issues 19 · language rust
-- 本周期新增 (daily): +595 Star
-- topics: `ai-notetaker`, `byok`, `gpui`, `local-first`, `mcp`, `meeting-notes`, `notetaking`, `open-source`, `privacy`, `rust`, `sqlite`, `typescript`, `whisper`
+- 描述: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+- 指标: stars 23,177 · forks 2,736 · open_issues 1,177 · language rust
+- 本周期新增 (daily): +180 Star
+- topics: `ai`, `ai-agent`, `ai-coding-agent`, `claude`, `cli`, `coding-agent`, `llm`, `mcp`, `openai`, `rust`, `terminal`, `tui`
 
-### 8. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)
-
-- 描述: PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-- 指标: stars 4,173 · forks 910 · open_issues 160 · language python
-- 本周期新增 (daily): +304 Star
-- topics: `cfd`, `deep-learning`, `machine-learning`, `nvidia-gpu`, `nvidia-warp`, `pde`, `physics`, `physics-ai`, `pytorch`, `scientific-machine-learning`, `sciml`, `structural-engineering`, `weather`
-
-### 9. [antirez/ds4](https://github.com/antirez/ds4)
+### 6. [antirez/ds4](https://github.com/antirez/ds4)
 
 - 描述: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-- 指标: stars 24,902 · forks 2,448 · open_issues 957 · language c
-- 本周期新增 (daily): +77 Star
+- 指标: stars 25,120 · forks 2,460 · open_issues 962 · language c
+- 本周期新增 (daily): +202 Star
 - topics: —
 
-### 10. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+### 7. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-- 描述: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-- 指标: stars 15,843 · forks 3,280 · open_issues 138 · language python
-- 本周期新增 (daily): +299 Star
-- topics: `0x4m4`, `ai`, `ai-agents`, `ai-cybersecurity`, `ai-hacking`, `ai-penetration-testing`, `ai-security-tool`, `artificial-intelligence`, `ctf-tools`, `generative-ai`, `hexstrike`, `kali-linux`, `kali-tools`, `llm`, `llm-integration`, `mcp`, `mcp-server`, `mcp-tools`, `pentesting`, `pentesting-tools`
+- 描述: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- 指标: stars 52,972 · forks 7,652 · open_issues 10 · language python
+- 本周期新增 (daily): +613 Star
+- topics: `agent-skills`, `agentic-skills`, `ai-agent-skills`, `ai-agents`, `ai-coding`, `ai-workflows`, `antigravity`, `antigravity-skills`, `claude-code`, `claude-code-skills`, `codex-cli`, `codex-skills`, `cursor`, `cursor-skills`, `developer-tools`, `gemini-cli`, `gemini-skills`, `kiro`, `mcp`, `skill-library`
 
-### 11. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
+### 8. [google-research/harness2](https://github.com/google-research/harness2)
 
-- 描述: Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-- 指标: stars 15,026 · forks 756 · open_issues 146 · language swift
-- 本周期新增 (daily): +128 Star
-- topics: `airtag`, `apple`, `bluetooth`, `find-my`, `location-tracker`, `macos`, `microbit`, `offline-finding`, `reverse-engineering`
+- 描述: —
+- 指标: stars 31,170 · forks 3,093 · open_issues 233 · language python
+- 本周期新增 (daily): +352 Star
+- topics: —
 
-### 12. [immich-app/immich](https://github.com/immich-app/immich)
+### 9. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
+
+- 描述: claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+- 指标: stars 13,091 · forks 1,852 · open_issues 50 · language python
+- 本周期新增 (daily): +188 Star
+- topics: `claude-ai`, `claude-pt`, `claude-skills`, `redteam`, `redteam-tools`, `skills`
+
+### 10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
+- 描述: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- 指标: stars 11,962 · forks 943 · open_issues 21 · language rust
+- 本周期新增 (daily): +533 Star
+- topics: `ai-notetaker`, `byok`, `gpui`, `local-first`, `mcp`, `meeting-notes`, `notetaking`, `open-source`, `privacy`, `rust`, `sqlite`, `typescript`, `whisper`
+
+### 11. [immich-app/immich](https://github.com/immich-app/immich)
 
 - 描述: High performance self-hosted photo and video management solution.
-- 指标: stars 122,426 · forks 7,961 · open_issues 653 · language typescript
-- 本周期新增 (daily): +165 Star
+- 指标: stars 123,140 · forks 7,995 · open_issues 654 · language typescript
+- 本周期新增 (daily): +682 Star
 - topics: `backup-tool`, `flutter`, `google-photos`, `google-photos-alternative`, `javascript`, `mobile-app`, `nestjs`, `nodejs`, `photo-gallery`, `photos`, `photos-management`, `self-hosted`, `svelte`, `sveltekit`, `typescript`, `videos`
 
-### 13. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+### 12. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
-- 描述: Skills for the Gemini API, SDK and model/agent interactions
-- 指标: stars 7,186 · forks 723 · open_issues 25 · language python
-- 本周期新增 (daily): +464 Star
-- topics: `gemini`, `gemini-api`, `skills`
+- 描述: The #1 Open Source Pentest Harness
+- 指标: stars 3,190 · forks 566 · open_issues 57 · language typescript
+- 本周期新增 (daily): +511 Star
+- topics: `agents`, `ai`, `cybersecurity`, `hacking`, `llm`, `pentest`, `sast`, `security`
 
-### 14. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+### 13. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-- 描述: "Vibe-Trading: Your Personal Trading Agent"
-- 指标: stars 40,809 · forks 6,584 · open_issues 28 · language python
-- 本周期新增 (daily): +78 Star
-- topics: `ai-agent`, `algorithmic-trading`, `backtesting`, `fintech`, `llm`, `mcp`, `multi-agent`, `python`, `quantitative-finance`, `trading`
+- 描述: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+- 指标: stars 131,881 · forks 14,840 · open_issues 71 · language python
+- 本周期新增 (daily): +659 Star
+- topics: `ai`, `audiobook`, `cuda`, `dubbing`, `elevenlabs-alternative`, `huggingface`, `local-first`, `mlx`, `omnivoice-studio`, `speech-to-text`, `text-to-speech`, `transcription`, `translate`, `tts`, `voice-ai`, `voice-cloning`, `voice-generation`, `voicestudio`, `workflow`
 
 ## 6. 口径与方法
 
