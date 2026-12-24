@@ -1,200 +1,209 @@
-# GitHub Trending 洞察报告 · 2026-12-23
+# GitHub Trending 洞察报告 · 2026-12-24
 
-- 生成时间 (UTC): `2026-12-23T06:25:48Z`
+- 生成时间 (UTC): `2026-12-24T06:35:32Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-23` · 仓库数: 20
+- snapshot_date: `2026-12-24` · 仓库数: 23
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 20 |
-| 榜单 Star 合计 | 990,964 |
-| 本周期新增 Star | +15,238 |
+| 趋势仓库数 | 23 |
+| 榜单 Star 合计 | 1,726,356 |
+| 本周期新增 Star | +7,233 |
 | 覆盖语言数 | 7 |
-| 有 7 天速度的仓库数 | 6 |
+| 有 7 天速度的仓库数 | 1 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | typescript | 10,765 | +1,949 | 1,146.9 | — | -17 |
-| 2 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | rust | 13,402 | +802 | 403.3 | — | -9 |
-| 3 | [MengTo/Skills](https://github.com/MengTo/Skills) | html | 13,288 | +920 | 392.3 | 162.9 | +6 |
-| 4 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | python | 54,333 | +828 | 359.3 | — | -4 |
-| 5 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | python | 42,632 | +838 | 300.4 | — | +1 |
-| 6 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | c++ | 12,273 | +568 | 197.6 | — | +12 |
+| 1 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | python | 8,951 | +851 | 392.6 | — | — |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | +12 | 排名上升 |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | +6 | 排名上升 |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +1 | 排名上升 |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | +1 | 排名上升 |
-| [google/GNM](https://github.com/google/GNM) | +1 | 排名上升 |
-| [google-research/harness2](https://github.com/google-research/harness2) | +0 | 排名不变 |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | -1 | 排名下滑 |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | -4 | 排名下滑 |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | -6 | 排名下滑 |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | -9 | 排名下滑 |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | -17 | 排名下滑 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +0 | 排名不变 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | -3 | 排名下滑 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | -12 | 排名下滑 |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | -17 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 9 | 45.0% |
-| typescript | 4 | 20.0% |
-| html | 2 | 10.0% |
-| rust | 2 | 10.0% |
-| c++ | 1 | 5.0% |
-| go | 1 | 5.0% |
-| javascript | 1 | 5.0% |
+| python | 6 | 26.1% |
+| go | 4 | 17.4% |
+| typescript | 4 | 17.4% |
+| c++ | 3 | 13.0% |
+| javascript | 3 | 13.0% |
+| java | 2 | 8.7% |
+| rust | 1 | 4.3% |
 
 ## 5. 仓库明细
 
-### 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+### 1. [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
-- 描述: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-- 指标: stars 9,453 · forks 812 · open_issues 77 · language python
-- 本周期新增 (daily): +2,518 Star
-- topics: —
+- 描述: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+- 指标: stars 29,758 · forks 6,812 · open_issues 1,298 · language python
+- 本周期新增 (daily): +14 Star
+- topics: `agentops`, `agents`, `ai`, `ai-governance`, `apache-spark`, `evaluation`, `langchain`, `llm-evaluation`, `llm-observability`, `llmops`, `machine-learning`, `mlflow`, `mlops`, `model-management`, `observability`, `open-source`, `openai`, `prompt-engineering`, `self-hosted`, `tracing`
 
-### 2. [google/GNM](https://github.com/google/GNM)
+### 2. [pydantic/pydantic](https://github.com/pydantic/pydantic)
 
-- 描述: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-- 指标: stars 8,465 · forks 766 · open_issues 71 · language python
-- 本周期新增 (daily): +2,312 Star
-- topics: `3dmm`, `digital-human`, `gnm`, `parametric-model`
+- 描述: Data validation using Python type hints
+- 指标: stars 30,294 · forks 3,411 · open_issues 663 · language python
+- 本周期新增 (daily): +34 Star
+- topics: `hints`, `json-schema`, `parsing`, `pydantic`, `python`, `python310`, `python311`, `python312`, `python313`, `python314`, `validation`
 
-### 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+### 3. [apache/kafka](https://github.com/apache/kafka)
 
-- 描述: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-- 指标: stars 12,273 · forks 1,296 · open_issues 237 · language c++
-- 本周期新增 (daily): +568 Star
-- topics: `ai-infra`, `distributed-file-system`, `erasure-coding`, `kvcache`, `rdma`
+- 描述: Apache Kafka - A distributed event streaming platform
+- 指标: stars 34,496 · forks 15,793 · open_issues 796 · language java
+- 本周期新增 (daily): +17 Star
+- topics: `java`, `kafka`, `scala`, `streaming`
 
-### 4. [google/skills](https://github.com/google/skills)
+### 4. [solidjs/solid](https://github.com/solidjs/solid)
 
-- 描述: Agent Skills for Google products and technologies
-- 指标: stars 26,841 · forks 2,234 · open_issues 57 · language python
-- 本周期新增 (daily): +117 Star
-- topics: `google`, `googlecloud`, `skills`
+- 描述: A declarative, efficient, and flexible JavaScript library for building user interfaces.
+- 指标: stars 37,238 · forks 1,265 · open_issues 82 · language typescript
+- 本周期新增 (daily): +1 Star
+- topics: `declarative`, `fine-grained`, `javascript`, `jsx`, `performance`, `proxies`, `reactive`, `solid`
 
-### 5. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+### 5. [sveltejs/svelte](https://github.com/sveltejs/svelte)
 
-- 描述: 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- 指标: stars 54,333 · forks 7,785 · open_issues 14 · language python
-- 本周期新增 (daily): +828 Star
-- topics: `agent-skills`, `agentic-skills`, `ai-agent-skills`, `ai-agents`, `ai-coding`, `ai-workflows`, `antigravity`, `antigravity-skills`, `claude-code`, `claude-code-skills`, `codex-cli`, `codex-skills`, `cursor`, `cursor-skills`, `developer-tools`, `gemini-cli`, `gemini-skills`, `kiro`, `mcp`, `skill-library`
+- 描述: web development for the rest of us
+- 指标: stars 90,279 · forks 5,442 · open_issues 937 · language javascript
+- 本周期新增 (daily): +24 Star
+- topics: `compiler`, `template`, `ui`
 
-### 6. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+### 6. [golang/go](https://github.com/golang/go)
 
-- 描述: "Vibe-Trading: Your Personal Trading Agent"
-- 指标: stars 42,632 · forks 6,763 · open_issues 83 · language python
-- 本周期新增 (daily): +838 Star
-- topics: `ai-agent`, `algorithmic-trading`, `backtesting`, `fintech`, `llm`, `mcp`, `multi-agent`, `python`, `quantitative-finance`, `trading`
+- 描述: The Go programming language
+- 指标: stars 138,445 · forks 19,595 · open_issues 10,289 · language go
+- 本周期新增 (daily): +45 Star
+- topics: `go`, `golang`, `language`, `programming-language`
 
-### 7. [NVIDIA/garak](https://github.com/NVIDIA/garak)
+### 7. [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
-- 描述: the LLM vulnerability scanner
-- 指标: stars 12,638 · forks 1,883 · open_issues 729 · language python
-- 本周期新增 (daily): +1,025 Star
-- topics: `ai`, `llm-evaluation`, `llm-security`, `security-scanners`, `vulnerability-assessment`
+- 描述: Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+- 指标: stars 29,205 · forks 9,049 · open_issues 479 · language c++
+- 本周期新增 (daily): +5 Star
+- topics: `distributed-systems`, `gbdt`, `gbm`, `gbrt`, `machine-learning`, `xgboost`
 
-### 8. [google-research/harness2](https://github.com/google-research/harness2)
+### 8. [vllm-project/vllm](https://github.com/vllm-project/vllm)
 
-- 描述: —
-- 指标: stars 32,621 · forks 3,218 · open_issues 245 · language python
-- 本周期新增 (daily): +510 Star
-- topics: —
+- 描述: A high-throughput and memory-efficient inference and serving engine for LLMs
+- 指标: stars 99,465 · forks 26,733 · open_issues 13,979 · language python
+- 本周期新增 (daily): +55 Star
+- topics: `amd`, `blackwell`, `cuda`, `deepseek`, `deepseek-v3`, `gpt`, `gpt-oss`, `inference`, `kimi`, `llama`, `llm`, `llm-serving`, `model-serving`, `moe`, `openai`, `pytorch`, `qwen`, `qwen3`, `tpu`, `transformer`
 
-### 9. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+### 9. [n8n-io/n8n](https://github.com/n8n-io/n8n)
 
-- 描述: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-- 指标: stars 60,111 · forks 4,658 · open_issues 314 · language go
-- 本周期新增 (daily): +63 Star
-- topics: `agent`, `agent-skills`, `code-review`, `code-review-assistant`, `harness`, `repository-level-context`
+- 描述: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- 指标: stars 215,247 · forks 61,973 · open_issues 1,168 · language typescript
+- 本周期新增 (daily): +139 Star
+- topics: `ai`, `apis`, `automation`, `cli`, `data-flow`, `development`, `integration-framework`, `integrations`, `ipaas`, `low-code`, `low-code-platform`, `mcp`, `mcp-client`, `mcp-server`, `n8n`, `no-code`, `self-hosted`, `typescript`, `workflow`, `workflow-automation`
 
-### 10. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+### 10. [electron/electron](https://github.com/electron/electron)
 
-- 描述: The #1 Open Source Pentest Harness
-- 指标: stars 5,196 · forks 802 · open_issues 80 · language typescript
-- 本周期新增 (daily): +1,089 Star
-- topics: `agents`, `ai`, `cybersecurity`, `hacking`, `llm`, `pentest`, `sast`, `security`
+- 描述: Build cross-platform desktop apps with JavaScript, HTML, and CSS
+- 指标: stars 124,569 · forks 18,011 · open_issues 840 · language c++
+- 本周期新增 (daily): +17 Star
+- topics: `c-plus-plus`, `chrome`, `css`, `electron`, `html`, `javascript`, `nodejs`, `v8`, `works-with-codespaces`
 
-### 11. [MengTo/Skills](https://github.com/MengTo/Skills)
+### 11. [eslint/eslint](https://github.com/eslint/eslint)
 
-- 描述: Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-- 指标: stars 13,288 · forks 1,399 · open_issues 25 · language html
-- 本周期新增 (daily): +920 Star
-- topics: —
+- 描述: Find and fix problems in your JavaScript code.
+- 指标: stars 27,795 · forks 5,241 · open_issues 151 · language javascript
+- 本周期新增 (daily): +4 Star
+- topics: `ecmascript`, `eslint`, `javascript`, `linter`, `static-code-analysis`
 
-### 12. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+### 12. [ruvnet/RuView](https://github.com/ruvnet/RuView)
 
-- 描述: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-- 指标: stars 23,805 · forks 2,782 · open_issues 1,251 · language rust
-- 本周期新增 (daily): +338 Star
-- topics: `ai`, `ai-agent`, `ai-coding-agent`, `claude`, `cli`, `coding-agent`, `llm`, `mcp`, `openai`, `rust`, `terminal`, `tui`
+- 描述: π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+- 指标: stars 110,207 · forks 14,188 · open_issues 457 · language rust
+- 本周期新增 (daily): +649 Star
+- topics: `claude`, `claude-code`, `esp32`, `firmware`, `home-assistant`, `home-automation`, `iot`, `mcp`, `monitoring`, `networking`, `pose-estimation`, `react`, `rf`, `self-learning`, `spatial-intelligence`, `typescript`, `webassembly`, `wifi`, `wifi-security`
 
-### 13. [twbs/bootstrap](https://github.com/twbs/bootstrap)
+### 13. [gohugoio/hugo](https://github.com/gohugoio/hugo)
 
-- 描述: The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
-- 指标: stars 175,477 · forks 78,585 · open_issues 336 · language javascript
-- 本周期新增 (daily): +22 Star
-- topics: `bootstrap`, `css`, `css-framework`, `html`, `javascript`, `sass`, `scss`
+- 描述: The world’s fastest framework for building websites.
+- 指标: stars 90,970 · forks 8,494 · open_issues 255 · language go
+- 本周期新增 (daily): +14 Star
+- topics: `blog-engine`, `cms`, `content-management-system`, `documentation-tool`, `go`, `hugo`, `static-site-generator`
 
 ### 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 - 描述: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- 指标: stars 167,630 · forks 17,532 · open_issues 100 · language python
-- 本周期新增 (daily): +432 Star
+- 指标: stars 168,850 · forks 17,624 · open_issues 128 · language python
+- 本周期新增 (daily): +1,249 Star
 - topics: `ai-skills`, `antigravity`, `claude`, `claude-code`, `codex`, `command-line`, `copilot`, `cursor-ai`, `html5`, `kiro`, `landing-page`, `mobile-ui`, `qoder`, `react`, `tailwindcss`, `trae`, `ui-design`, `uikit`, `windsurf-ai`
 
-### 15. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+### 15. [mongodb/mongo](https://github.com/mongodb/mongo)
 
-- 描述: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- 指标: stars 13,402 · forks 1,013 · open_issues 51 · language rust
-- 本周期新增 (daily): +802 Star
-- topics: `ai-notetaker`, `byok`, `gpui`, `local-first`, `mcp`, `meeting-notes`, `notetaking`, `open-source`, `privacy`, `rust`, `sqlite`, `typescript`, `whisper`
+- 描述: The MongoDB Database
+- 指标: stars 28,820 · forks 5,872 · open_issues 57 · language c++
+- 本周期新增 (daily): +7 Star
+- topics: `c-plus-plus`, `database`, `mongodb`, `nosql`
 
-### 16. [earendil-works/pi](https://github.com/earendil-works/pi)
+### 16. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
-- 描述: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- 指标: stars 128,662 · forks 16,730 · open_issues 340 · language typescript
-- 本周期新增 (daily): +321 Star
+- 描述: Open Source Identity and Access Management For Modern Applications and Services
+- 指标: stars 38,667 · forks 9,423 · open_issues 3,843 · language java
+- 本周期新增 (daily): +23 Star
+- topics: `keycloak`, `oidc`, `saml`
+
+### 17. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
+- 描述: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+- 指标: stars 8,951 · forks 876 · open_issues 9 · language python
+- 本周期新增 (daily): +851 Star
 - topics: —
 
-### 17. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+### 18. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 
-- 描述: UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
-- 指标: stars 7,602 · forks 359 · open_issues 22 · language html
-- 本周期新增 (daily): +127 Star
-- topics: `design`, `motion`, `motionskill`, `product`, `skill`, `ui-design`, `ux`, `ux-design`
+- 描述: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+- 指标: stars 11,436 · forks 945 · open_issues 98 · language python
+- 本周期新增 (daily): +2,957 Star
+- topics: —
 
-### 18. [vitejs/vite](https://github.com/vitejs/vite)
+### 19. [earendil-works/pi](https://github.com/earendil-works/pi)
 
-- 描述: Next generation frontend tooling. It's fast!
-- 指标: stars 84,863 · forks 9,339 · open_issues 903 · language typescript
-- 本周期新增 (daily): +42 Star
-- topics: `build-tool`, `dev-server`, `frontend`, `hmr`, `vite`
+- 描述: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- 指标: stars 129,082 · forks 16,776 · open_issues 340 · language typescript
+- 本周期新增 (daily): +526 Star
+- topics: —
 
-### 19. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+### 20. [appwrite/appwrite](https://github.com/appwrite/appwrite)
 
-- 描述: Cinematic launch films and motion design from code, directed by your coding agent.
-- 指标: stars 10,765 · forks 666 · open_issues 61 · language typescript
-- 本周期新增 (daily): +1,949 Star
-- topics: `agent-skills`, `claude-code`, `claude-skills`, `launch-video`, `motion-design`, `remotion`
+- 描述: The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+- 指标: stars 59,292 · forks 5,942 · open_issues 495 · language typescript
+- 本周期新增 (daily): +34 Star
+- topics: `android`, `appwrite`, `backend`, `backend-as-a-service`, `docker`, `firebase`, `firewall`, `flutter`, `hosting`, `ios`, `javascript`, `nextjs`, `react`, `react-native`, `reactnative`, `self-hosted`, `selfhosted`, `supabase`, `swift`, `web`
 
-### 20. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+### 21. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-- 描述: real time face swap and one-click video deepfake with only a single image
-- 指标: stars 100,907 · forks 14,763 · open_issues 54 · language python
-- 本周期新增 (daily): +417 Star
-- topics: `ai`, `ai-deep-fake`, `ai-face`, `ai-webcam`, `artificial-intelligence`, `deep-fake`, `deepfake`, `deepfake-webcam`, `faceswap`, `fake-webcam`, `gan`, `real-time-deepfake`, `realtime`, `realtime-deepfake`, `realtime-face-changer`, `video-deepfake`, `webcam`, `webcamera`
+- 描述: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+- 指标: stars 60,530 · forks 4,683 · open_issues 307 · language go
+- 本周期新增 (daily): +414 Star
+- topics: `agent`, `agent-skills`, `code-review`, `code-review-assistant`, `harness`, `repository-level-context`
+
+### 22. [mrdoob/three.js](https://github.com/mrdoob/three.js)
+
+- 描述: JavaScript 3D Library.
+- 指标: stars 122,401 · forks 37,471 · open_issues 411 · language javascript
+- 本周期新增 (daily): +150 Star
+- topics: `3d`, `augmented-reality`, `canvas`, `html5`, `javascript`, `svg`, `virtual-reality`, `webaudio`, `webgl`, `webgl2`, `webgpu`, `webxr`
+
+### 23. [evanw/esbuild](https://github.com/evanw/esbuild)
+
+- 描述: An extremely fast bundler for the web
+- 指标: stars 40,359 · forks 1,448 · open_issues 771 · language go
+- 本周期新增 (daily): +4 Star
+- topics: `bundler`, `commonjs`, `compiler`, `css`, `esm`, `javascript`, `jsx`, `minifier`, `react`, `tsx`, `typescript`
 
 ## 6. 口径与方法
 
