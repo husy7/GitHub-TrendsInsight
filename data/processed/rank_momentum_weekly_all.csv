@@ -1,6 +1,7 @@
 repo_full_name,snapshot_date,rank_momentum
 0x4m4/hexstrike-ai,2026-12-24,2
 0x4m4/hexstrike-ai,2026-12-25,2
+0x4m4/hexstrike-ai,2026-12-26,-3
 ArnasDon/wacrm,2026-12-10,0
 ArnasDon/wacrm,2026-12-11,2
 ArnasDon/wacrm,2026-12-12,-6
@@ -20,7 +21,6 @@ BitterSecurity/Decepticon,2026-12-21,0
 BitterSecurity/Decepticon,2026-12-22,0
 BitterSecurity/Decepticon,2026-12-23,-3
 BitterSecurity/Decepticon,2026-12-24,-3
-ChromeDevTools/chrome-devtools-mcp,2026-11-27,0
 ChromeDevTools/chrome-devtools-mcp,2026-11-28,0
 ChromeDevTools/chrome-devtools-mcp,2026-11-29,0
 ChromeDevTools/chrome-devtools-mcp,2026-11-30,0
@@ -31,7 +31,6 @@ DietrichGebert/ponytail,2026-12-16,-1
 DietrichGebert/ponytail,2026-12-17,0
 DietrichGebert/ponytail,2026-12-18,1
 DietrichGebert/ponytail,2026-12-20,1
-GoogleChrome/modern-web-guidance-src,2026-11-27,0
 GoogleChrome/modern-web-guidance-src,2026-11-28,0
 GoogleChrome/modern-web-guidance-src,2026-11-29,0
 GoogleChrome/modern-web-guidance-src,2026-11-30,0
@@ -40,6 +39,7 @@ GoogleChrome/modern-web-guidance-src,2026-12-02,0
 GoogleChrome/modern-web-guidance-src,2026-12-04,0
 HKUDS/Vibe-Trading,2026-12-24,5
 HKUDS/Vibe-Trading,2026-12-25,2
+HKUDS/Vibe-Trading,2026-12-26,2
 Infisical/infisical,2026-12-09,5
 Infisical/infisical,2026-12-10,0
 Infisical/infisical,2026-12-11,1
@@ -52,8 +52,10 @@ Leonxlnx/cinetic,2026-12-22,4
 Leonxlnx/cinetic,2026-12-23,1
 Leonxlnx/cinetic,2026-12-24,0
 Leonxlnx/cinetic,2026-12-25,0
+Leonxlnx/cinetic,2026-12-26,0
 MiniMax-AI/minimax-code,2026-12-17,0
 MiniMax-AI/minimax-code,2026-12-18,-3
+NVIDIA/garak,2026-12-26,9
 Niko1221/Strata,2026-12-10,0
 Niko1221/Strata,2026-12-11,2
 Niko1221/Strata,2026-12-12,-2
@@ -78,6 +80,7 @@ Ray-lea/Argus,2026-12-22,-1
 Ray-lea/Argus,2026-12-23,-1
 Ray-lea/Argus,2026-12-24,-1
 Ray-lea/Argus,2026-12-25,0
+Ray-lea/Argus,2026-12-26,-1
 RinDig/icm-architect,2026-12-14,-2
 RinDig/icm-architect,2026-12-15,-3
 RinDig/icm-architect,2026-12-16,-8
@@ -90,14 +93,12 @@ VoltAgent/awesome-design-md,2026-12-10,-3
 VoltAgent/awesome-design-md,2026-12-11,-1
 VoltAgent/awesome-design-md,2026-12-12,-6
 VoltAgent/awesome-design-md,2026-12-13,-4
-ag-ui-protocol/ag-ui,2026-11-27,0
 ag-ui-protocol/ag-ui,2026-11-28,0
 ag-ui-protocol/ag-ui,2026-11-29,0
 ag-ui-protocol/ag-ui,2026-11-30,0
 ag-ui-protocol/ag-ui,2026-12-01,0
 ag-ui-protocol/ag-ui,2026-12-02,0
 ag-ui-protocol/ag-ui,2026-12-04,0
-alibaba/open-code-review,2026-11-27,0
 alibaba/open-code-review,2026-11-28,0
 alibaba/open-code-review,2026-11-29,0
 alibaba/open-code-review,2026-11-30,0
@@ -110,11 +111,11 @@ andrewyng/openworker,2026-12-11,-1
 andrewyng/openworker,2026-12-12,-2
 andrewyng/openworker,2026-12-13,-4
 andrewyng/openworker,2026-12-14,-2
+anomalyco/rune,2026-12-26,1
 anthropics/formal-math,2026-12-06,0
 anthropics/formal-math,2026-12-07,0
 anthropics/formal-math,2026-12-08,-1
 anthropics/formal-math,2026-12-09,-9
-backnotprop/plannotator,2026-11-27,0
 backnotprop/plannotator,2026-11-28,0
 backnotprop/plannotator,2026-11-29,0
 backnotprop/plannotator,2026-11-30,0
@@ -139,7 +140,7 @@ cursor/plugins,2026-12-10,-3
 deepseek-ai/3FS,2026-12-23,3
 deepseek-ai/3FS,2026-12-24,1
 deepseek-ai/3FS,2026-12-25,2
-dream-num/univer,2026-11-27,-1
+deepseek-ai/3FS,2026-12-26,0
 dream-num/univer,2026-11-28,0
 dream-num/univer,2026-11-29,0
 dream-num/univer,2026-11-30,0
@@ -152,6 +153,7 @@ ethanplusai/sellbird,2026-12-14,-1
 fastrepl/anarlog,2026-12-23,3
 fastrepl/anarlog,2026-12-24,5
 fastrepl/anarlog,2026-12-25,2
+fastrepl/anarlog,2026-12-26,-1
 figma/mcp-server-guide,2026-12-10,-2
 figma/mcp-server-guide,2026-12-11,0
 forcedotcom/sf-skills,2026-12-15,3
@@ -163,7 +165,7 @@ google-gemini/gemini-skills,2026-12-22,2
 google-gemini/gemini-skills,2026-12-23,-1
 google-gemini/gemini-skills,2026-12-24,2
 google-gemini/gemini-skills,2026-12-25,0
-google-labs-code/stitch-skills,2026-11-27,0
+google-gemini/gemini-skills,2026-12-26,-6
 google-labs-code/stitch-skills,2026-11-28,0
 google-labs-code/stitch-skills,2026-11-29,0
 google-labs-code/stitch-skills,2026-11-30,0
@@ -179,6 +181,7 @@ hindsightai/hindsight,2026-12-16,-4
 hindsightai/hindsight,2026-12-17,0
 hindsightai/hindsight,2026-12-18,1
 horizon-rust/horizon,2026-12-23,-2
+immich-app/immich,2026-12-26,4
 jackwener/OpenCLI,2026-12-13,-1
 jesdga95/basalt,2026-12-09,0
 jesdga95/basalt,2026-12-10,1
@@ -197,7 +200,6 @@ jundot/omlx,2026-12-10,-1
 jundot/omlx,2026-12-11,1
 jundot/omlx,2026-12-12,-3
 jundot/omlx,2026-12-13,-7
-kajisho5/ffmpeg-skill,2026-11-27,-1
 kajisho5/ffmpeg-skill,2026-11-28,0
 kajisho5/ffmpeg-skill,2026-11-29,0
 kajisho5/ffmpeg-skill,2026-11-30,0
@@ -205,6 +207,7 @@ kajisho5/ffmpeg-skill,2026-12-01,0
 kajisho5/ffmpeg-skill,2026-12-02,0
 kajisho5/ffmpeg-skill,2026-12-04,0
 kalil0321/reverse-api-engineer,2026-12-25,4
+kalil0321/reverse-api-engineer,2026-12-26,2
 koala73/worldmonitor,2026-12-13,7
 koala73/worldmonitor,2026-12-14,2
 koala73/worldmonitor,2026-12-15,2
@@ -243,7 +246,6 @@ magnitudedev/magnitude,2026-12-22,0
 mattpocock/skills,2026-12-22,5
 mattpocock/skills,2026-12-23,-2
 mattpocock/skills,2026-12-24,-3
-meta/astryx,2026-11-27,0
 meta/astryx,2026-11-28,0
 meta/astryx,2026-11-29,0
 meta/astryx,2026-11-30,0
@@ -259,7 +261,6 @@ mksglu/context-mode,2026-12-18,-2
 mksglu/context-mode,2026-12-19,0
 mksglu/context-mode,2026-12-20,-1
 mksglu/context-mode,2026-12-21,-3
-mvanhorn/last30days-skill,2026-11-27,0
 mvanhorn/last30days-skill,2026-11-28,0
 mvanhorn/last30days-skill,2026-11-29,0
 mvanhorn/last30days-skill,2026-11-30,0
@@ -271,7 +272,6 @@ mvanhorn/last30days-skill,2026-12-06,1
 mvanhorn/last30days-skill,2026-12-07,0
 mvanhorn/last30days-skill,2026-12-08,-6
 mvanhorn/last30days-skill,2026-12-09,-5
-n8n-io/nod,2026-11-27,0
 n8n-io/nod,2026-11-28,0
 n8n-io/nod,2026-11-29,0
 n8n-io/nod,2026-11-30,0
@@ -298,7 +298,6 @@ openai/plugins,2026-12-25,-5
 p-e-w/heretic,2026-12-06,0
 p-e-w/heretic,2026-12-07,-1
 p-e-w/heretic,2026-12-08,0
-pookjw/HermesEnabler,2026-11-27,0
 pookjw/HermesEnabler,2026-11-28,0
 pookjw/HermesEnabler,2026-11-29,0
 pookjw/HermesEnabler,2026-11-30,0
@@ -312,10 +311,12 @@ shanraisshan/claude-code-best-practice,2026-12-22,-1
 shanraisshan/claude-code-best-practice,2026-12-23,1
 shanraisshan/claude-code-best-practice,2026-12-24,0
 shanraisshan/claude-code-best-practice,2026-12-25,-1
+shanraisshan/claude-code-best-practice,2026-12-26,-1
 shiyu-coder/Kronos,2026-12-20,4
 shiyu-coder/Kronos,2026-12-21,-3
 sickn33/agentic-awesome-skills,2026-12-24,1
 sickn33/agentic-awesome-skills,2026-12-25,2
+sickn33/agentic-awesome-skills,2026-12-26,2
 stablyai/orca,2026-12-06,3
 stablyai/orca,2026-12-07,2
 stablyai/orca,2026-12-08,1
@@ -338,7 +339,6 @@ thesysdev/openui,2026-12-11,-2
 thesysdev/openui,2026-12-12,-2
 thesysdev/openui,2026-12-13,-2
 thesysdev/openui,2026-12-14,-4
-tradermonty/claude-trading-skills,2026-11-27,0
 tradermonty/claude-trading-skills,2026-11-28,0
 tradermonty/claude-trading-skills,2026-11-29,0
 tradermonty/claude-trading-skills,2026-11-30,0
@@ -361,7 +361,6 @@ unslothai/unsloth,2026-12-12,1
 unslothai/unsloth,2026-12-13,0
 unslothai/unsloth,2026-12-14,2
 unslothai/unsloth,2026-12-15,1
-we-promise/sure,2026-11-27,0
 we-promise/sure,2026-11-28,0
 we-promise/sure,2026-11-29,0
 we-promise/sure,2026-11-30,0

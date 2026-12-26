@@ -1,181 +1,152 @@
-# GitHub Trending 洞察报告 · 2026-12-25
+# GitHub Trending 洞察报告 · 2026-12-26
 
-- 生成时间 (UTC): `2026-12-25T06:46:29Z`
+- 生成时间 (UTC): `2026-12-26T06:28:37Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-25` · 仓库数: 18
+- snapshot_date: `2026-12-26` · 仓库数: 14
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 18 |
-| 榜单 Star 合计 | 1,355,842 |
-| 本周期新增 Star | +12,075 |
-| 覆盖语言数 | 6 |
-| 有 7 天速度的仓库数 | 5 |
+| 趋势仓库数 | 14 |
+| 榜单 Star 合计 | 603,111 |
+| 本周期新增 Star | +10,295 |
+| 覆盖语言数 | 7 |
+| 有 7 天速度的仓库数 | 2 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | typescript | 211,755 | +3,035 | 2,732.4 | 2,521.1 | — |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | typescript | 111,313 | +1,051 | 1,018.9 | 1,174.0 | — |
-| 3 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | rust | 14,295 | +373 | 536.7 | — | +3 |
-| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | python | 10,448 | +986 | 488.0 | — | +10 |
-| 5 | [anthropics/skills](https://github.com/anthropics/skills) | python | 212,027 | +414 | 410.4 | 414.5 | — |
+| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | typescript | 112,525 | +1,281 | 1,066.0 | 1,134.3 | +0 |
+| 2 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | python | 11,845 | +1,504 | 711.1 | — | +1 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | +14 | 排名上升 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | +14 | 排名上升 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +13 | 排名上升 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +11 | 排名上升 |
-| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | +11 | 排名上升 |
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +10 | 排名上升 |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | +3 | 排名上升 |
-| [google/skills](https://github.com/google/skills) | +1 | 排名上升 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +7 | 排名上升 |
+| [pydantic/monty](https://github.com/pydantic/monty) | +7 | 排名上升 |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +1 | 排名上升 |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | +0 | 排名不变 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | +0 | 排名不变 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | -1 | 排名下滑 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | -3 | 排名下滑 |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | -3 | 排名下滑 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | -4 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 9 | 50.0% |
-| typescript | 4 | 22.2% |
-| rust | 2 | 11.1% |
-| go | 1 | 5.6% |
-| javascript | 1 | 5.6% |
-| mdx | 1 | 5.6% |
+| python | 5 | 35.7% |
+| typescript | 3 | 21.4% |
+| go | 2 | 14.3% |
+| c | 1 | 7.1% |
+| dart | 1 | 7.1% |
+| javascript | 1 | 7.1% |
+| rust | 1 | 7.1% |
 
 ## 5. 仓库明细
 
-### 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+### 1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
-- 描述: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- 指标: stars 170,565 · forks 17,766 · open_issues 148 · language python
-- 本周期新增 (daily): +1,251 Star
-- topics: `ai-skills`, `antigravity`, `claude`, `claude-code`, `codex`, `command-line`, `copilot`, `cursor-ai`, `html5`, `kiro`, `landing-page`, `mobile-ui`, `qoder`, `react`, `tailwindcss`, `trae`, `ui-design`, `uikit`, `windsurf-ai`
+- 描述: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- 指标: stars 78,309 · forks 3,259 · open_issues 2,176 · language dart
+- 本周期新增 (daily): +2,375 Star
+- topics: `ai-agent`, `android`, `android-app`, `coding-agent`, `deepseek`, `deepseek-harness`, `dsh`, `dsh-plugin`, `dsh-tui`, `flutter`, `llm`
 
 ### 2. [google-gemini/demolab](https://github.com/google-gemini/demolab)
 
 - 描述: Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- 指标: stars 9,612 · forks 602 · open_issues 9 · language javascript
-- 本周期新增 (daily): +560 Star
+- 指标: stars 10,328 · forks 642 · open_issues 12 · language javascript
+- 本周期新增 (daily): +870 Star
 - topics: —
 
-### 3. [google/skills](https://github.com/google/skills)
-
-- 描述: Agent Skills for Google products and technologies
-- 指标: stars 27,553 · forks 2,276 · open_issues 55 · language python
-- 本周期新增 (daily): +267 Star
-- topics: `google`, `googlecloud`, `skills`
-
-### 4. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-
-- 描述: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-- 指标: stars 12,554 · forks 1,073 · open_issues 106 · language python
-- 本周期新增 (daily): +1,669 Star
-- topics: —
-
-### 5. [earendil-works/pi](https://github.com/earendil-works/pi)
-
-- 描述: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- 指标: stars 129,528 · forks 16,828 · open_issues 346 · language typescript
-- 本周期新增 (daily): +422 Star
-- topics: —
-
-### 6. [stablyai/orca](https://github.com/stablyai/orca)
-
-- 描述: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- 指标: stars 211,755 · forks 13,756 · open_issues 14,177 · language typescript
-- 本周期新增 (daily): +3,035 Star
-- topics: `ade`, `agent-ide`, `ai-agents`, `automation`, `bot`, `claude-code`, `codex`, `ghostty`, `grok-bot`, `hermes-agent`, `mobile-app`, `openclaw`, `opencode`, `orchestration`, `pi`, `runtime`, `swarm`, `terminal`, `worktrees`, `yc-backed`
-
-### 7. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-
-- 描述: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- 指标: stars 10,448 · forks 973 · open_issues 6 · language python
-- 本周期新增 (daily): +986 Star
-- topics: —
-
-### 8. [f/prompts.chat](https://github.com/f/prompts.chat)
-
-- 描述: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- 指标: stars 181,337 · forks 22,937 · open_issues 123 · language mdx
-- 本周期新增 (daily): +127 Star
-- topics: `ai`, `artificial-intelligence`, `awesome-list`, `chatgpt`, `chatgpt-prompts`, `claude`, `gemini`, `gpt`, `gpt-4`, `llm`, `machine-learning`, `nextjs`, `open-source`, `openai`, `prompt-engineering`, `prompts`, `prompts-chat`, `typescript`
-
-### 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-
-- 描述: real time face swap and one-click video deepfake with only a single image
-- 指标: stars 102,123 · forks 14,863 · open_issues 54 · language python
-- 本周期新增 (daily): +450 Star
-- topics: `ai`, `ai-deep-fake`, `ai-face`, `ai-webcam`, `artificial-intelligence`, `deep-fake`, `deepfake`, `deepfake-webcam`, `faceswap`, `fake-webcam`, `gan`, `real-time-deepfake`, `realtime`, `realtime-deepfake`, `realtime-face-changer`, `video-deepfake`, `webcam`, `webcamera`
-
-### 10. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+### 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
 - 描述: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-- 指标: stars 60,956 · forks 4,712 · open_issues 323 · language go
-- 本周期新增 (daily): +444 Star
+- 指标: stars 61,360 · forks 4,748 · open_issues 338 · language go
+- 本周期新增 (daily): +469 Star
 - topics: `agent`, `agent-skills`, `code-review`, `code-review-assistant`, `harness`, `repository-level-context`
 
-### 11. [BerriAI/litellm](https://github.com/BerriAI/litellm)
+### 4. [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
+- 描述: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+- 指标: stars 30,395 · forks 6,852 · open_issues 1,300 · language python
+- 本周期新增 (daily): +69 Star
+- topics: `agentops`, `agents`, `ai`, `ai-governance`, `apache-spark`, `evaluation`, `langchain`, `llm-evaluation`, `llm-observability`, `llmops`, `machine-learning`, `mlflow`, `mlops`, `model-management`, `observability`, `open-source`, `openai`, `prompt-engineering`, `self-hosted`, `tracing`
+
+### 5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+- 描述: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- 指标: stars 172,028 · forks 17,890 · open_issues 185 · language python
+- 本周期新增 (daily): +1,962 Star
+- topics: `ai-skills`, `antigravity`, `claude`, `claude-code`, `codex`, `command-line`, `copilot`, `cursor-ai`, `html5`, `kiro`, `landing-page`, `mobile-ui`, `qoder`, `react`, `tailwindcss`, `trae`, `ui-design`, `uikit`, `windsurf-ai`
+
+### 6. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
+- 描述: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+- 指标: stars 11,845 · forks 1,095 · open_issues 19 · language python
+- 本周期新增 (daily): +1,504 Star
+- topics: —
+
+### 7. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+
+- 描述: Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+- 指标: stars 3,844 · forks 348 · open_issues 137 · language c
+- 本周期新增 (daily): +281 Star
+- topics: `assist`, `echo-dot`, `esphome-api`, `home-assistant`, `music-assistant`, `sendspin`, `voice-assistant`
+
+### 8. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+
+- 描述: DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
+- 指标: stars 9,734 · forks 478 · open_issues 112 · language typescript
+- 本周期新增 (daily): +83 Star
+- topics: `claude-code`, `coding-agent`, `deepseek`, `deepseek-harness`, `dsh-plugin`, `ink`, `react`, `terminal`, `tui`
+
+### 9. [pydantic/monty](https://github.com/pydantic/monty)
+
+- 描述: A secure Python sandbox, written in Rust, for code written by AI.
+- 指标: stars 10,299 · forks 613 · open_issues 337 · language rust
+- 本周期新增 (daily): +294 Star
+- topics: `python`, `rust`, `sandbox`, `sandboxing`
+
+### 10. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+
+- 描述: Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
+- 指标: stars 2,593 · forks 166 · open_issues 28 · language go
+- 本周期新增 (daily): +340 Star
+- topics: `android-vpn`, `fastly`, `firefox-vpn`, `free-to-use`, `masque`, `unofficial`, `vpn`, `vpn-client`
+
+### 11. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+- 描述: The Open Standard for Generative UI
+- 指标: stars 26,203 · forks 1,721 · open_issues 309 · language typescript
+- 本周期新增 (daily): +354 Star
+- topics: `ag-ui`, `agent`, `agents`, `ai`, `generative-ui`, `javascript`, `langchain`, `llm`, `mastra`, `react`
+
+### 12. [BerriAI/litellm](https://github.com/BerriAI/litellm)
 
 - 描述: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
-- 指标: stars 65,849 · forks 14,391 · open_issues 6,438 · language python
-- 本周期新增 (daily): +75 Star
+- 指标: stars 66,104 · forks 14,429 · open_issues 6,490 · language python
+- 本周期新增 (daily): +271 Star
 - topics: `ai-gateway`, `anthropic`, `azure-openai`, `bedrock`, `gateway`, `langchain`, `litellm`, `llm`, `llm-gateway`, `llmops`, `mcp-gateway`, `openai`, `openai-proxy`, `rust`, `rust-ai`, `vertex-ai`
 
-### 12. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+### 13. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
-- 描述: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- 指标: stars 14,295 · forks 1,056 · open_issues 48 · language rust
-- 本周期新增 (daily): +373 Star
-- topics: `ai-notetaker`, `byok`, `gpui`, `local-first`, `mcp`, `meeting-notes`, `notetaking`, `open-source`, `privacy`, `rust`, `sqlite`, `typescript`, `whisper`
-
-### 13. [anthropics/skills](https://github.com/anthropics/skills)
-
-- 描述: Public repository for Agent Skills
-- 指标: stars 212,027 · forks 24,715 · open_issues 1,674 · language python
-- 本周期新增 (daily): +414 Star
-- topics: `agent-skills`
+- 描述: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- 指标: stars 7,544 · forks 742 · open_issues 17 · language python
+- 本周期新增 (daily): +142 Star
+- topics: `agent-skills`, `antigravity`, `claude-code`, `codex`, `gemini`, `grok`, `grok-build`, `pixel-art`, `sprite-generator`
 
 ### 14. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
 - 描述: The best way to control Claude Code, Codex and more from any computer or phone
-- 指标: stars 111,313 · forks 18,394 · open_issues 2,747 · language typescript
-- 本周期新增 (daily): +1,051 Star
+- 指标: stars 112,525 · forks 18,530 · open_issues 2,802 · language typescript
+- 本周期新增 (daily): +1,281 Star
 - topics: `agent-orchestration`, `agents`, `ai`, `chatgpt`, `claude`, `claude-code`, `code`, `vibe-coding`
-
-### 15. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
-
-- 描述: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
-- 指标: stars 8,491 · forks 760 · open_issues 428 · language typescript
-- 本周期新增 (daily): +435 Star
-- topics: —
-
-### 16. [pydantic/monty](https://github.com/pydantic/monty)
-
-- 描述: A secure Python sandbox, written in Rust, for code written by AI.
-- 指标: stars 9,941 · forks 588 · open_issues 320 · language rust
-- 本周期新增 (daily): +118 Star
-- topics: `python`, `rust`, `sandbox`, `sandboxing`
-
-### 17. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-
-- 描述: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达
-- 指标: stars 17,231 · forks 2,485 · open_issues 7 · language python
-- 本周期新增 (daily): +361 Star
-- topics: `aggregator`, `feishu-bot`, `llm`, `mcp`, `news`, `openclaw`, `personal-assistant`, `python`, `webhook`
-
-### 18. [x119/OpenIHU](https://github.com/x119/OpenIHU)
-
-- 描述: Take control of your Volvo.
-- 指标: stars 264 · forks 54 · open_issues 9 · language python
-- 本周期新增 (daily): +37 Star
-- topics: —
 
 ## 6. 口径与方法
 
