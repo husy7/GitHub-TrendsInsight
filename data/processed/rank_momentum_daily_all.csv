@@ -1,4 +1,5 @@
 repo_full_name,snapshot_date,rank_momentum
+0x0funky/agent-sprite-forge,2026-12-27,11
 1jehuang/jcode,2026-12-22,-6
 1jehuang/jcode,2026-12-23,-1
 AlexsJones/llmfit,2026-12-14,-1
@@ -18,7 +19,6 @@ ChromeDevTools/chrome-devtools-mcp,2026-12-08,6
 ChromeDevTools/chrome-devtools-mcp,2026-12-09,0
 DietrichGebert/ponytail,2026-12-12,0
 DietrichGebert/ponytail,2026-12-13,8
-HKUDS/CLI-Anything,2026-11-28,0
 HKUDS/CLI-Anything,2026-11-29,0
 HKUDS/CLI-Anything,2026-11-30,0
 HKUDS/CLI-Anything,2026-12-01,0
@@ -50,13 +50,12 @@ NousResearch/hermes-agent,2026-12-15,7
 PathOfBuildingCommunity/PathOfBuilding-PoE2,2026-12-12,7
 PurpleDoubleD/locally-uncensored,2026-12-10,-4
 RinDig/icm-architect,2026-12-08,5
-Tracer-Cloud/opensre,2026-11-28,0
+Thysrael/Horizon,2026-12-27,16
 Tracer-Cloud/opensre,2026-11-29,0
 Tracer-Cloud/opensre,2026-11-30,0
 Tracer-Cloud/opensre,2026-12-01,0
 Tracer-Cloud/opensre,2026-12-02,0
 Tracer-Cloud/opensre,2026-12-04,0
-XiaoYouChR/Ghost-Downloader-3,2026-11-28,0
 XiaoYouChR/Ghost-Downloader-3,2026-11-29,0
 XiaoYouChR/Ghost-Downloader-3,2026-11-30,0
 XiaoYouChR/Ghost-Downloader-3,2026-12-01,0
@@ -70,6 +69,7 @@ abhinavxd/libredesk,2026-12-14,9
 alibaba/open-code-review,2026-12-24,-12
 alibaba/open-code-review,2026-12-25,11
 alibaba/open-code-review,2026-12-26,7
+alibaba/open-code-review,2026-12-27,-5
 andrewyng/openworker,2026-12-07,1
 andrewyng/openworker,2026-12-08,-18
 antirez/ds4,2026-12-21,3
@@ -78,7 +78,6 @@ aquasecurity/trivy,2026-12-18,3
 aquasecurity/trivy,2026-12-19,-3
 bitcoin/bitcoin,2026-12-06,-3
 bitcoin/bitcoin,2026-12-07,3
-cathrynlavery/diagram-design,2026-11-28,0
 cathrynlavery/diagram-design,2026-11-29,0
 cathrynlavery/diagram-design,2026-11-30,0
 cathrynlavery/diagram-design,2026-12-01,0
@@ -88,7 +87,6 @@ cloudflare/security-audit-skill,2026-12-12,-4
 cloudflare/security-audit-skill,2026-12-13,3
 commaai/openpilot,2026-12-19,1
 commaai/openpilot,2026-12-20,0
-cursor/plugins,2026-11-28,0
 cursor/plugins,2026-11-29,0
 cursor/plugins,2026-11-30,0
 cursor/plugins,2026-12-01,0
@@ -105,7 +103,6 @@ earendil-works/pi,2026-12-24,-3
 earendil-works/pi,2026-12-25,14
 elastic/elasticsearch,2026-12-09,-4
 elastic/elasticsearch,2026-12-10,2
-elementalsouls/Claude-BugHunter,2026-11-28,0
 elementalsouls/Claude-BugHunter,2026-11-29,0
 elementalsouls/Claude-BugHunter,2026-11-30,0
 elementalsouls/Claude-BugHunter,2026-12-01,0
@@ -116,7 +113,6 @@ fastrepl/anarlog,2026-12-21,-3
 fastrepl/anarlog,2026-12-22,4
 fastrepl/anarlog,2026-12-23,-9
 fastrepl/anarlog,2026-12-25,3
-firecrawl/firecrawl,2026-11-28,0
 firecrawl/firecrawl,2026-11-29,0
 firecrawl/firecrawl,2026-11-30,0
 firecrawl/firecrawl,2026-12-01,0
@@ -126,9 +122,9 @@ forcedotcom/sf-skills,2026-12-11,-3
 gofiber/fiber,2026-12-17,0
 gofiber/fiber,2026-12-18,6
 google-gemini/demolab,2026-12-26,0
+google-gemini/demolab,2026-12-27,-7
 google-gemini/gemini-skills,2026-12-19,-1
 google-gemini/gemini-skills,2026-12-20,-8
-google-labs-code/stitch-skills,2026-11-28,0
 google-labs-code/stitch-skills,2026-11-29,0
 google-labs-code/stitch-skills,2026-11-30,0
 google-labs-code/stitch-skills,2026-12-01,0
@@ -151,7 +147,6 @@ horizon-rust/horizon,2026-12-17,0
 immich-app/immich,2026-12-21,1
 jamwithai/production-agentic-rag-course,2026-12-17,0
 jesdga95/basalt,2026-12-08,-12
-jingyaogong/minimind,2026-11-28,0
 jingyaogong/minimind,2026-11-29,0
 jingyaogong/minimind,2026-11-30,0
 jingyaogong/minimind,2026-12-01,0
@@ -160,6 +155,7 @@ jingyaogong/minimind,2026-12-04,0
 jundot/omlx,2026-12-07,-2
 kalil0321/reverse-api-engineer,2026-12-25,10
 kalil0321/reverse-api-engineer,2026-12-26,1
+kalil0321/reverse-api-engineer,2026-12-27,1
 koala73/worldmonitor,2026-12-11,5
 koala73/worldmonitor,2026-12-12,-3
 koala73/worldmonitor,2026-12-13,2
@@ -175,7 +171,6 @@ mattpocock/skills,2026-12-17,0
 mattpocock/skills,2026-12-18,3
 mattpocock/skills,2026-12-19,1
 mattpocock/skills,2026-12-20,-4
-mjmirza/app-store-compliance,2026-11-28,0
 mjmirza/app-store-compliance,2026-11-29,0
 mjmirza/app-store-compliance,2026-11-30,0
 mjmirza/app-store-compliance,2026-12-01,0
@@ -188,7 +183,6 @@ mksglu/context-mode,2026-12-13,0
 mksglu/context-mode,2026-12-14,-1
 mksglu/context-mode,2026-12-15,-5
 mlflow/mlflow,2026-12-26,-3
-mvanhorn/last30days-skill,2026-11-28,0
 mvanhorn/last30days-skill,2026-11-29,0
 mvanhorn/last30days-skill,2026-11-30,0
 mvanhorn/last30days-skill,2026-12-01,0
@@ -197,13 +191,12 @@ mvanhorn/last30days-skill,2026-12-04,0
 nextlevelbuilder/ui-ux-pro-max-skill,2026-12-24,0
 nextlevelbuilder/ui-ux-pro-max-skill,2026-12-25,13
 nextlevelbuilder/ui-ux-pro-max-skill,2026-12-26,-4
-nginx/nginx,2026-11-28,0
+nextlevelbuilder/ui-ux-pro-max-skill,2026-12-27,2
 nginx/nginx,2026-11-29,0
 nginx/nginx,2026-11-30,0
 nginx/nginx,2026-12-01,0
 nginx/nginx,2026-12-02,0
 nginx/nginx,2026-12-04,0
-obra/superpowers,2026-11-28,0
 obra/superpowers,2026-11-29,0
 obra/superpowers,2026-11-30,0
 obra/superpowers,2026-12-01,0
@@ -218,7 +211,6 @@ openai/plugins,2026-12-18,0
 openai/plugins,2026-12-19,-2
 openhackai/OpenHack,2026-12-22,8
 openhackai/OpenHack,2026-12-23,-6
-openvinotoolkit/openvino,2026-11-28,0
 openvinotoolkit/openvino,2026-11-29,0
 openvinotoolkit/openvino,2026-11-30,0
 openvinotoolkit/openvino,2026-12-01,0
@@ -239,7 +231,7 @@ thesysdev/openui,2026-12-06,-6
 thesysdev/openui,2026-12-07,-1
 thesysdev/openui,2026-12-08,2
 thesysdev/openui,2026-12-26,-3
-toeverything/AFFiNE,2026-11-28,0
+thesysdev/openui,2026-12-27,4
 toeverything/AFFiNE,2026-11-29,0
 toeverything/AFFiNE,2026-11-30,0
 toeverything/AFFiNE,2026-12-01,0
@@ -256,7 +248,6 @@ vllm-project/vllm-ascend,2026-12-19,-2
 weave-os/router,2026-12-12,0
 zed-industries/gpui,2026-12-11,-6
 zed-industries/gpui,2026-12-12,12
-zhouxiaoka/autoclip,2026-11-28,0
 zhouxiaoka/autoclip,2026-11-29,0
 zhouxiaoka/autoclip,2026-11-30,0
 zhouxiaoka/autoclip,2026-12-01,0
