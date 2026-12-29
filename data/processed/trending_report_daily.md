@@ -1,139 +1,130 @@
-# GitHub Trending 洞察报告 · 2026-12-28
+# GitHub Trending 洞察报告 · 2026-12-29
 
-- 生成时间 (UTC): `2026-12-28T07:14:32Z`
+- 生成时间 (UTC): `2026-12-29T07:34:32Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-28` · 仓库数: 13
+- snapshot_date: `2026-12-29` · 仓库数: 11
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 13 |
-| 榜单 Star 合计 | 435,350 |
-| 本周期新增 Star | +9,501 |
+| 趋势仓库数 | 11 |
+| 榜单 Star 合计 | 325,137 |
+| 本周期新增 Star | +12,682 |
 | 覆盖语言数 | 4 |
-| 有 7 天速度的仓库数 | 1 |
+| 有 7 天速度的仓库数 | 3 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | python | 21,682 | +1,579 | 623.6 | — | +0 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 28,831 | +1,546 | 963.9 | 667.6 | +6 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | python | 23,039 | +1,853 | 880.4 | — | -1 |
+| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | python | 11,547 | +1,492 | 450.4 | — | +1 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | +8 | 排名上升 |
-| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | +7 | 排名上升 |
-| [agegr/pi-web](https://github.com/agegr/pi-web) | +4 | 排名上升 |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | +2 | 排名上升 |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +0 | 排名不变 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | +0 | 排名不变 |
-| [google/or-tools](https://github.com/google/or-tools) | -1 | 排名下滑 |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | +8 | 排名上升 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +6 | 排名上升 |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | +6 | 排名上升 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +1 | 排名上升 |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | +1 | 排名上升 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | -1 | 排名下滑 |
+| [google/or-tools](https://github.com/google/or-tools) | -2 | 排名下滑 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | -4 | 排名下滑 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | -6 | 排名下滑 |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | -7 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 8 | 61.5% |
-| javascript | 2 | 15.4% |
-| typescript | 2 | 15.4% |
-| c++ | 1 | 7.7% |
+| python | 8 | 72.7% |
+| c++ | 1 | 9.1% |
+| rust | 1 | 9.1% |
+| typescript | 1 | 9.1% |
 
 ## 5. 仓库明细
 
-### 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-
-- 描述: 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达
-- 指标: stars 21,682 · forks 2,889 · open_issues 22 · language python
-- 本周期新增 (daily): +1,579 Star
-- topics: `aggregator`, `feishu-bot`, `llm`, `mcp`, `news`, `openclaw`, `personal-assistant`, `python`, `webhook`
-
-### 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+### 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
 - 描述: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- 指标: stars 9,588 · forks 859 · open_issues 26 · language python
-- 本周期新增 (daily): +770 Star
+- 指标: stars 11,547 · forks 964 · open_issues 16 · language python
+- 本周期新增 (daily): +1,492 Star
 - topics: `agent-skills`, `antigravity`, `claude-code`, `codex`, `gemini`, `grok`, `grok-build`, `pixel-art`, `sprite-generator`
 
-### 3. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+### 2. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
-- 描述: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- 指标: stars 127,482 · forks 11,541 · open_issues 294 · language python
-- 本周期新增 (daily): +1,913 Star
-- topics: `agent-infrastructure`, `ai-agent`, `ai-search`, `automation`, `bilibili`, `claude-code`, `cli`, `cursor`, `free-api`, `llm-tools`, `mcp`, `python`, `reddit-scraper`, `twitter-scraper`, `web-scraper`, `xiaohongshu`, `youtube-transcript`
+- 描述: 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达
+- 指标: stars 23,039 · forks 2,994 · open_issues 37 · language python
+- 本周期新增 (daily): +1,853 Star
+- topics: `aggregator`, `feishu-bot`, `llm`, `mcp`, `news`, `openclaw`, `personal-assistant`, `python`, `webhook`
 
-### 4. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+### 3. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
 
-- 描述: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-- 指标: stars 8,317 · forks 1,165 · open_issues 26 · language python
-- 本周期新增 (daily): +675 Star
-- topics: `agent-skill`, `agent-skills`, `ai-agents`, `ai-content`, `ai-marketing`, `anthropic`, `awesome-claude`, `claude-code`, `claude-skills`, `content-creation`, `content-engineering`, `linkedin`, `linkedin-automation`, `linkedin-engineering`, `llm-tools`, `openclaw-skill`, `personal-branding`, `prompt-engineering`, `skill-md`, `social-media-automation`
-
-### 5. [google/or-tools](https://github.com/google/or-tools)
-
-- 描述: Google's Operations Research tools:
-- 指标: stars 16,156 · forks 2,769 · open_issues 192 · language c++
-- 本周期新增 (daily): +649 Star
-- topics: `combinatorial-optimization`, `linear-programming`, `operations-research`, `optimization`, `or-tools`
-
-### 6. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
-
-- 描述: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-- 指标: stars 87,556 · forks 7,125 · open_issues 36 · language python
-- 本周期新增 (daily): +963 Star
-- topics: `ai4science`, `document-analysis`, `docx`, `extract-data`, `layout-analysis`, `ocr`, `parser`, `pdf`, `pdf-converter`, `pdf-extractor-llm`, `pdf-extractor-pretrain`, `pdf-extractor-rag`, `pdf-parser`, `pptx`, `python`, `xlsx`
-
-### 7. [google-gemini/demolab](https://github.com/google-gemini/demolab)
-
-- 描述: Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- 指标: stars 11,478 · forks 708 · open_issues 13 · language javascript
-- 本周期新增 (daily): +504 Star
+- 描述: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+- 指标: stars 4,339 · forks 1,863 · open_issues 73 · language rust
+- 本周期新增 (daily): +841 Star
 - topics: —
 
-### 8. [openai/whisper](https://github.com/openai/whisper)
+### 4. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-- 描述: Robust Speech Recognition via Large-Scale Weak Supervision
-- 指标: stars 116,524 · forks 14,130 · open_issues 233 · language python
-- 本周期新增 (daily): +204 Star
-- topics: —
+- 描述: Autonomous Hacking Agent for Red Team
+- 指标: stars 28,831 · forks 5,070 · open_issues 106 · language python
+- 本周期新增 (daily): +1,546 Star
+- topics: `agent`, `ai`, `ai-penetration-testing`, `aof`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
 
-### 9. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
-
-- 描述: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-- 指标: stars 1,415 · forks 256 · open_issues 11 · language python
-- 本周期新增 (daily): +227 Star
-- topics: `ai-agent`, `anti-detect-browser`, `browser-automation`, `claude-code`, `fingerprint-browser`, `mcp`, `mcp-server`, `multi-profile`
-
-### 10. [HeyPuter/everything](https://github.com/HeyPuter/everything)
-
-- 描述: We're rebuilding and open-sourcing the world’s software from scratch.
-- 指标: stars 15,268 · forks 1,531 · open_issues 91 · language javascript
-- 本周期新增 (daily): +1,529 Star
-- topics: `adobe`, `cad`, `microsoft`, `office`, `photoshop`, `saas`, `spreadsheet`
-
-### 11. [agegr/pi-web](https://github.com/agegr/pi-web)
-
-- 描述: Web UI for the pi coding agent
-- 指标: stars 9,645 · forks 1,456 · open_issues 15 · language typescript
-- 本周期新增 (daily): +200 Star
-- topics: —
-
-### 12. [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
-
-- 描述: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
-- 指标: stars 2,007 · forks 259 · open_issues 13 · language typescript
-- 本周期新增 (daily): +58 Star
-- topics: `android`, `android-automation`, `blood`, `herdr-layout`, `herdr-mod`, `ios-automation`, `iphone`, `mobile-automation`, `phone-agent`, `phone-use`
-
-### 13. [NVIDIA/warp](https://github.com/NVIDIA/warp)
+### 5. [NVIDIA/warp](https://github.com/NVIDIA/warp)
 
 - 描述: A Python framework for GPU-accelerated simulation, robotics, and machine learning.
-- 指标: stars 8,232 · forks 845 · open_issues 680 · language python
-- 本周期新增 (daily): +230 Star
+- 指标: stars 8,844 · forks 875 · open_issues 694 · language python
+- 本周期新增 (daily): +680 Star
 - topics: `cuda`, `differentiable-programming`, `gpu`, `gpu-acceleration`, `nvidia`, `nvidia-warp`, `python`
+
+### 6. [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
+
+- 描述: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+- 指标: stars 2,864 · forks 417 · open_issues 16 · language typescript
+- 本周期新增 (daily): +920 Star
+- topics: `android`, `android-automation`, `blood`, `herdr-layout`, `herdr-mod`, `ios-automation`, `iphone`, `mobile-automation`, `phone-agent`, `phone-use`
+
+### 7. [google/or-tools](https://github.com/google/or-tools)
+
+- 描述: Google's Operations Research tools:
+- 指标: stars 16,727 · forks 2,802 · open_issues 181 · language c++
+- 本周期新增 (daily): +605 Star
+- topics: `combinatorial-optimization`, `linear-programming`, `operations-research`, `optimization`, `or-tools`
+
+### 8. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+
+- 描述: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+- 指标: stars 1,896 · forks 296 · open_issues 8 · language python
+- 本周期新增 (daily): +532 Star
+- topics: `ai-agent`, `anti-detect-browser`, `browser-automation`, `claude-code`, `fingerprint-browser`, `mcp`, `mcp-server`, `multi-profile`
+
+### 9. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+
+- 描述: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- 指标: stars 129,208 · forks 11,633 · open_issues 305 · language python
+- 本周期新增 (daily): +2,232 Star
+- topics: `agent-infrastructure`, `ai-agent`, `ai-search`, `automation`, `bilibili`, `claude-code`, `cli`, `cursor`, `free-api`, `llm-tools`, `mcp`, `python`, `reddit-scraper`, `twitter-scraper`, `web-scraper`, `xiaohongshu`, `youtube-transcript`
+
+### 10. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+
+- 描述: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+- 指标: stars 88,674 · forks 7,176 · open_issues 46 · language python
+- 本周期新增 (daily): +1,071 Star
+- topics: `ai4science`, `document-analysis`, `docx`, `extract-data`, `layout-analysis`, `ocr`, `parser`, `pdf`, `pdf-converter`, `pdf-extractor-llm`, `pdf-extractor-pretrain`, `pdf-extractor-rag`, `pdf-parser`, `pptx`, `python`, `xlsx`
+
+### 11. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+
+- 描述: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+- 指标: stars 9,168 · forks 1,206 · open_issues 29 · language python
+- 本周期新增 (daily): +910 Star
+- topics: `agent-skill`, `agent-skills`, `ai-agents`, `ai-content`, `ai-marketing`, `anthropic`, `awesome-claude`, `claude-code`, `claude-skills`, `content-creation`, `content-engineering`, `linkedin`, `linkedin-automation`, `linkedin-engineering`, `llm-tools`, `openclaw-skill`, `personal-branding`, `prompt-engineering`, `skill-md`, `social-media-automation`
 
 ## 6. 口径与方法
 
