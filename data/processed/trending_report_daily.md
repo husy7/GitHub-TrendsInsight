@@ -1,132 +1,172 @@
-# GitHub Trending 洞察报告 · 2026-12-30
+# GitHub Trending 洞察报告 · 2026-12-31
 
-- 生成时间 (UTC): `2026-12-30T07:01:02Z`
+- 生成时间 (UTC): `2026-12-31T07:05:06Z`
 - 主榜单 period: `daily` · language 筛选: 全部
 - 数据源: [daily](https://github.com/trending?since=daily) · [weekly](https://github.com/trending?since=weekly) · [monthly](https://github.com/trending?since=monthly)
-- snapshot_date: `2026-12-30` · 仓库数: 11
+- snapshot_date: `2026-12-31` · 仓库数: 16
 
 ## 1. 概览
 
 | 指标 | 值 |
 |---|---|
-| 趋势仓库数 | 11 |
-| 榜单 Star 合计 | 1,100,433 |
-| 本周期新增 Star | +12,696 |
-| 覆盖语言数 | 6 |
+| 趋势仓库数 | 16 |
+| 榜单 Star 合计 | 1,782,287 |
+| 本周期新增 Star | +17,262 |
+| 覆盖语言数 | 7 |
 | 有 7 天速度的仓库数 | 5 |
 
 ## 2. Star Velocity Top 10 (近 7 天)
 
 | # | 仓库 | 语言 | stars | 本周期新增 | star_velocity_7d | star_velocity_30d | rank_momentum |
 |---|---|---|---|---|---|---|---|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | python | 24,132 | +1,197 | 1,040.7 | 273.6 | -1 |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 30,868 | +2,508 | 1,028.7 | 754.3 | +2 |
-| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | python | 130,700 | +1,676 | 991.1 | — | +2 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | shell | 361,301 | +1,134 | 808.4 | — | -3 |
-| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | python | 13,715 | +2,086 | 746.4 | 202.6 | +0 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | python | 32,467 | +2,052 | 1,211.9 | 817.6 | -4 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | python | 15,159 | +2,326 | 1,048.3 | 274.1 | -1 |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | shell | 362,776 | +1,689 | 907.7 | — | +5 |
+| 4 | [cursor/plugins](https://github.com/cursor/plugins) | typescript | 33,273 | +2,574 | 832.6 | 382.5 | +7 |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | python | 90,017 | +403 | 538.6 | — | +0 |
 
 ## 3. 排名动量 (rank_momentum)
 
 | 仓库 | rank_momentum | 说明 |
 |---|---|---|
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2 | 排名上升 |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +2 | 排名上升 |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +0 | 排名不变 |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | +0 | 排名不变 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | -1 | 排名下滑 |
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | -1 | 排名下滑 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | -3 | 排名下滑 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | -8 | 排名下滑 |
+| [cursor/plugins](https://github.com/cursor/plugins) | +7 | 排名上升 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | +5 | 排名上升 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | +4 | 排名上升 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | +0 | 排名不变 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | -1 | 排名下滑 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | -1 | 排名下滑 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | -4 | 排名下滑 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | -4 | 排名下滑 |
+| [obra/superpowers](https://github.com/obra/superpowers) | -4 | 排名下滑 |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | -4 | 排名下滑 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | -5 | 排名下滑 |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | -6 | 排名下滑 |
 
 ## 4. 语言占比 (按仓库主语言)
 
 | language | 仓库数 | 占比 |
 |---|---|---|
-| python | 5 | 45.5% |
-| rust | 2 | 18.2% |
-| go | 1 | 9.1% |
-| javascript | 1 | 9.1% |
-| shell | 1 | 9.1% |
-| typescript | 1 | 9.1% |
+| python | 6 | 37.5% |
+| rust | 2 | 12.5% |
+| shell | 2 | 12.5% |
+| typescript | 2 | 12.5% |
+| go | 1 | 6.2% |
+| html | 1 | 6.2% |
+| javascript | 1 | 6.2% |
 
 ## 5. 仓库明细
 
-### 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+### 1. [cursor/plugins](https://github.com/cursor/plugins)
+
+- 描述: Cursor plugin specification and official plugins
+- 指标: stars 33,273 · forks 3,534 · open_issues 823 · language typescript
+- 本周期新增 (daily): +2,574 Star
+- topics: —
+
+### 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
 - 描述: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- 指标: stars 13,715 · forks 1,115 · open_issues 21 · language python
-- 本周期新增 (daily): +2,086 Star
+- 指标: stars 15,159 · forks 1,216 · open_issues 32 · language python
+- 本周期新增 (daily): +2,326 Star
 - topics: `agent-skills`, `antigravity`, `claude-code`, `codex`, `gemini`, `grok`, `grok-build`, `pixel-art`, `sprite-generator`
 
-### 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-- 描述: Autonomous Hacking Agent for Red Team
-- 指标: stars 30,868 · forks 5,429 · open_issues 109 · language python
-- 本周期新增 (daily): +2,508 Star
-- topics: `agent`, `ai`, `ai-penetration-testing`, `aof`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
-
-### 3. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-
-- 描述: 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达
-- 指标: stars 24,132 · forks 3,109 · open_issues 67 · language python
-- 本周期新增 (daily): +1,197 Star
-- topics: `aggregator`, `feishu-bot`, `llm`, `mcp`, `news`, `openclaw`, `personal-assistant`, `python`, `webhook`
-
-### 4. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-
-- 描述: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-- 指标: stars 5,483 · forks 2,227 · open_issues 80 · language rust
-- 本周期新增 (daily): +1,877 Star
-- topics: —
-
-### 5. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
-
-- 描述: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
-- 指标: stars 8,292 · forks 622 · open_issues 15 · language typescript
-- 本周期新增 (daily): +295 Star
-- topics: `3d`, `agent-skills`, `ai-agents`, `ai-video`, `bevy`, `claude-code`, `game-engine`, `gpu`, `linux`, `macos`, `motion-design`, `motion-graphics`, `react`, `rust`, `typescript`, `video-editing`, `video-rendering`, `wgpu`, `windows`
-
-### 6. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
-
-- 描述: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-- 指标: stars 96,854 · forks 11,878 · open_issues 982 · language go
-- 本周期新增 (daily): +280 Star
-- topics: `agent-harness`, `agent-native-database`, `agentic-ai`, `agentic-retrieval`, `agentic-search`, `ai`, `ai-agents`, `context-engine`, `context-engineering`, `context-management`, `harness-engineering`, `knowledge-compilation`, `rag`, `retrieval-augmented-generation`, `retrieval-harness`, `search-harness`
-
-### 7. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-
-- 描述: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- 指标: stars 130,700 · forks 11,723 · open_issues 321 · language python
-- 本周期新增 (daily): +1,676 Star
-- topics: `agent-infrastructure`, `ai-agent`, `ai-search`, `automation`, `bilibili`, `claude-code`, `cli`, `cursor`, `free-api`, `llm-tools`, `mcp`, `python`, `reddit-scraper`, `twitter-scraper`, `web-scraper`, `xiaohongshu`, `youtube-transcript`
-
-### 8. [mattpocock/skills](https://github.com/mattpocock/skills)
+### 3. [mattpocock/skills](https://github.com/mattpocock/skills)
 
 - 描述: Skills for Real Engineers. Straight from my .agents directory.
-- 指标: stars 361,301 · forks 30,569 · open_issues 230 · language shell
-- 本周期新增 (daily): +1,134 Star
+- 指标: stars 362,776 · forks 30,673 · open_issues 239 · language shell
+- 本周期新增 (daily): +1,689 Star
 - topics: —
 
-### 9. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+### 4. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
+
+- 描述: VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+- 指标: stars 46,931 · forks 5,303 · open_issues 211 · language python
+- 本周期新增 (daily): +495 Star
+- topics: `audio`, `deeplearning`, `minicpm`, `multilingual`, `python`, `pytorch`, `speech`, `speech-synthesis`, `text-to-speech`, `tts`, `tts-model`, `voice-cloning`, `voice-design`, `voxcpm`
+
+### 5. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
 - 描述: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-- 指标: stars 133,285 · forks 8,164 · open_issues 79 · language rust
-- 本周期新增 (daily): +561 Star
+- 指标: stars 134,269 · forks 8,214 · open_issues 86 · language rust
+- 本周期新增 (daily): +1,065 Star
 - topics: `agent-skills`, `ai`, `anti-slop`, `design`, `slop`
 
-### 10. [HeyPuter/everything](https://github.com/HeyPuter/everything)
+### 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-- 描述: We're rebuilding and open-sourcing the world’s software from scratch.
-- 指标: stars 18,086 · forks 1,726 · open_issues 99 · language javascript
-- 本周期新增 (daily): +692 Star
-- topics: `adobe`, `cad`, `microsoft`, `office`, `photoshop`, `saas`, `spreadsheet`
+- 描述: Autonomous Hacking Agent for Red Team
+- 指标: stars 32,467 · forks 5,704 · open_issues 103 · language python
+- 本周期新增 (daily): +2,052 Star
+- topics: `agent`, `ai`, `ai-penetration-testing`, `aof`, `autonomous-exploit-testing`, `cybersecurity`, `generative-ai`, `hacking`, `langchain`, `langgraph`, `llm`, `pentest`, `pentesting`
 
-### 11. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### 7. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
+
+- 描述: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+- 指标: stars 97,362 · forks 11,927 · open_issues 668 · language go
+- 本周期新增 (daily): +635 Star
+- topics: `agent-harness`, `agent-native-database`, `agentic-ai`, `agentic-retrieval`, `agentic-search`, `ai`, `ai-agents`, `context-engine`, `context-engineering`, `context-management`, `harness-engineering`, `knowledge-compilation`, `rag`, `retrieval-augmented-generation`, `retrieval-harness`, `search-harness`
+
+### 8. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+
+- 描述: Paused. Updates: thisnick.me/updates
+- 指标: stars 5,814 · forks 2,353 · open_issues 82 · language html
+- 本周期新增 (daily): +1,024 Star
+- topics: —
+
+### 9. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+
+- 描述: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+- 指标: stars 70,141 · forks 10,501 · open_issues 132 · language javascript
+- 本周期新增 (daily): +313 Star
+- topics: `agent-skills`, `ai-agents`, `ai-seo`, `claude`, `claude-code`, `claude-code-plugin`, `claude-skills`, `codex`, `content-marketing`, `conversion-rate-optimization`, `copywriting`, `cursor`, `email-marketing`, `generative-engine-optimization`, `growth-marketing`, `marketing`, `marketing-automation`, `saas-marketing`, `seo`, `skill-md`
+
+### 10. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+
+- 描述: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+- 指标: stars 90,017 · forks 7,244 · open_issues 11 · language python
+- 本周期新增 (daily): +403 Star
+- topics: `ai4science`, `document-analysis`, `docx`, `extract-data`, `iwork`, `layout-analysis`, `ocr`, `parser`, `pdf`, `pdf-converter`, `pdf-extractor-llm`, `pdf-extractor-pretrain`, `pdf-extractor-rag`, `pdf-parser`, `pptx`, `python`, `wps`, `xlsx`
+
+### 11. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+
+- 描述: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- 指标: stars 226,685 · forks 11,821 · open_issues 1,274 · language typescript
+- 本周期新增 (daily): +515 Star
+- topics: `ai`, `ai-agents`, `ai-crawler`, `ai-scraping`, `ai-search`, `crawler`, `data-extraction`, `html-to-markdown`, `llm`, `markdown`, `scraper`, `scraping`, `web-crawler`, `web-data`, `web-data-extraction`, `web-scraper`, `web-scraping`, `web-search`, `webscraping`
+
+### 12. [obra/superpowers](https://github.com/obra/superpowers)
+
+- 描述: An agentic skills framework & software development methodology that works.
+- 指标: stars 346,296 · forks 30,679 · open_issues 256 · language shell
+- 本周期新增 (daily): +541 Star
+- topics: `ai`, `brainstorming`, `coding`, `obra`, `sdlc`, `skills`, `subagent-driven-development`, `superpowers`
+
+### 13. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+
+- 描述: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+- 指标: stars 6,429 · forks 484 · open_issues 107 · language rust
+- 本周期新增 (daily): +1,170 Star
+- topics: `ad10x`, `ada`, `ampere`, `ga10x`, `gpc`, `gpu-unlock`, `linux`, `nv-uefi-unlocker`, `nvidia-gpu`, `rebar`, `tensor`, `tpc`, `tu10x`, `tu11x`, `turing`, `uefi`, `uefi-boot`, `windows`
+
+### 14. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+
+- 描述: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+- 指标: stars 2,958 · forks 438 · open_issues 11 · language python
+- 本周期新增 (daily): +520 Star
+- topics: `ai-agent`, `anti-detect-browser`, `browser-automation`, `claude-code`, `fingerprint-browser`, `mcp`, `mcp-server`, `multi-profile`
+
+### 15. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 - 描述: The agent that grows with you
-- 指标: stars 277,717 · forks 63,861 · open_issues 58,182 · language python
-- 本周期新增 (daily): +390 Star
+- 指标: stars 278,392 · forks 63,973 · open_issues 57,695 · language python
+- 本周期新增 (daily): +776 Star
 - topics: `ai`, `ai-agent`, `ai-agents`, `anthropic`, `chatgpt`, `claude`, `claude-code`, `codex`, `hermes`, `hermes-agent`, `llm`, `nous-research`, `openai`
+
+### 16. [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)
+
+- 描述: LIST OF ALL MY JAILBREAKS
+- 指标: stars 33,318 · forks 6,863 · open_issues 87 · language —
+- 本周期新增 (daily): +1,164 Star
+- topics: —
 
 ## 6. 口径与方法
 
