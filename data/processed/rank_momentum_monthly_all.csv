@@ -1,6 +1,6 @@
 repo_full_name,snapshot_date,rank_momentum
 0x0funky/agent-sprite-forge,2026-12-31,12
-AgriciDaniel/claude-seo,2026-12-04,-1
+0x0funky/agent-sprite-forge,2027-01-01,7
 BaaRai/ARTEX,2026-12-11,0
 BaaRai/ARTEX,2026-12-12,0
 BaaRai/ARTEX,2026-12-13,0
@@ -22,11 +22,12 @@ BaaRai/ARTEX,2026-12-28,0
 BaaRai/ARTEX,2026-12-29,-2
 BaaRai/ARTEX,2026-12-30,-1
 BaaRai/ARTEX,2026-12-31,-1
+BaaRai/ARTEX,2027-01-01,-2
 BitterSecurity/Decepticon,2026-12-30,0
 BitterSecurity/Decepticon,2026-12-31,0
+BitterSecurity/Decepticon,2027-01-01,0
 EL4CTEO/blender-skills,2026-12-16,-3
 EL4CTEO/blender-skills,2026-12-30,-8
-Ebony-Vinyl/dsh-our-free-model,2026-12-04,0
 HKUDS/CLI-Anything,2026-12-06,1
 HKUDS/CLI-Anything,2026-12-07,0
 HKUDS/CLI-Anything,2026-12-08,0
@@ -46,8 +47,6 @@ HKUDS/CLI-Anything,2026-12-21,-3
 HKUDS/CLI-Anything,2026-12-22,-1
 HKUDS/CLI-Anything,2026-12-23,-3
 HKUDS/CLI-Anything,2026-12-24,-1
-HKUDS/DeepTutor,2026-12-04,0
-Jakeschincariol/instagram-agent-skill,2026-12-04,0
 LadybirdBrowser/ladybird,2026-12-07,2
 LadybirdBrowser/ladybird,2026-12-08,1
 LadybirdBrowser/ladybird,2026-12-09,0
@@ -64,6 +63,7 @@ LadybirdBrowser/ladybird,2026-12-19,-1
 LadybirdBrowser/ladybird,2026-12-20,-1
 LadybirdBrowser/ladybird,2026-12-21,2
 LadybirdBrowser/ladybird,2026-12-22,-1
+Leonxlnx/cinetic,2027-01-01,-1
 MengTo/Skills,2026-12-17,1
 MengTo/Skills,2026-12-19,1
 MengTo/Skills,2026-12-20,0
@@ -78,11 +78,12 @@ MengTo/Skills,2026-12-28,0
 MengTo/Skills,2026-12-29,-2
 MengTo/Skills,2026-12-30,-1
 MengTo/Skills,2026-12-31,-4
+MengTo/Skills,2027-01-01,-2
 NVIDIA/auto-ontology,2026-12-06,-6
-Nutlope/hallmark,2026-12-04,0
 Nutlope/hallmark,2026-12-07,-16
 Tencent/LoopForge,2026-12-17,0
 Thysrael/Horizon,2026-12-31,4
+Thysrael/Horizon,2027-01-01,1
 VoltAgent/awesome-design-md,2026-12-16,-2
 VoltAgent/awesome-design-md,2026-12-17,1
 VoltAgent/awesome-design-md,2026-12-18,2
@@ -99,13 +100,14 @@ VoltAgent/awesome-design-md,2026-12-28,0
 VoltAgent/awesome-design-md,2026-12-29,-1
 VoltAgent/awesome-design-md,2026-12-30,0
 VoltAgent/awesome-design-md,2026-12-31,-1
+VoltAgent/awesome-design-md,2027-01-01,-5
 Wan-Video/Wan2.2,2026-12-29,-1
 Wan-Video/Wan2.2,2026-12-30,2
 Wan-Video/Wan2.2,2026-12-31,-3
+Wan-Video/Wan2.2,2027-01-01,-1
 ZhuLinsen/daily_stock_analysis,2026-12-06,1
 ZhuLinsen/daily_stock_analysis,2026-12-07,4
 ZhuLinsen/daily_stock_analysis,2026-12-08,0
-anthropics/skills,2026-12-04,0
 anthropics/skills,2026-12-05,1
 anthropics/skills,2026-12-06,0
 anthropics/skills,2026-12-07,0
@@ -131,7 +133,6 @@ arjun988/blender-skills,2026-12-12,-1
 arjun988/blender-skills,2026-12-13,-2
 arjun988/blender-skills,2026-12-14,2
 arjun988/blender-skills,2026-12-15,-2
-backnotprop/plannotator,2026-12-04,0
 backnotprop/plannotator,2026-12-05,6
 backnotprop/plannotator,2026-12-06,0
 backnotprop/plannotator,2026-12-07,0
@@ -146,7 +147,7 @@ ccch1mneyyy/dsh-Go,2026-12-28,1
 ccch1mneyyy/dsh-Go,2026-12-29,0
 ccch1mneyyy/dsh-Go,2026-12-30,-1
 ccch1mneyyy/dsh-Go,2026-12-31,-3
-cloudflare/security-audit-skill,2026-12-04,0
+ccch1mneyyy/dsh-Go,2027-01-01,0
 cursor/plugins,2026-12-12,1
 cursor/plugins,2026-12-13,5
 cursor/plugins,2026-12-14,3
@@ -167,7 +168,7 @@ cursor/plugins,2026-12-28,-2
 cursor/plugins,2026-12-29,-1
 cursor/plugins,2026-12-30,-4
 cursor/plugins,2026-12-31,1
-elementalsouls/Claude-BugHunter,2026-12-04,-1
+cursor/plugins,2027-01-01,2
 elementalsouls/Claude-BugHunter,2026-12-05,17
 elementalsouls/Claude-BugHunter,2026-12-06,0
 elementalsouls/Claude-BugHunter,2026-12-07,0
@@ -194,6 +195,7 @@ elementalsouls/Claude-BugHunter,2026-12-27,-4
 ggml-org/llama.cpp,2026-12-09,1
 ggml-org/llama.cpp,2026-12-10,-1
 google-gemini/demolab,2026-12-31,-1
+google-gemini/demolab,2027-01-01,-3
 google-gemini/gemini-skills,2026-12-25,0
 google-gemini/gemini-skills,2026-12-26,-1
 google-gemini/gemini-skills,2026-12-27,1
@@ -201,7 +203,7 @@ google-gemini/gemini-skills,2026-12-28,0
 google-gemini/gemini-skills,2026-12-29,-1
 google-gemini/gemini-skills,2026-12-30,0
 google-gemini/gemini-skills,2026-12-31,-4
-google-labs-code/stitch-skills,2026-12-04,-1
+google-gemini/gemini-skills,2027-01-01,0
 google-labs-code/stitch-skills,2026-12-05,13
 google-labs-code/stitch-skills,2026-12-06,0
 google-labs-code/stitch-skills,2026-12-07,0
@@ -225,7 +227,6 @@ google-labs-code/stitch-skills,2026-12-24,-2
 google-labs-code/stitch-skills,2026-12-25,-1
 google-labs-code/stitch-skills,2026-12-26,-1
 google/elephant-goldfish-model,2026-12-06,0
-heygen-com/hyperframes,2026-12-04,-1
 heygen-com/hyperframes,2026-12-23,0
 heygen-com/hyperframes,2026-12-24,1
 jesdga95/basalt,2026-12-27,0
@@ -233,6 +234,7 @@ jesdga95/basalt,2026-12-28,0
 jesdga95/basalt,2026-12-29,0
 jesdga95/basalt,2026-12-30,-1
 jesdga95/basalt,2026-12-31,-1
+jesdga95/basalt,2027-01-01,2
 jingyaogong/minimind,2026-12-09,2
 jingyaogong/minimind,2026-12-10,-1
 jingyaogong/minimind,2026-12-11,0
@@ -248,7 +250,6 @@ jingyaogong/minimind,2026-12-20,-3
 jundot/omlx,2026-12-27,1
 jundot/omlx,2026-12-28,1
 jundot/omlx,2026-12-29,-2
-kajisho5/ffmpeg-skill,2026-12-04,-1
 kajisho5/ffmpeg-skill,2026-12-05,7
 kajisho5/ffmpeg-skill,2026-12-06,3
 kajisho5/ffmpeg-skill,2026-12-07,0
@@ -267,12 +268,14 @@ kajisho5/ffmpeg-skill,2026-12-19,-1
 kajisho5/ffmpeg-skill,2026-12-20,3
 kajisho5/ffmpeg-skill,2026-12-21,-2
 kajisho5/ffmpeg-skill,2026-12-22,-1
+kalil0321/reverse-api-engineer,2027-01-01,0
 langbot-app/LangBot,2026-12-26,-1
 langbot-app/LangBot,2026-12-27,2
 langbot-app/LangBot,2026-12-28,1
 langbot-app/LangBot,2026-12-29,-1
 langbot-app/LangBot,2026-12-30,-2
 langbot-app/LangBot,2026-12-31,0
+langbot-app/LangBot,2027-01-01,1
 lemomo-ai/lemo-opuscar,2026-12-11,-1
 lemomo-ai/lemo-opuscar,2026-12-12,0
 lemomo-ai/lemo-opuscar,2026-12-13,1
@@ -281,7 +284,6 @@ lemomo-ai/lemo-opuscar,2026-12-23,-1
 lemomo-ai/lemo-opuscar,2026-12-24,0
 lemomo-ai/lemo-opuscar,2026-12-25,-4
 meta/astryx,2026-12-09,-3
-milind-soni/OpenMausBot,2026-12-04,0
 milind-soni/OpenMausBot,2026-12-05,-2
 milind-soni/OpenMausBot,2026-12-06,-5
 milind-soni/OpenMausBot,2026-12-07,-1
@@ -298,6 +300,7 @@ mksglu/context-mode,2026-12-28,0
 mksglu/context-mode,2026-12-29,-1
 mksglu/context-mode,2026-12-30,0
 mksglu/context-mode,2026-12-31,-4
+mksglu/context-mode,2027-01-01,-2
 mvanhorn/last30days-skill,2026-12-06,1
 mvanhorn/last30days-skill,2026-12-07,0
 mvanhorn/last30days-skill,2026-12-08,1
@@ -362,6 +365,7 @@ openai/plugins,2026-12-28,-1
 openai/plugins,2026-12-29,0
 openai/plugins,2026-12-30,-1
 openai/plugins,2026-12-31,-1
+openai/plugins,2027-01-01,-2
 p-e-w/heretic,2026-12-06,3
 p-e-w/heretic,2026-12-07,0
 p-e-w/heretic,2026-12-08,0
@@ -387,8 +391,6 @@ p-e-w/heretic,2026-12-27,0
 p-e-w/heretic,2026-12-28,-1
 p-e-w/heretic,2026-12-29,-3
 p-e-w/heretic,2026-12-30,-4
-pbakaus/impeccable,2026-12-04,0
-pingdotgg/t3code,2026-12-04,0
 pingdotgg/t3code,2026-12-05,-4
 pingdotgg/t3code,2026-12-06,0
 pingdotgg/t3code,2026-12-07,0
@@ -415,12 +417,13 @@ shanraisshan/claude-code-best-practice,2026-12-28,3
 shanraisshan/claude-code-best-practice,2026-12-29,0
 shanraisshan/claude-code-best-practice,2026-12-30,0
 shanraisshan/claude-code-best-practice,2026-12-31,-3
-sherlock-project/sherlock,2026-12-04,-1
+shanraisshan/claude-code-best-practice,2027-01-01,-1
 sherlock-project/sherlock,2026-12-05,5
 sherlock-project/sherlock,2026-12-06,-2
 sherlock-project/sherlock,2026-12-07,-3
 sickn33/agentic-awesome-skills,2026-12-29,0
 sickn33/agentic-awesome-skills,2026-12-31,-4
+sickn33/agentic-awesome-skills,2027-01-01,-1
 stablyai/orca,2026-12-15,1
 stablyai/orca,2026-12-16,3
 stablyai/orca,2026-12-17,1
@@ -438,7 +441,7 @@ stablyai/orca,2026-12-28,1
 stablyai/orca,2026-12-29,0
 stablyai/orca,2026-12-30,0
 stablyai/orca,2026-12-31,-2
-thedotmack/claude-mem,2026-12-04,0
+stablyai/orca,2027-01-01,-1
 thesysdev/openui,2026-12-25,5
 thesysdev/openui,2026-12-26,-2
 thesysdev/openui,2026-12-27,1
@@ -446,6 +449,7 @@ thesysdev/openui,2026-12-28,1
 thesysdev/openui,2026-12-29,0
 thesysdev/openui,2026-12-30,-2
 thesysdev/openui,2026-12-31,-1
+thesysdev/openui,2027-01-01,-4
 tradermonty/claude-trading-skills,2026-12-06,1
 tradermonty/claude-trading-skills,2026-12-07,2
 tradermonty/claude-trading-skills,2026-12-08,-1
@@ -459,7 +463,7 @@ unslothai/unsloth,2026-12-28,1
 unslothai/unsloth,2026-12-29,-2
 unslothai/unsloth,2026-12-30,-3
 unslothai/unsloth,2026-12-31,0
-vercel-labs/agent-browser,2026-12-04,-1
+unslothai/unsloth,2027-01-01,-1
 vercel-labs/agent-browser,2026-12-05,6
 vercel-labs/agent-browser,2026-12-06,1
 wondelai/skills,2026-12-26,-2
@@ -468,4 +472,4 @@ wondelai/skills,2026-12-28,1
 wondelai/skills,2026-12-29,0
 wondelai/skills,2026-12-30,-2
 wondelai/skills,2026-12-31,-2
-yetone/magpie,2026-12-04,0
+wondelai/skills,2027-01-01,0
