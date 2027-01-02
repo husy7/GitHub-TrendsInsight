@@ -8,6 +8,7 @@ repo_full_name,snapshot_date,rank_momentum
 1jehuang/jcode,2026-12-22,-6
 1jehuang/jcode,2026-12-23,-1
 AlexsJones/llmfit,2026-12-14,-1
+AlexsJones/llmfit,2027-01-02,3
 Alishahryar1/free-claude-code,2026-12-14,4
 ArnasDon/wacrm,2026-12-07,3
 BerriAI/litellm,2026-12-26,-1
@@ -36,6 +37,7 @@ Infisical/infisical,2026-12-06,7
 Infisical/infisical,2026-12-07,-5
 KeygraphHQ/shannon,2026-12-14,-3
 KeygraphHQ/shannon,2027-01-01,6
+KeygraphHQ/shannon,2027-01-02,-4
 Leonxlnx/cinetic,2026-12-20,0
 Leonxlnx/cinetic,2026-12-21,-1
 Leonxlnx/cinetic,2026-12-22,1
@@ -55,6 +57,7 @@ NousResearch/hermes-agent,2026-12-14,-2
 NousResearch/hermes-agent,2026-12-15,7
 NousResearch/hermes-agent,2026-12-30,-8
 NousResearch/hermes-agent,2026-12-31,-4
+OpenBMB/MiniCPM-o,2027-01-02,5
 Panniantong/Agent-Reach,2026-12-29,-6
 Panniantong/Agent-Reach,2026-12-30,2
 PathOfBuildingCommunity/PathOfBuilding-PoE2,2026-12-12,7
@@ -105,6 +108,7 @@ fastrepl/anarlog,2026-12-23,-9
 fastrepl/anarlog,2026-12-25,3
 firecrawl/firecrawl,2026-12-31,-5
 firecrawl/firecrawl,2027-01-01,5
+firecrawl/firecrawl,2027-01-02,3
 forcedotcom/sf-skills,2026-12-11,-3
 gofiber/fiber,2026-12-17,0
 gofiber/fiber,2026-12-18,6
@@ -121,6 +125,7 @@ google/or-tools,2026-12-28,-1
 google/or-tools,2026-12-29,-2
 google/skills,2026-12-25,1
 hacksider/Deep-Live-Cam,2026-12-25,11
+hatchet-dev/hatchet,2027-01-02,-5
 heygen-com/hyperframes,2026-12-15,-1
 heygen-com/hyperframes,2026-12-16,-1
 heygen-com/hyperframes,2026-12-17,0
@@ -156,6 +161,7 @@ mattpocock/skills,2026-12-20,-4
 mattpocock/skills,2026-12-30,-3
 mattpocock/skills,2026-12-31,5
 mattpocock/skills,2027-01-01,1
+mattpocock/skills,2027-01-02,0
 mksglu/context-mode,2026-12-10,4
 mksglu/context-mode,2026-12-11,2
 mksglu/context-mode,2026-12-12,0
@@ -183,6 +189,7 @@ openhackai/OpenHack,2026-12-22,8
 openhackai/OpenHack,2026-12-23,-6
 pbakaus/impeccable,2026-12-31,4
 physicsdolphin/nv-uefi-unlocker,2027-01-01,3
+physicsdolphin/nv-uefi-unlocker,2027-01-02,9
 pingdotgg/t3code,2026-12-26,0
 pydantic/monty,2026-12-26,7
 rancher/rancher,2026-12-09,3
@@ -197,6 +204,7 @@ shiyu-coder/Kronos,2026-12-15,1
 sickn33/agentic-awesome-skills,2026-12-21,-4
 sickn33/agentic-awesome-skills,2026-12-22,6
 sickn33/agentic-awesome-skills,2026-12-23,-4
+soxoj/maigret,2027-01-02,-3
 thesysdev/openui,2026-12-06,-6
 thesysdev/openui,2026-12-07,-1
 thesysdev/openui,2026-12-08,2
@@ -210,6 +218,7 @@ twobirdsfly/Hentai-Park,2026-12-15,2
 unslothai/unsloth,2026-12-07,-6
 unslothai/unsloth,2026-12-08,-4
 unslothai/unsloth,2026-12-09,9
+unslothai/unsloth,2027-01-02,-7
 vllm-project/vllm-ascend,2026-12-17,0
 vllm-project/vllm-ascend,2026-12-19,-2
 weave-os/router,2026-12-12,0

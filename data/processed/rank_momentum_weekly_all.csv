@@ -2,6 +2,7 @@ repo_full_name,snapshot_date,rank_momentum
 0x0funky/agent-sprite-forge,2026-12-30,7
 0x0funky/agent-sprite-forge,2026-12-31,2
 0x0funky/agent-sprite-forge,2027-01-01,0
+0x0funky/agent-sprite-forge,2027-01-02,1
 0x4m4/hexstrike-ai,2026-12-24,2
 0x4m4/hexstrike-ai,2026-12-25,2
 0x4m4/hexstrike-ai,2026-12-26,-3
@@ -27,6 +28,7 @@ BitterSecurity/Decepticon,2026-12-24,-3
 BitterSecurity/Decepticon,2026-12-30,-8
 BitterSecurity/Decepticon,2026-12-31,3
 BitterSecurity/Decepticon,2027-01-01,6
+BitterSecurity/Decepticon,2027-01-02,1
 DietrichGebert/ponytail,2026-12-16,-1
 DietrichGebert/ponytail,2026-12-17,0
 DietrichGebert/ponytail,2026-12-18,1
@@ -34,6 +36,7 @@ DietrichGebert/ponytail,2026-12-20,1
 Gamer92000/echo-dot-assist,2026-12-30,4
 Gamer92000/echo-dot-assist,2026-12-31,1
 Gamer92000/echo-dot-assist,2027-01-01,0
+Gamer92000/echo-dot-assist,2027-01-02,-2
 HKUDS/Vibe-Trading,2026-12-24,5
 HKUDS/Vibe-Trading,2026-12-25,2
 HKUDS/Vibe-Trading,2026-12-26,2
@@ -85,6 +88,7 @@ NousResearch/hermes-agent,2026-12-21,-2
 NousResearch/hermes-agent,2026-12-22,0
 Panniantong/Agent-Reach,2026-12-31,5
 Panniantong/Agent-Reach,2027-01-01,1
+Panniantong/Agent-Reach,2027-01-02,-1
 PurpleDoubleD/locally-uncensored,2026-12-13,1
 PurpleDoubleD/locally-uncensored,2026-12-14,2
 PurpleDoubleD/locally-uncensored,2026-12-15,4
@@ -109,6 +113,7 @@ Thysrael/Horizon,2026-12-29,3
 Thysrael/Horizon,2026-12-30,0
 Thysrael/Horizon,2026-12-31,0
 Thysrael/Horizon,2027-01-01,0
+Thysrael/Horizon,2027-01-02,-1
 VoltAgent/awesome-design-md,2026-12-06,3
 VoltAgent/awesome-design-md,2026-12-07,1
 VoltAgent/awesome-design-md,2026-12-08,1
@@ -124,6 +129,7 @@ andrewyng/openworker,2026-12-12,-2
 andrewyng/openworker,2026-12-13,-4
 andrewyng/openworker,2026-12-14,-2
 anhao/ai-pose-gallery-zh,2027-01-01,2
+anhao/ai-pose-gallery-zh,2027-01-02,1
 anomalyco/rune,2026-12-26,1
 anthropics/formal-math,2026-12-06,0
 anthropics/formal-math,2026-12-07,0
@@ -220,6 +226,7 @@ kalil0321/reverse-api-engineer,2026-12-29,3
 kalil0321/reverse-api-engineer,2026-12-30,0
 kalil0321/reverse-api-engineer,2026-12-31,0
 kalil0321/reverse-api-engineer,2027-01-01,0
+kalil0321/reverse-api-engineer,2027-01-02,-1
 koala73/worldmonitor,2026-12-13,7
 koala73/worldmonitor,2026-12-14,2
 koala73/worldmonitor,2026-12-15,2
@@ -278,6 +285,7 @@ mvanhorn/last30days-skill,2026-12-09,-5
 nextlevelbuilder/ui-ux-pro-max-skill,2026-12-30,5
 nextlevelbuilder/ui-ux-pro-max-skill,2026-12-31,3
 nextlevelbuilder/ui-ux-pro-max-skill,2027-01-01,-2
+nextlevelbuilder/ui-ux-pro-max-skill,2027-01-02,-1
 obra/superpowers,2026-12-06,0
 obra/superpowers,2026-12-07,-2
 openai/plugins,2026-12-17,0
@@ -291,12 +299,14 @@ openai/plugins,2026-12-24,0
 openai/plugins,2026-12-25,-5
 opendatalab/MinerU,2026-12-31,11
 opendatalab/MinerU,2027-01-01,3
+opendatalab/MinerU,2027-01-02,1
 openhackai/OpenHack,2026-12-29,-4
 p-e-w/heretic,2026-12-06,0
 p-e-w/heretic,2026-12-07,-1
 p-e-w/heretic,2026-12-08,0
 sergebulaev/linkedin-skills,2026-12-31,5
 sergebulaev/linkedin-skills,2027-01-01,-1
+sergebulaev/linkedin-skills,2027-01-02,-1
 shanraisshan/claude-code-best-practice,2026-12-19,2
 shanraisshan/claude-code-best-practice,2026-12-20,3
 shanraisshan/claude-code-best-practice,2026-12-21,2
@@ -306,6 +316,7 @@ shanraisshan/claude-code-best-practice,2026-12-24,0
 shanraisshan/claude-code-best-practice,2026-12-25,-1
 shanraisshan/claude-code-best-practice,2026-12-26,-1
 shanraisshan/claude-code-best-practice,2026-12-27,-6
+shinyobjectz/raea,2027-01-02,1
 shiyu-coder/Kronos,2026-12-20,4
 shiyu-coder/Kronos,2026-12-21,-3
 sickn33/agentic-awesome-skills,2026-12-24,1
